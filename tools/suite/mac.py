@@ -20,6 +20,9 @@ def strings_file(d):
 
 def main(d, arch):
     man = json.load(open(os.path.join(d, 'manifest.json'), encoding='utf-8'))
+    comps = os.path.join(d, 'comps')
+    if os.path.isdir(comps):
+        man = [a for a in man if os.path.exists(os.path.join(comps, a['id'] + '.pkg'))]
     res = os.path.join(d, 'res')
     shutil.rmtree(res, ignore_errors=True)
     os.makedirs(res)

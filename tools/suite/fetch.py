@@ -120,7 +120,8 @@ def notes(cur, tag):
     lines += ['', '**Fichiers** : `Suite-DUO-Windows-Setup.exe` · `Suite-DUO-macOS-AppleSilicon.pkg` · `Suite-DUO-macOS-Intel.pkg` · '
               '`Suite-DUO-Linux-x64.run` · `Suite-DUO-Linux-arm64.run` (Raspberry Pi).', '',
               'Linux : `chmod +x Suite-DUO-Linux-x64.run` puis `./Suite-DUO-Linux-x64.run`.',
-              'Mac : clic droit sur le fichier .pkg → Ouvrir (installateur non signé par Apple).', '',
+              'Mac : installateur non signé par Apple. S’il est bloqué : Réglages Système → Confidentialité et sécurité → Ouvrir quand même.',
+              'Les fichiers Mac sont ajoutés un peu après les autres.', '',
               'Licence GNU GPL v3 — https://deltapassion.github.io/']
     return '\n'.join(lines) + '\n'
 

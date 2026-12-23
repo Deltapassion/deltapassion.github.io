@@ -30,7 +30,7 @@ La compilation `.github/workflows/suite-duo.yml` fabrique, dans les Releases de 
 | `Suite-DUO-Linux-x64.run` | Linux (liste à cocher zenity / kdialog / terminal, raccourcis dans le menu, script de désinstallation) |
 | `Suite-DUO-Linux-arm64.run` | Raspberry Pi (CÂBLE DUO, LUX DUO, GRAFCET DUO) |
 
-Elle tourne **chaque nuit** : si un des logiciels a publié une nouvelle version, la suite est reconstruite et une release `suite-AAAA.MM.JJ` est publiée toute seule. On peut aussi la lancer à la main : Actions → *Suite DUO - installateurs* → *Run workflow*. Le bloc « La suite complète » du portail apparaît dès la première release.
+Elle tourne **chaque nuit** : si un des logiciels a publié une nouvelle version, la suite est reconstruite et une release `suite-AAAA.MM.JJ` est publiée toute seule. On peut aussi la lancer à la main : Actions → *Suite DUO - installateurs* → *Run workflow*. Windows, Linux et Raspberry Pi sont publiés d'abord ; les fichiers Mac sont ajoutés ensuite. Si GitHub n'a pas de Mac libre, ils sont refaits au passage suivant. Le bloc « La suite complète » du portail apparaît dès la première release.
 
 Fichiers : `tools/suite/fetch.py` (versions et téléchargements), `windows.py` (NSIS), `mac.py` + `build_mac.sh` (paquet .pkg), `linux.py` + `install.sh` (fichier .run).
 
@@ -44,4 +44,4 @@ Fichiers : `tools/suite/fetch.py` (versions et téléchargements), `windows.py` 
 Les textes sont dans `tools/strings.py` (12 langues), la liste des logiciels dans `tools/make_hub.py`, les images dans `img/`. Régénérer : `python3 tools/make_hub.py`.
 
 ## Licence
-GNU GPL v3 ou ultérieure — voir `LICENSE`. Photos : Pic du Midi de Bigorre, Pyrénées, Payolle ; lac de Génos-Loudenvielle par Patrick LEVERGER ; logo de Platine DUO : photo Nader Couri.
+GNU GPL v3 ou ultérieure — voir `LICENSE`. Photos : Pic du Midi de Bigorre, Pyrénées, Payolle ; lac de Génos-Loudenvielle par Patrick LEVERGER ; deltaplane à Rio de Janeiro et logo de Platine DUO : photos Nader COURI.

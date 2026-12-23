@@ -68,3 +68,4 @@
 .suite .osb a svg{width:16px;height:16px}
 .su-notes{font-size:12.5px!important;color:#b9c4d8!important;margin:12px 0 0!important}
 @media (max-width:640px){.suite{flex-direction:column;text-align:center}.suite .osb{justify-content:center}}
+@media (max-width:640px){.hero .credit{bottom:34px}}
