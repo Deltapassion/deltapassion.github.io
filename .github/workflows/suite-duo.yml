@@ -1,6 +1,8 @@
 # Suite DUO : installateurs à cases à cocher pour Windows, Mac, Linux et Raspberry Pi.
-# Récupère chaque jour la dernière version des 7 logiciels ; si l'un d'eux a changé (ou à la demande),
+# Récupère chaque nuit la dernière version des 7 logiciels ; si l'un d'eux a changé (ou à la demande),
 # reconstruit les installateurs et publie une release « Suite DUO » dans ce dépôt.
+# Windows et Linux sont publiés d'abord ; les fichiers Mac sont ajoutés à la release dès qu'ils sont prêts.
+# Si GitHub n'a pas de Mac disponible, ils sont refaits au prochain passage, sans rien bloquer.
 name: Suite DUO - installateurs
 
 on:
@@ -9,7 +11,7 @@ on:
       forcer:
         description: "Reconstruire même si aucun logiciel n'a changé"
         type: boolean
-        default: true
+        default: false
   schedule:
     - cron: "17 4 * * *"
   push:
@@ -27,21 +29,39 @@ concurrency:
 
 env:
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 jobs:
   check:
     runs-on: ubuntu-24.04
     outputs:
       build: ${{ steps.c.outputs.build }}
-      tag: ${{ steps.c.outputs.tag }}
+      mac: ${{ steps.m.outputs.mac }}
+      tag: ${{ steps.m.outputs.tag }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - id: c
         name: Versions des logiciels
         env:
-          FORCE: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.forcer) }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.forcer }}
         run: python3 tools/suite/fetch.py check
-      - uses: actions/upload-artifact@v4
+      - id: m
+        name: Faut-il construire les fichiers Mac ?
+        env:
+          BUILD: ${{ steps.c.outputs.build }}
+          NEWTAG: ${{ steps.c.outputs.tag }}
+        run: |
+          if [ "$BUILD" = true ]; then
+            mac=true; tag=$NEWTAG
+          else
+            tag=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName --jq .tagName)
+            n=$(gh release view "$tag" -R "$GITHUB_REPOSITORY" --json assets --jq '[.assets[].name | select(endswith(".pkg"))] | length')
+            if [ "$n" -lt 2 ]; then mac=true; else mac=false; fi
+          fi
+          echo "mac=$mac  tag=$tag"
+          echo "mac=$mac" >> "$GITHUB_OUTPUT"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v6
         with:
           name: infos
           path: |
@@ -53,12 +73,12 @@ jobs:
     if: needs.check.outputs.build == 'true'
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: sudo apt-get update -q && sudo apt-get install -y -q nsis python3-pil
       - run: python3 tools/suite/fetch.py download win dl/win
       - run: python3 tools/suite/windows.py dl/win
       - run: cd dl/win && makensis -INPUTCHARSET UTF8 -V2 suite.nsi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: windows
           path: dl/win/Suite-DUO-Windows-Setup.exe
@@ -72,22 +92,46 @@ jobs:
       matrix:
         arch: [x64, arm64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: sudo apt-get update -q && sudo apt-get install -y -q makeself
       - run: python3 tools/suite/fetch.py download linux-${{ matrix.arch }} dl/linux
       - run: python3 tools/suite/linux.py dl/linux
       - run: makeself --nocomp dl/linux Suite-DUO-Linux-${{ matrix.arch }}.run "Suite DUO" ./install.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: linux-${{ matrix.arch }}
           path: Suite-DUO-Linux-${{ matrix.arch }}.run
           compression-level: 0
 
+  release:
+    needs: [check, windows, linux]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          path: art
+          merge-multiple: true
+      - name: Publier la release (Windows, Linux, Raspberry Pi)
+        env:
+          TAG: ${{ needs.check.outputs.tag }}
+        run: |
+          cd art
+          ls -la
+          sha256sum Suite-DUO-* > SHA256SUMS.txt
+          gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Suite DUO ${TAG#suite-}" --notes-file notes.md --latest \
+            Suite-DUO-* versions.json SHA256SUMS.txt
+
   mac:
-    needs: check
-    if: needs.check.outputs.build == 'true'
-    runs-on: macos-15
+    needs: [check, release]
+    # après la release, ou seul quand il ne manque que les fichiers Mac
+    if: >-
+      !cancelled() && needs.check.result == 'success' && needs.check.outputs.mac == 'true' &&
+      (needs.release.result == 'success' || (needs.release.result == 'skipped' && needs.check.outputs.build != 'true'))
+    # simple emballage : un Mac Intel peut préparer les deux paquets
+    runs-on: macos-15-intel
     strategy:
+      fail-fast: false
       matrix:
         include:
           - target: mac-arm
@@ -97,31 +141,13 @@ jobs:
             arch: x86_64
             name: Intel
     steps:
-      - uses: actions/checkout@v4
-      - run: chmod +x tools/suite/build_mac.sh && tools/suite/build_mac.sh ${{ matrix.target }} ${{ matrix.arch }} ${{ matrix.name }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: mac-${{ matrix.name }}
-          path: out/Suite-DUO-macOS-${{ matrix.name }}.pkg
-          compression-level: 0
-
-  release:
-    needs: [check, windows, linux, mac]
-    if: needs.check.outputs.build == 'true'
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          path: art
-          merge-multiple: true
-      - name: Publier la release
+      - uses: actions/checkout@v6
+      - run: bash tools/suite/build_mac.sh ${{ matrix.target }} ${{ matrix.arch }} ${{ matrix.name }}
+      - name: Ajouter à la release
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ needs.check.outputs.tag }}
         run: |
-          cd art
-          ls -la
-          sha256sum Suite-DUO-* > SHA256SUMS.txt
-          gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-            --title "Suite DUO ${TAG#suite-}" --notes-file notes.md --latest \
-            Suite-DUO-* versions.json SHA256SUMS.txt
+          cd out
+          f=Suite-DUO-macOS-${{ matrix.name }}.pkg
+          shasum -a 256 "$f" > SHA256SUMS-macOS-${{ matrix.name }}.txt
+          gh release upload "$TAG" "$f" SHA256SUMS-macOS-${{ matrix.name }}.txt -R "$GITHUB_REPOSITORY" --clobber
