@@ -1,1 +1,127 @@
+# Suite DUO : installateurs à cases à cocher pour Windows, Mac, Linux et Raspberry Pi.
+# Récupère chaque jour la dernière version des 7 logiciels ; si l'un d'eux a changé (ou à la demande),
+# reconstruit les installateurs et publie une release « Suite DUO » dans ce dépôt.
+name: Suite DUO - installateurs
 
+on:
+  workflow_dispatch:
+    inputs:
+      forcer:
+        description: "Reconstruire même si aucun logiciel n'a changé"
+        type: boolean
+        default: true
+  schedule:
+    - cron: "17 4 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "tools/suite/**"
+      - ".github/workflows/suite-duo.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: suite-duo
+  cancel-in-progress: false
+
+env:
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    outputs:
+      build: ${{ steps.c.outputs.build }}
+      tag: ${{ steps.c.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        name: Versions des logiciels
+        env:
+          FORCE: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.forcer) }}
+        run: python3 tools/suite/fetch.py check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: infos
+          path: |
+            versions.json
+            notes.md
+
+  windows:
+    needs: check
+    if: needs.check.outputs.build == 'true'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q nsis python3-pil
+      - run: python3 tools/suite/fetch.py download win dl/win
+      - run: python3 tools/suite/windows.py dl/win
+      - run: cd dl/win && makensis -INPUTCHARSET UTF8 -V2 suite.nsi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: dl/win/Suite-DUO-Windows-Setup.exe
+          compression-level: 0
+
+  linux:
+    needs: check
+    if: needs.check.outputs.build == 'true'
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        arch: [x64, arm64]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q makeself
+      - run: python3 tools/suite/fetch.py download linux-${{ matrix.arch }} dl/linux
+      - run: python3 tools/suite/linux.py dl/linux
+      - run: makeself --nocomp dl/linux Suite-DUO-Linux-${{ matrix.arch }}.run "Suite DUO" ./install.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-${{ matrix.arch }}
+          path: Suite-DUO-Linux-${{ matrix.arch }}.run
+          compression-level: 0
+
+  mac:
+    needs: check
+    if: needs.check.outputs.build == 'true'
+    runs-on: macos-15
+    strategy:
+      matrix:
+        include:
+          - target: mac-arm
+            arch: arm64
+            name: AppleSilicon
+          - target: mac-x64
+            arch: x86_64
+            name: Intel
+    steps:
+      - uses: actions/checkout@v4
+      - run: chmod +x tools/suite/build_mac.sh && tools/suite/build_mac.sh ${{ matrix.target }} ${{ matrix.arch }} ${{ matrix.name }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac-${{ matrix.name }}
+          path: out/Suite-DUO-macOS-${{ matrix.name }}.pkg
+          compression-level: 0
+
+  release:
+    needs: [check, windows, linux, mac]
+    if: needs.check.outputs.build == 'true'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+          merge-multiple: true
+      - name: Publier la release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ needs.check.outputs.tag }}
+        run: |
+          cd art
+          ls -la
+          sha256sum Suite-DUO-* > SHA256SUMS.txt
+          gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Suite DUO ${TAG#suite-}" --notes-file notes.md --latest \
+            Suite-DUO-* versions.json SHA256SUMS.txt
