@@ -1,0 +1,1550 @@
+{
+ "fr": {
+  "n_feat": "Fonctions",
+  "n_dl": "Télécharger",
+  "kicker": "Logiciel libre · GNU GPL v3",
+  "b_online": "Ouvrir en ligne",
+  "dl": "Télécharger",
+  "s_h": "En images",
+  "d_h": "Télécharger",
+  "d_sub": "Gratuit, sans compte, sans publicité.",
+  "g_win": "Windows",
+  "w_setup": "Installeur (.exe)",
+  "w_portable": "Portable (.exe)",
+  "w_zip": "Portable (.zip) — conseillé au lycée",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — toutes distributions",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "Sans installation",
+  "d_online": [
+   "Version en ligne",
+   "Rien à télécharger : s'ouvre dans le navigateur."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 ou Pi 5 avec Raspberry Pi OS 64 bits : un poste d'atelier à petit prix. Installation : sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 bits",
+  "unsigned": "Versions non signées : sous Windows, « Informations complémentaires » → « Exécuter quand même » ; sur Mac, clic droit → Ouvrir.",
+  "o_h": "Les autres logiciels DUO",
+  "o_sub": "Gratuits et libres, pour la classe et l'atelier.",
+  "photo": "photos",
+  "sol_btn": "Découvrir SOLAR DUO",
+  "sol_p": "Dimensionner une installation solaire photovoltaïque : panneaux, batteries, régulateurs, onduleurs, protections et schéma.",
+  "p_btn": "Découvrir PDF DUO",
+  "k_h": "Soutenir le projet",
+  "k_btn": "Soutenir sur ko-fi",
+  "k_mail": "Écrire à l'auteur",
+  "k_git": "Le code sur GitHub",
+  "k_bug": "Signaler un problème",
+  "d_notice": [
+   "Notice illustrée",
+   "HTML et PDF, en douze langues."
+  ],
+  "n_notice": "Notice",
+  "b_notice": "Lire la notice",
+  "foot": "Jacques Branas, en collaboration avec Claude.ai — licence GNU GPL v3",
+  "more": "Du même auteur",
+  "loc": "fr-FR",
+  "d1": "téléchargement",
+  "dn": "téléchargements",
+  "dlFor": "Télécharger pour ",
+  "pick": "Choisissez votre système dans la liste.",
+  "mob": "Sur téléphone ou tablette, utilisez la version en ligne.",
+  "ok": "Version détectée pour votre ordinateur.",
+  "allv": "Toutes les versions",
+  "soon": "bientôt disponible",
+  "cached": "Dernier cumul connu (hors ligne)",
+  "counter_title": "Téléchargements des versions publiées sur GitHub",
+  "n_img": "En images",
+  "ver": "Version 1.0.0",
+  "lead": "Calculez l'éclairage d'une pièce, implantez les luminaires et remettez à l'atelier un plan coté prêt à poser — dans l'esprit de DIALux Light.",
+  "rot": [
+   "Plan coté pour l'atelier",
+   "Courbes isolux",
+   "Dossier client PDF",
+   "Catalogues Philips et LEDVANCE",
+   "Interdistance vérifiée"
+  ],
+  "scroll": "Découvrir",
+  "st1": "langues",
+  "st2": "luminaires intégrés",
+  "st3": "pages de dossier client",
+  "st4": "€ — gratuit, sans compte",
+  "new_h": "Première version publique : 1.0.0",
+  "new_p": "Calcul point par point et méthode du facteur d'utilisation, plan coté, courbes isolux, catalogue intégré, dossier client PDF et export DXF, en douze langues.",
+  "f_h": "Tout pour l'éclairage intérieur",
+  "f_sub": "Un seul fichier HTML : rien à installer, et il fonctionne même sans Internet.",
+  "c1": [
+   "Nombre de luminaires",
+   "Calcul point par point et méthode du facteur d'utilisation (K, J, d, F, N) ; recherche automatique du nombre minimal."
+  ],
+  "c2": [
+   "Plan coté pour l'atelier",
+   "Cotes en chaîne et cumulées depuis l'origine, bords des luminaires pour les découpes, export DXF."
+  ],
+  "c3": [
+   "Courbes isolux",
+   "Em, Emin, U0, fausses couleurs et valeurs aux points, comparés aux objectifs choisis."
+  ],
+  "c4": [
+   "Catalogues constructeurs",
+   "Philips et LEDVANCE intégrés sans Internet ; import LDT, IES et GLDF de tous les fabricants."
+  ],
+  "c5": [
+   "Interdistance maximale",
+   "Vérifiée automatiquement : entraxes entre luminaires et distance aux murs (de m/3 à m/2)."
+  ],
+  "c6": [
+   "Dossier client PDF",
+   "Page de garde avec logo, calcul détaillé, plans, nomenclature chiffrée, notice de pose et fiche luminaire."
+  ],
+  "c7": [
+   "Guide des réglages",
+   "Réflexion par matériau, facteur de maintenance, échelle des éclairements AFE et minima du Code du travail."
+  ],
+  "c8": [
+   "Douze langues, sept thèmes",
+   "Traducteur des notes, bulles d'aide au survol, correcteur orthographique, couleurs à votre goût."
+  ],
+  "s_sub": "Captures de la version 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "Le logiciel : décompresser puis ouvrir CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "Le fichier seul, à copier sur une clé USB ou dans l'ENT."
+  ],
+  "d_note": "Chrome, Edge ou Firefox. Le travail est enregistré dans le navigateur ; « Enregistrer » crée un fichier .json pour changer d'ordinateur.",
+  "gr_p": "Dessiner, simuler et programmer un GRAFCET : parties opératives animées, ladder Zelio, Arduino, Python.",
+  "gr_btn": "Découvrir GRAFCET DUO",
+  "pdf_p": "Lire, annoter et remplir des PDF, dessiner des schémas électriques, des GRAFCET et des plans de logement.",
+  "k_sub": "CÂBLE DUO est gratuit et le restera. Un café sur ko-fi aide à le faire vivre.",
+  "lux_btn": "Découvrir LUX DUO"
+ },
+ "en": {
+  "n_feat": "Features",
+  "n_dl": "Download",
+  "kicker": "Free software · GNU GPL v3",
+  "b_online": "Open online",
+  "dl": "Download",
+  "s_h": "Screenshots",
+  "d_h": "Download",
+  "d_sub": "Free, no account, no ads.",
+  "g_win": "Windows",
+  "w_setup": "Installer (.exe)",
+  "w_portable": "Portable (.exe)",
+  "w_zip": "Portable (.zip) — best for school networks",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — all distributions",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "No installation",
+  "d_online": [
+   "Online version",
+   "Nothing to download: opens in the browser."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 or Pi 5 with 64-bit Raspberry Pi OS: a low-cost workshop computer. Install: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64-bit",
+  "unsigned": "Unsigned versions: on Windows, “More info” → “Run anyway”; on Mac, right-click → Open.",
+  "o_h": "The other DUO programs",
+  "o_sub": "Free and open source, for the classroom and the workshop.",
+  "photo": "photos",
+  "sol_btn": "Discover SOLAR DUO",
+  "sol_p": "Size a solar photovoltaic installation: panels, batteries, charge controllers, inverters, protection and diagram.",
+  "p_btn": "Discover PDF DUO",
+  "k_h": "Support the project",
+  "k_btn": "Support on ko-fi",
+  "k_mail": "Write to the author",
+  "k_git": "Code on GitHub",
+  "k_bug": "Report a problem",
+  "d_notice": [
+   "Illustrated guide",
+   "HTML and PDF, in twelve languages."
+  ],
+  "n_notice": "User guide",
+  "b_notice": "Read the guide",
+  "foot": "Jacques Branas, in collaboration with Claude.ai — GNU GPL v3 licence",
+  "more": "By the same author",
+  "loc": "en-GB",
+  "d1": "download",
+  "dn": "downloads",
+  "dlFor": "Download for ",
+  "pick": "Choose your system in the list.",
+  "mob": "On a phone or tablet, use the online version.",
+  "ok": "Version detected for your computer.",
+  "allv": "All versions",
+  "soon": "coming soon",
+  "cached": "Last known total (offline)",
+  "counter_title": "Downloads of published GitHub releases",
+  "n_img": "Screenshots",
+  "ver": "Version 1.0.0",
+  "lead": "Calculate the lighting of a room, lay out the luminaires and give the workshop a dimensioned plan ready to install — in the spirit of DIALux Light.",
+  "rot": [
+   "Dimensioned plan for the workshop",
+   "Isolux curves",
+   "Client report PDF",
+   "Philips and LEDVANCE catalogues",
+   "Spacing checked"
+  ],
+  "scroll": "Discover",
+  "st1": "languages",
+  "st2": "built-in luminaires",
+  "st3": "client report pages",
+  "st4": "€ — free, no account",
+  "new_h": "First public release: 1.0.0",
+  "new_p": "Point-by-point calculation and utilisation factor method, dimensioned plan, isolux curves, built-in catalogue, PDF client report and DXF export, in twelve languages.",
+  "f_h": "Everything for indoor lighting",
+  "f_sub": "A single HTML file: nothing to install, and it even works offline.",
+  "c1": [
+   "Number of luminaires",
+   "Point-by-point calculation and utilisation factor method (K, J, d, F, N); automatic search for the minimum number."
+  ],
+  "c2": [
+   "Dimensioned plan for the workshop",
+   "Chained and cumulative dimensions from the origin, luminaire edges for cut-outs, DXF export."
+  ],
+  "c3": [
+   "Isolux curves",
+   "Em, Emin, U0, false colours and point values, compared with the chosen targets."
+  ],
+  "c4": [
+   "Manufacturer catalogues",
+   "Philips and LEDVANCE built in, no Internet needed; LDT, IES and GLDF import from any manufacturer."
+  ],
+  "c5": [
+   "Maximum spacing",
+   "Checked automatically: spacing between luminaires and distance to walls (m/3 to m/2)."
+  ],
+  "c6": [
+   "PDF client report",
+   "Cover page with logo, detailed calculation, plans, priced bill of materials, installation guide and luminaire sheet."
+  ],
+  "c7": [
+   "Settings guide",
+   "Reflectance by material, maintenance factor, AFE illuminance scale and French labour code minima."
+  ],
+  "c8": [
+   "Twelve languages, seven themes",
+   "Notes translator, hover help, spell checker, colours to your taste."
+  ],
+  "s_sub": "Screenshots of version 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "The software: unzip, then open CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "The file alone, to copy to a USB stick or a school network."
+  ],
+  "d_note": "Chrome, Edge or Firefox. Work is saved in the browser; “Save” creates a .json file to move to another computer.",
+  "gr_p": "Draw, simulate and program a GRAFCET: animated operative parts, Zelio ladder, Arduino, Python.",
+  "gr_btn": "Discover GRAFCET DUO",
+  "pdf_p": "Read, annotate and fill in PDFs, draw electrical diagrams, GRAFCETs and house plans.",
+  "k_sub": "CÂBLE DUO is free and will stay free. A coffee on ko-fi helps keep it alive.",
+  "lux_btn": "Discover LUX DUO"
+ },
+ "es": {
+  "n_feat": "Funciones",
+  "n_dl": "Descargar",
+  "kicker": "Software libre · GNU GPL v3",
+  "b_online": "Abrir en línea",
+  "dl": "Descargar",
+  "s_h": "En imágenes",
+  "d_h": "Descargar",
+  "d_sub": "Gratis, sin cuenta, sin publicidad.",
+  "g_win": "Windows",
+  "w_setup": "Instalador (.exe)",
+  "w_portable": "Portable (.exe)",
+  "w_zip": "Portátil (.zip) — recomendado en el centro",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — todas las distribuciones",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "Sin instalación",
+  "d_online": [
+   "Versión en línea",
+   "Nada que descargar: se abre en el navegador."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 o Pi 5 con Raspberry Pi OS de 64 bits: un puesto de taller económico. Instalación: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 bits",
+  "unsigned": "Versiones sin firma: en Windows, «Más información» → «Ejecutar de todas formas»; en Mac, clic derecho → Abrir.",
+  "o_h": "Los otros programas DUO",
+  "o_sub": "Gratuitos y libres, para el aula y el taller.",
+  "photo": "fotos",
+  "sol_btn": "Descubrir SOLAR DUO",
+  "sol_p": "Dimensionar una instalación solar fotovoltaica: paneles, baterías, reguladores, inversores, protecciones y esquema.",
+  "p_btn": "Descubrir PDF DUO",
+  "k_h": "Apoyar el proyecto",
+  "k_btn": "Apoyar en ko-fi",
+  "k_mail": "Escribir al autor",
+  "k_git": "El código en GitHub",
+  "k_bug": "Señalar un problema",
+  "d_notice": [
+   "Manual ilustrado",
+   "HTML y PDF, en doce idiomas."
+  ],
+  "n_notice": "Manual",
+  "b_notice": "Leer el manual",
+  "foot": "Jacques Branas, en colaboración con Claude.ai — licencia GNU GPL v3",
+  "more": "Del mismo autor",
+  "loc": "es-ES",
+  "d1": "descarga",
+  "dn": "descargas",
+  "dlFor": "Descargar para ",
+  "pick": "Elija su sistema en la lista.",
+  "mob": "En el teléfono o la tableta, use la versión en línea.",
+  "ok": "Versión detectada para su ordenador.",
+  "allv": "Todas las versiones",
+  "soon": "próximamente",
+  "cached": "Último total conocido (sin conexión)",
+  "counter_title": "Descargas de versiones publicadas en GitHub",
+  "n_img": "Imágenes",
+  "ver": "Versión 1.0.0",
+  "lead": "Calcule la iluminación de un local, implante las luminarias y entregue al taller un plano acotado listo para instalar — en el espíritu de DIALux Light.",
+  "rot": [
+   "Plano acotado para el taller",
+   "Curvas isolux",
+   "Informe PDF para el cliente",
+   "Catálogos Philips y LEDVANCE",
+   "Interdistancia comprobada"
+  ],
+  "scroll": "Descubrir",
+  "st1": "idiomas",
+  "st2": "luminarias integradas",
+  "st3": "páginas de informe",
+  "st4": "€ — gratis, sin cuenta",
+  "new_h": "Primera versión pública: 1.0.0",
+  "new_p": "Cálculo punto por punto y método del factor de utilización, plano acotado, curvas isolux, catálogo integrado, informe PDF y exportación DXF, en doce idiomas.",
+  "f_h": "Todo para la iluminación interior",
+  "f_sub": "Un solo archivo HTML: nada que instalar, y funciona incluso sin Internet.",
+  "c1": [
+   "Número de luminarias",
+   "Cálculo punto por punto y método del factor de utilización (K, J, d, F, N); búsqueda automática del número mínimo."
+  ],
+  "c2": [
+   "Plano acotado para el taller",
+   "Cotas en cadena y acumuladas desde el origen, bordes de las luminarias para los recortes, exportación DXF."
+  ],
+  "c3": [
+   "Curvas isolux",
+   "Em, Emin, U0, falsos colores y valores en puntos, comparados con los objetivos elegidos."
+  ],
+  "c4": [
+   "Catálogos de fabricantes",
+   "Philips y LEDVANCE integrados sin Internet; importación LDT, IES y GLDF de cualquier fabricante."
+  ],
+  "c5": [
+   "Interdistancia máxima",
+   "Comprobada automáticamente: separación entre luminarias y distancia a los muros (de m/3 a m/2)."
+  ],
+  "c6": [
+   "Informe PDF para el cliente",
+   "Portada con logotipo, cálculo detallado, planos, lista de materiales valorada, instrucciones de montaje y ficha de la luminaria."
+  ],
+  "c7": [
+   "Guía de ajustes",
+   "Reflexión por material, factor de mantenimiento, escala de iluminancias AFE y mínimos del código laboral francés."
+  ],
+  "c8": [
+   "Doce idiomas, siete temas",
+   "Traductor de notas, ayuda al pasar el ratón, corrector ortográfico, colores a su gusto."
+  ],
+  "s_sub": "Capturas de la versión 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "El programa: descomprimir y abrir CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "El archivo solo, para copiar en una memoria USB o en la red del centro."
+  ],
+  "d_note": "Chrome, Edge o Firefox. El trabajo se guarda en el navegador; «Guardar» crea un archivo .json para cambiar de ordenador.",
+  "gr_p": "Dibujar, simular y programar un GRAFCET: partes operativas animadas, ladder Zelio, Arduino, Python.",
+  "gr_btn": "Descubrir GRAFCET DUO",
+  "pdf_p": "Leer, anotar y rellenar PDF, dibujar esquemas eléctricos, GRAFCET y planos de vivienda.",
+  "k_sub": "CÂBLE DUO es gratuito y lo seguirá siendo. Un café en ko-fi ayuda a mantenerlo vivo.",
+  "lux_btn": "Descubrir LUX DUO"
+ },
+ "pt": {
+  "n_feat": "Funções",
+  "n_dl": "Transferir",
+  "kicker": "Software livre · GNU GPL v3",
+  "b_online": "Abrir online",
+  "dl": "Transferir",
+  "s_h": "Em imagens",
+  "d_h": "Transferir",
+  "d_sub": "Gratuito, sem conta, sem publicidade.",
+  "g_win": "Windows",
+  "w_setup": "Instalador (.exe)",
+  "w_portable": "Portátil (.exe)",
+  "w_zip": "Portátil (.zip) — recomendado na escola",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — todas as distribuições",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "Sem instalação",
+  "d_online": [
+   "Versão online",
+   "Nada a transferir: abre no navegador."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 ou Pi 5 com Raspberry Pi OS de 64 bits: um posto de oficina barato. Instalação: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 bits",
+  "unsigned": "Versões não assinadas: no Windows, «Mais informações» → «Executar mesmo assim»; no Mac, clique direito → Abrir.",
+  "o_h": "Os outros programas DUO",
+  "o_sub": "Gratuitos e livres, para a sala de aula e a oficina.",
+  "photo": "fotos",
+  "sol_btn": "Descobrir o SOLAR DUO",
+  "sol_p": "Dimensionar uma instalação solar fotovoltaica: painéis, baterias, reguladores, inversores, proteções e esquema.",
+  "p_btn": "Descobrir o PDF DUO",
+  "k_h": "Apoiar o projeto",
+  "k_btn": "Apoiar no ko-fi",
+  "k_mail": "Escrever ao autor",
+  "k_git": "O código no GitHub",
+  "k_bug": "Assinalar um problema",
+  "d_notice": [
+   "Manual ilustrado",
+   "HTML e PDF, em doze idiomas."
+  ],
+  "n_notice": "Manual",
+  "b_notice": "Ler o manual",
+  "foot": "Jacques Branas, em colaboração com o Claude.ai — licença GNU GPL v3",
+  "more": "Do mesmo autor",
+  "loc": "pt-PT",
+  "d1": "transferência",
+  "dn": "transferências",
+  "dlFor": "Transferir para ",
+  "pick": "Escolha o seu sistema na lista.",
+  "mob": "No telemóvel ou tablet, use a versão online.",
+  "ok": "Versão detetada para o seu computador.",
+  "allv": "Todas as versões",
+  "soon": "em breve",
+  "cached": "Último total conhecido (offline)",
+  "counter_title": "Transferências das versões publicadas no GitHub",
+  "n_img": "Imagens",
+  "ver": "Versão 1.0.0",
+  "lead": "Calcule a iluminação de uma sala, implante as luminárias e entregue à oficina uma planta cotada pronta a instalar — no espírito do DIALux Light.",
+  "rot": [
+   "Planta cotada para a oficina",
+   "Curvas isolux",
+   "Relatório PDF para o cliente",
+   "Catálogos Philips e LEDVANCE",
+   "Espaçamento verificado"
+  ],
+  "scroll": "Descobrir",
+  "st1": "idiomas",
+  "st2": "luminárias integradas",
+  "st3": "páginas de relatório",
+  "st4": "€ — grátis, sem conta",
+  "new_h": "Primeira versão pública: 1.0.0",
+  "new_p": "Cálculo ponto a ponto e método do fator de utilização, planta cotada, curvas isolux, catálogo integrado, relatório PDF e exportação DXF, em doze idiomas.",
+  "f_h": "Tudo para a iluminação interior",
+  "f_sub": "Um único ficheiro HTML: nada a instalar, e funciona mesmo sem Internet.",
+  "c1": [
+   "Número de luminárias",
+   "Cálculo ponto a ponto e método do fator de utilização (K, J, d, F, N); procura automática do número mínimo."
+  ],
+  "c2": [
+   "Planta cotada para a oficina",
+   "Cotas em cadeia e acumuladas a partir da origem, bordas das luminárias para os recortes, exportação DXF."
+  ],
+  "c3": [
+   "Curvas isolux",
+   "Em, Emin, U0, falsas cores e valores nos pontos, comparados com os objetivos escolhidos."
+  ],
+  "c4": [
+   "Catálogos de fabricantes",
+   "Philips e LEDVANCE integrados sem Internet; importação LDT, IES e GLDF de qualquer fabricante."
+  ],
+  "c5": [
+   "Espaçamento máximo",
+   "Verificado automaticamente: distância entre luminárias e às paredes (de m/3 a m/2)."
+  ],
+  "c6": [
+   "Relatório PDF para o cliente",
+   "Capa com logótipo, cálculo detalhado, plantas, lista de material orçamentada, instruções de montagem e ficha da luminária."
+  ],
+  "c7": [
+   "Guia de configuração",
+   "Refletância por material, fator de manutenção, escala de iluminâncias AFE e mínimos do código do trabalho francês."
+  ],
+  "c8": [
+   "Doze idiomas, sete temas",
+   "Tradutor das notas, ajuda ao passar o rato, corretor ortográfico, cores ao seu gosto."
+  ],
+  "s_sub": "Capturas da versão 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "O programa: descompactar e abrir CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "O ficheiro sozinho, para copiar para uma pen USB ou para a rede da escola."
+  ],
+  "d_note": "Chrome, Edge ou Firefox. O trabalho é guardado no navegador; «Guardar» cria um ficheiro .json para mudar de computador.",
+  "gr_p": "Desenhar, simular e programar um GRAFCET: partes operativas animadas, ladder Zelio, Arduino, Python.",
+  "gr_btn": "Descobrir GRAFCET DUO",
+  "pdf_p": "Ler, anotar e preencher PDF, desenhar esquemas elétricos, GRAFCET e plantas de habitação.",
+  "k_sub": "O CÂBLE DUO é gratuito e continuará a ser. Um café no ko-fi ajuda a mantê-lo vivo.",
+  "lux_btn": "Descobrir LUX DUO"
+ },
+ "de": {
+  "n_feat": "Funktionen",
+  "n_dl": "Herunterladen",
+  "kicker": "Freie Software · GNU GPL v3",
+  "b_online": "Online öffnen",
+  "dl": "Herunterladen",
+  "s_h": "In Bildern",
+  "d_h": "Herunterladen",
+  "d_sub": "Kostenlos, ohne Konto, ohne Werbung.",
+  "g_win": "Windows",
+  "w_setup": "Installationsprogramm (.exe)",
+  "w_portable": "Portabel (.exe)",
+  "w_zip": "Portabel (.zip) — für Schulnetze empfohlen",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — alle Distributionen",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "Ohne Installation",
+  "d_online": [
+   "Online-Version",
+   "Nichts herunterzuladen: öffnet sich im Browser."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 oder Pi 5 mit Raspberry Pi OS 64 Bit: ein günstiger Werkstattrechner. Installation: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 Bit",
+  "unsigned": "Nicht signierte Versionen: unter Windows „Weitere Informationen“ → „Trotzdem ausführen“; auf dem Mac Rechtsklick → Öffnen.",
+  "o_h": "Die anderen DUO-Programme",
+  "o_sub": "Kostenlos und frei, für Unterricht und Werkstatt.",
+  "photo": "Fotos",
+  "sol_btn": "SOLAR DUO entdecken",
+  "sol_p": "Eine Photovoltaikanlage auslegen: Module, Batterien, Laderegler, Wechselrichter, Schutzorgane und Schaltplan.",
+  "p_btn": "PDF DUO entdecken",
+  "k_h": "Das Projekt unterstützen",
+  "k_btn": "Auf ko-fi unterstützen",
+  "k_mail": "Dem Autor schreiben",
+  "k_git": "Der Code auf GitHub",
+  "k_bug": "Problem melden",
+  "d_notice": [
+   "Bebilderte Anleitung",
+   "HTML und PDF, in zwölf Sprachen."
+  ],
+  "n_notice": "Anleitung",
+  "b_notice": "Anleitung lesen",
+  "foot": "Jacques Branas, in Zusammenarbeit mit Claude.ai — Lizenz GNU GPL v3",
+  "more": "Vom selben Autor",
+  "loc": "de-DE",
+  "d1": "Download",
+  "dn": "Downloads",
+  "dlFor": "Herunterladen für ",
+  "pick": "Wählen Sie Ihr System in der Liste.",
+  "mob": "Auf Handy oder Tablet die Online-Version verwenden.",
+  "ok": "Version für Ihren Computer erkannt.",
+  "allv": "Alle Versionen",
+  "soon": "demnächst",
+  "cached": "Letzter bekannter Gesamtstand (offline)",
+  "counter_title": "Downloads veröffentlichter GitHub-Versionen",
+  "n_img": "Bilder",
+  "ver": "Version 1.0.0",
+  "lead": "Berechnen Sie die Beleuchtung eines Raumes, platzieren Sie die Leuchten und geben Sie der Werkstatt einen bemaßten Plan zur Montage — im Geist von DIALux Light.",
+  "rot": [
+   "Bemaßter Plan für die Werkstatt",
+   "Isoluxkurven",
+   "Kundenbericht als PDF",
+   "Kataloge von Philips und LEDVANCE",
+   "Abstände geprüft"
+  ],
+  "scroll": "Entdecken",
+  "st1": "Sprachen",
+  "st2": "integrierte Leuchten",
+  "st3": "Seiten Kundenbericht",
+  "st4": "€ — kostenlos, ohne Konto",
+  "new_h": "Erste öffentliche Version: 1.0.0",
+  "new_p": "Punkt-für-Punkt-Berechnung und Wirkungsgradverfahren, bemaßter Plan, Isoluxkurven, integrierter Katalog, PDF-Kundenbericht und DXF-Export, in zwölf Sprachen.",
+  "f_h": "Alles für die Innenbeleuchtung",
+  "f_sub": "Eine einzige HTML-Datei: nichts zu installieren, und sie funktioniert sogar ohne Internet.",
+  "c1": [
+   "Anzahl der Leuchten",
+   "Punkt-für-Punkt-Berechnung und Wirkungsgradverfahren (K, J, d, F, N); automatische Suche nach der Mindestanzahl."
+  ],
+  "c2": [
+   "Bemaßter Plan für die Werkstatt",
+   "Ketten- und Bezugsmaße ab dem Ursprung, Leuchtenkanten für die Ausschnitte, DXF-Export."
+  ],
+  "c3": [
+   "Isoluxkurven",
+   "Em, Emin, U0, Falschfarben und Punktwerte, verglichen mit den gewählten Zielen."
+  ],
+  "c4": [
+   "Herstellerkataloge",
+   "Philips und LEDVANCE ohne Internet integriert; Import von LDT, IES und GLDF aller Hersteller."
+  ],
+  "c5": [
+   "Maximaler Leuchtenabstand",
+   "Automatisch geprüft: Abstände zwischen den Leuchten und zu den Wänden (m/3 bis m/2)."
+  ],
+  "c6": [
+   "Kundenbericht als PDF",
+   "Deckblatt mit Logo, ausführliche Berechnung, Pläne, Stückliste mit Preisen, Montageanleitung und Leuchtendatenblatt."
+  ],
+  "c7": [
+   "Einstellhilfe",
+   "Reflexionsgrade nach Material, Wartungsfaktor, AFE-Beleuchtungsstärken und Mindestwerte des französischen Arbeitsrechts."
+  ],
+  "c8": [
+   "Zwölf Sprachen, sieben Themen",
+   "Übersetzer für Notizen, Hilfe beim Überfahren, Rechtschreibprüfung, Farben nach Wunsch."
+  ],
+  "s_sub": "Bildschirmfotos der Version 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "Die Software: entpacken und CABLE-DUO.html öffnen."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "Nur die Datei, zum Kopieren auf einen USB-Stick oder ins Schulnetz."
+  ],
+  "d_note": "Chrome, Edge oder Firefox. Die Arbeit wird im Browser gespeichert; „Speichern“ erzeugt eine .json-Datei für einen anderen Computer.",
+  "gr_p": "Einen GRAFCET zeichnen, simulieren und programmieren: animierte Anlagen, Zelio-Ladder, Arduino, Python.",
+  "gr_btn": "GRAFCET DUO entdecken",
+  "pdf_p": "PDFs lesen, kommentieren und ausfüllen, Schaltpläne, GRAFCETs und Wohnungspläne zeichnen.",
+  "k_sub": "CÂBLE DUO ist kostenlos und bleibt es. Ein Kaffee auf ko-fi hilft, es am Leben zu halten.",
+  "lux_btn": "LUX DUO entdecken"
+ },
+ "it": {
+  "n_feat": "Funzioni",
+  "n_dl": "Scarica",
+  "kicker": "Software libero · GNU GPL v3",
+  "b_online": "Apri online",
+  "dl": "Scarica",
+  "s_h": "In immagini",
+  "d_h": "Scarica",
+  "d_sub": "Gratuito, senza account, senza pubblicità.",
+  "g_win": "Windows",
+  "w_setup": "Programma di installazione (.exe)",
+  "w_portable": "Portatile (.exe)",
+  "w_zip": "Portatile (.zip) — consigliato a scuola",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — tutte le distribuzioni",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "Senza installazione",
+  "d_online": [
+   "Versione online",
+   "Niente da scaricare: si apre nel browser."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 o Pi 5 con Raspberry Pi OS a 64 bit: una postazione da laboratorio economica. Installazione: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 bit",
+  "unsigned": "Versioni non firmate: su Windows, «Ulteriori informazioni» → «Esegui comunque»; su Mac, clic destro → Apri.",
+  "o_h": "Gli altri programmi DUO",
+  "o_sub": "Gratuiti e liberi, per la classe e il laboratorio.",
+  "photo": "foto",
+  "sol_btn": "Scopri SOLAR DUO",
+  "sol_p": "Dimensionare un impianto solare fotovoltaico: pannelli, batterie, regolatori, inverter, protezioni e schema.",
+  "p_btn": "Scopri PDF DUO",
+  "k_h": "Sostieni il progetto",
+  "k_btn": "Sostieni su ko-fi",
+  "k_mail": "Scrivi all'autore",
+  "k_git": "Il codice su GitHub",
+  "k_bug": "Segnala un problema",
+  "d_notice": [
+   "Manuale illustrato",
+   "HTML e PDF, in dodici lingue."
+  ],
+  "n_notice": "Manuale",
+  "b_notice": "Leggi il manuale",
+  "foot": "Jacques Branas, in collaborazione con Claude.ai — licenza GNU GPL v3",
+  "more": "Dello stesso autore",
+  "loc": "it-IT",
+  "d1": "download",
+  "dn": "download",
+  "dlFor": "Scarica per ",
+  "pick": "Scegliete il vostro sistema nell'elenco.",
+  "mob": "Su telefono o tablet, usate la versione online.",
+  "ok": "Versione rilevata per il vostro computer.",
+  "allv": "Tutte le versioni",
+  "soon": "presto disponibile",
+  "cached": "Ultimo totale noto (offline)",
+  "counter_title": "Download delle versioni pubblicate su GitHub",
+  "n_img": "Immagini",
+  "ver": "Versione 1.0.0",
+  "lead": "Calcolate l'illuminazione di un locale, disponete gli apparecchi e consegnate all'officina una pianta quotata pronta per la posa — nello spirito di DIALux Light.",
+  "rot": [
+   "Pianta quotata per l'officina",
+   "Curve isolux",
+   "Relazione PDF per il cliente",
+   "Cataloghi Philips e LEDVANCE",
+   "Interasse verificato"
+  ],
+  "scroll": "Scopri",
+  "st1": "lingue",
+  "st2": "apparecchi integrati",
+  "st3": "pagine di relazione",
+  "st4": "€ — gratuito, senza account",
+  "new_h": "Prima versione pubblica: 1.0.0",
+  "new_p": "Calcolo punto per punto e metodo del fattore di utilizzazione, pianta quotata, curve isolux, catalogo integrato, relazione PDF ed esportazione DXF, in dodici lingue.",
+  "f_h": "Tutto per l'illuminazione d'interni",
+  "f_sub": "Un solo file HTML: niente da installare, e funziona anche senza Internet.",
+  "c1": [
+   "Numero di apparecchi",
+   "Calcolo punto per punto e metodo del fattore di utilizzazione (K, J, d, F, N); ricerca automatica del numero minimo."
+  ],
+  "c2": [
+   "Pianta quotata per l'officina",
+   "Quote in serie e progressive dall'origine, bordi degli apparecchi per i fori, esportazione DXF."
+  ],
+  "c3": [
+   "Curve isolux",
+   "Em, Emin, U0, falsi colori e valori nei punti, confrontati con gli obiettivi scelti."
+  ],
+  "c4": [
+   "Cataloghi dei produttori",
+   "Philips e LEDVANCE integrati senza Internet; importazione LDT, IES e GLDF di qualsiasi produttore."
+  ],
+  "c5": [
+   "Interasse massimo",
+   "Verificato automaticamente: distanza tra gli apparecchi e dalle pareti (da m/3 a m/2)."
+  ],
+  "c6": [
+   "Relazione PDF per il cliente",
+   "Copertina con logo, calcolo dettagliato, piante, distinta dei materiali con prezzi, istruzioni di posa e scheda dell'apparecchio."
+  ],
+  "c7": [
+   "Guida alle impostazioni",
+   "Riflessione per materiale, fattore di manutenzione, scala degli illuminamenti AFE e minimi del codice del lavoro francese."
+  ],
+  "c8": [
+   "Dodici lingue, sette temi",
+   "Traduttore delle note, aiuto al passaggio del mouse, correttore ortografico, colori a piacere."
+  ],
+  "s_sub": "Schermate della versione 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "Il programma: decomprimere e aprire CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "Il solo file, da copiare su una chiavetta USB o nella rete della scuola."
+  ],
+  "d_note": "Chrome, Edge o Firefox. Il lavoro è salvato nel browser; «Salva» crea un file .json per cambiare computer.",
+  "gr_p": "Disegnare, simulare e programmare un GRAFCET: parti operative animate, ladder Zelio, Arduino, Python.",
+  "gr_btn": "Scopri GRAFCET DUO",
+  "pdf_p": "Leggere, annotare e compilare PDF, disegnare schemi elettrici, GRAFCET e piante di abitazioni.",
+  "k_sub": "CÂBLE DUO è gratuito e lo resterà. Un caffè su ko-fi aiuta a mantenerlo vivo.",
+  "lux_btn": "Scopri LUX DUO"
+ },
+ "el": {
+  "n_feat": "Λειτουργίες",
+  "n_dl": "Λήψη",
+  "kicker": "Ελεύθερο λογισμικό · GNU GPL v3",
+  "b_online": "Άνοιγμα online",
+  "dl": "Λήψη",
+  "s_h": "Σε εικόνες",
+  "d_h": "Λήψη",
+  "d_sub": "Δωρεάν, χωρίς λογαριασμό, χωρίς διαφημίσεις.",
+  "g_win": "Windows",
+  "w_setup": "Πρόγραμμα εγκατάστασης (.exe)",
+  "w_portable": "Φορητό (.exe)",
+  "w_zip": "Φορητή (.zip) — προτείνεται στο σχολείο",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — όλες οι διανομές",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "Χωρίς εγκατάσταση",
+  "d_online": [
+   "Έκδοση online",
+   "Τίποτα για λήψη: ανοίγει στον φυλλομετρητή."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 ή Pi 5 με Raspberry Pi OS 64 bit: ένας οικονομικός σταθμός εργαστηρίου. Εγκατάσταση: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 bit",
+  "unsigned": "Μη υπογεγραμμένες εκδόσεις: στα Windows, «Περισσότερες πληροφορίες» → «Εκτέλεση οπωσδήποτε»· στο Mac, δεξί κλικ → Άνοιγμα.",
+  "o_h": "Τα άλλα προγράμματα DUO",
+  "o_sub": "Δωρεάν και ελεύθερα, για την τάξη και το εργαστήριο.",
+  "photo": "φωτογραφίες",
+  "sol_btn": "Γνωρίστε το SOLAR DUO",
+  "sol_p": "Διαστασιολόγηση φωτοβολταϊκής εγκατάστασης: πάνελ, μπαταρίες, ρυθμιστές, μετατροπείς, προστασίες και σχέδιο.",
+  "p_btn": "Γνωρίστε το PDF DUO",
+  "k_h": "Υποστηρίξτε το έργο",
+  "k_btn": "Υποστήριξη στο ko-fi",
+  "k_mail": "Γράψτε στον δημιουργό",
+  "k_git": "Ο κώδικας στο GitHub",
+  "k_bug": "Αναφορά προβλήματος",
+  "d_notice": [
+   "Εικονογραφημένο εγχειρίδιο",
+   "HTML και PDF, σε δώδεκα γλώσσες."
+  ],
+  "n_notice": "Εγχειρίδιο",
+  "b_notice": "Διαβάστε το εγχειρίδιο",
+  "foot": "Jacques Branas, σε συνεργασία με το Claude.ai — άδεια GNU GPL v3",
+  "more": "Από τον ίδιο δημιουργό",
+  "loc": "el-GR",
+  "d1": "λήψη",
+  "dn": "λήψεις",
+  "dlFor": "Λήψη για ",
+  "pick": "Επιλέξτε το σύστημά σας από τη λίστα.",
+  "mob": "Σε κινητό ή tablet, χρησιμοποιήστε την έκδοση online.",
+  "ok": "Εντοπίστηκε η έκδοση για τον υπολογιστή σας.",
+  "allv": "Όλες οι εκδόσεις",
+  "soon": "σύντομα",
+  "cached": "Τελευταίο γνωστό σύνολο (εκτός σύνδεσης)",
+  "counter_title": "Λήψεις δημοσιευμένων εκδόσεων GitHub",
+  "n_img": "Εικόνες",
+  "ver": "Έκδοση 1.0.0",
+  "lead": "Υπολογίστε τον φωτισμό ενός χώρου, τοποθετήστε τα φωτιστικά και δώστε στο συνεργείο ένα σχέδιο με διαστάσεις έτοιμο για εγκατάσταση — στο πνεύμα του DIALux Light.",
+  "rot": [
+   "Σχέδιο με διαστάσεις για το συνεργείο",
+   "Καμπύλες ισοφωτισμού",
+   "Αναφορά PDF για τον πελάτη",
+   "Κατάλογοι Philips και LEDVANCE",
+   "Έλεγχος αποστάσεων"
+  ],
+  "scroll": "Ανακαλύψτε",
+  "st1": "γλώσσες",
+  "st2": "ενσωματωμένα φωτιστικά",
+  "st3": "σελίδες αναφοράς",
+  "st4": "€ — δωρεάν, χωρίς λογαριασμό",
+  "new_h": "Πρώτη δημόσια έκδοση: 1.0.0",
+  "new_p": "Υπολογισμός σημείο προς σημείο και μέθοδος συντελεστή χρησιμοποίησης, σχέδιο με διαστάσεις, καμπύλες ισοφωτισμού, ενσωματωμένος κατάλογος, αναφορά PDF και εξαγωγή DXF, σε δώδεκα γλώσσες.",
+  "f_h": "Όλα για τον εσωτερικό φωτισμό",
+  "f_sub": "Ένα μόνο αρχείο HTML: τίποτα για εγκατάσταση, και λειτουργεί ακόμη και χωρίς Internet.",
+  "c1": [
+   "Αριθμός φωτιστικών",
+   "Υπολογισμός σημείο προς σημείο και μέθοδος συντελεστή χρησιμοποίησης (K, J, d, F, N)· αυτόματη αναζήτηση του ελάχιστου αριθμού."
+  ],
+  "c2": [
+   "Σχέδιο με διαστάσεις για το συνεργείο",
+   "Αλυσιδωτές και αθροιστικές διαστάσεις από την αρχή, άκρα φωτιστικών για τα ανοίγματα, εξαγωγή DXF."
+  ],
+  "c3": [
+   "Καμπύλες ισοφωτισμού",
+   "Em, Emin, U0, ψευδοχρώματα και τιμές σε σημεία, σε σύγκριση με τους στόχους."
+  ],
+  "c4": [
+   "Κατάλογοι κατασκευαστών",
+   "Philips και LEDVANCE ενσωματωμένοι χωρίς Internet· εισαγωγή LDT, IES και GLDF κάθε κατασκευαστή."
+  ],
+  "c5": [
+   "Μέγιστη απόσταση",
+   "Ελέγχεται αυτόματα: αποστάσεις μεταξύ φωτιστικών και από τους τοίχους (από m/3 έως m/2)."
+  ],
+  "c6": [
+   "Αναφορά PDF για τον πελάτη",
+   "Εξώφυλλο με λογότυπο, αναλυτικός υπολογισμός, σχέδια, κοστολογημένη λίστα υλικών, οδηγίες τοποθέτησης και φύλλο φωτιστικού."
+  ],
+  "c7": [
+   "Οδηγός ρυθμίσεων",
+   "Ανακλαστικότητα ανά υλικό, συντελεστής συντήρησης, κλίμακα φωτισμού AFE και ελάχιστα του γαλλικού εργατικού κώδικα."
+  ],
+  "c8": [
+   "Δώδεκα γλώσσες, επτά θέματα",
+   "Μεταφραστής σημειώσεων, βοήθεια με το ποντίκι, ορθογραφικός έλεγχος, χρώματα της αρεσκείας σας."
+  ],
+  "s_sub": "Στιγμιότυπα της έκδοσης 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "Το πρόγραμμα: αποσυμπιέστε και ανοίξτε το CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "Μόνο το αρχείο, για αντιγραφή σε USB ή στο δίκτυο του σχολείου."
+  ],
+  "d_note": "Chrome, Edge ή Firefox. Η εργασία αποθηκεύεται στο πρόγραμμα περιήγησης· η «Αποθήκευση» δημιουργεί αρχείο .json για άλλον υπολογιστή.",
+  "gr_p": "Σχεδίαση, προσομοίωση και προγραμματισμός GRAFCET: κινούμενα συστήματα, ladder Zelio, Arduino, Python.",
+  "gr_btn": "Ανακαλύψτε το GRAFCET DUO",
+  "pdf_p": "Ανάγνωση, σχολιασμός και συμπλήρωση PDF, σχεδίαση ηλεκτρολογικών σχεδίων, GRAFCET και κατόψεων κατοικιών.",
+  "k_sub": "Το CÂBLE DUO είναι δωρεάν και θα παραμείνει. Ένας καφές στο ko-fi βοηθά να συνεχίσει.",
+  "lux_btn": "Ανακαλύψτε το LUX DUO"
+ },
+ "zh": {
+  "n_feat": "功能",
+  "n_dl": "下载",
+  "kicker": "自由软件 · GNU GPL v3",
+  "b_online": "在线打开",
+  "dl": "下载",
+  "s_h": "截图",
+  "d_h": "下载",
+  "d_sub": "免费，无需账号，无广告。",
+  "g_win": "Windows",
+  "w_setup": "安装程序 (.exe)",
+  "w_portable": "便携版 (.exe)",
+  "w_zip": "便携版 (.zip) — 推荐学校使用",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1、M2、M3…)",
+  "m_arm_zip": "Apple Silicon (M1、M2、M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — 所有发行版",
+  "l_deb": ".deb — Ubuntu、Debian、Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "无需安装",
+  "d_online": [
+   "在线版本",
+   "无需下载：在浏览器中打开。"
+  ],
+  "r_h": "树莓派 Raspberry Pi",
+  "r_p": "Pi 4 或 Pi 5，安装 64 位 Raspberry Pi OS：低成本的实训工位。安装：sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 位",
+  "unsigned": "未签名版本：Windows 上点击“更多信息”→“仍要运行”；Mac 上右键 → 打开。",
+  "o_h": "其他 DUO 软件",
+  "o_sub": "免费、自由，适用于课堂和实训。",
+  "photo": "摄影",
+  "sol_btn": "了解 SOLAR DUO",
+  "sol_p": "光伏发电系统设计：组件、蓄电池、控制器、逆变器、保护装置和电路图。",
+  "p_btn": "了解 PDF DUO",
+  "k_h": "支持本项目",
+  "k_btn": "在 ko-fi 上支持",
+  "k_mail": "联系作者",
+  "k_git": "GitHub 上的代码",
+  "k_bug": "报告问题",
+  "d_notice": [
+   "图文说明",
+   "HTML 和 PDF，十二种语言。"
+  ],
+  "n_notice": "说明",
+  "b_notice": "阅读说明",
+  "foot": "Jacques Branas，与 Claude.ai 合作 —— GNU GPL v3 许可",
+  "more": "同一作者的其他软件",
+  "loc": "zh-CN",
+  "d1": "次下载",
+  "dn": "次下载",
+  "dlFor": "下载 ",
+  "pick": "请在列表中选择您的系统。",
+  "mob": "手机或平板请使用在线版本。",
+  "ok": "已识别适合您电脑的版本。",
+  "allv": "所有版本",
+  "soon": "即将推出",
+  "cached": "最近已知总数（离线）",
+  "counter_title": "GitHub 已发布版本的下载次数",
+  "n_img": "截图",
+  "ver": "版本 1.0.0",
+  "lead": "计算房间照明、布置灯具，并为车间提供可直接安装的标注图——秉承 DIALux Light 的简洁理念。",
+  "rot": [
+   "车间用标注图",
+   "等照度曲线",
+   "客户 PDF 文件",
+   "Philips 和 LEDVANCE 目录",
+   "间距自动校核"
+  ],
+  "scroll": "了解更多",
+  "st1": "种语言",
+  "st2": "款内置灯具",
+  "st3": "页客户文件",
+  "st4": "€ — 免费，无需账户",
+  "new_h": "首个公开版本：1.0.0",
+  "new_p": "逐点计算与利用系数法、标注图、等照度曲线、内置目录、客户 PDF 文件和 DXF 导出，支持十二种语言。",
+  "f_h": "室内照明所需的一切",
+  "f_sub": "只有一个 HTML 文件：无需安装，离线也能使用。",
+  "c1": [
+   "灯具数量",
+   "逐点计算与利用系数法（K、J、d、F、N）；自动查找最少数量。"
+  ],
+  "c2": [
+   "车间用标注图",
+   "自原点的连续与累计尺寸、灯具边缘开孔尺寸、DXF 导出。"
+  ],
+  "c3": [
+   "等照度曲线",
+   "Em、Emin、U0、伪彩色与各点数值，并与所选目标比较。"
+  ],
+  "c4": [
+   "制造商目录",
+   "内置 Philips 和 LEDVANCE，无需联网；可导入任何制造商的 LDT、IES 和 GLDF。"
+  ],
+  "c5": [
+   "最大间距",
+   "自动校核：灯具间距及离墙距离（m/3 至 m/2）。"
+  ],
+  "c6": [
+   "客户 PDF 文件",
+   "带标志的封面、详细计算、图纸、带价格的材料清单、安装说明和灯具资料。"
+  ],
+  "c7": [
+   "参数设置指南",
+   "各材料反射比、维护系数、AFE 照度等级及法国劳动法最低值。"
+  ],
+  "c8": [
+   "十二种语言、七种主题",
+   "备注翻译器、悬停帮助、拼写检查、自定义颜色。"
+  ],
+  "s_sub": "1.0.0 版截图",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "软件：解压后打开 CABLE-DUO.html。"
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "单个文件，可复制到 U 盘或学校网络。"
+  ],
+  "d_note": "Chrome、Edge 或 Firefox。工作保存在浏览器中；「保存」会生成 .json 文件以便换电脑使用。",
+  "gr_p": "绘制、仿真和编程 GRAFCET：动画执行机构、Zelio 梯形图、Arduino、Python。",
+  "gr_btn": "了解 GRAFCET DUO",
+  "pdf_p": "阅读、批注和填写 PDF，绘制电气图、GRAFCET 和住宅平面图。",
+  "k_sub": "CÂBLE DUO 免费并将一直免费。在 ko-fi 请一杯咖啡，帮助项目持续发展。",
+  "lux_btn": "了解 LUX DUO"
+ },
+ "ru": {
+  "n_feat": "Возможности",
+  "n_dl": "Скачать",
+  "kicker": "Свободная программа · GNU GPL v3",
+  "b_online": "Открыть онлайн",
+  "dl": "Скачать",
+  "s_h": "В картинках",
+  "d_h": "Скачать",
+  "d_sub": "Бесплатно, без учётной записи, без рекламы.",
+  "g_win": "Windows",
+  "w_setup": "Установщик (.exe)",
+  "w_portable": "Портативная версия (.exe)",
+  "w_zip": "Портативная (.zip) — для школьной сети",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — все дистрибутивы",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "Без установки",
+  "d_online": [
+   "Онлайн-версия",
+   "Ничего скачивать не нужно: открывается в браузере."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 или Pi 5 с 64-битной Raspberry Pi OS: недорогое рабочее место для мастерской. Установка: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 бит",
+  "unsigned": "Версии без подписи: в Windows «Подробнее» → «Выполнить в любом случае»; на Mac — правый щелчок → Открыть.",
+  "o_h": "Другие программы DUO",
+  "o_sub": "Бесплатные и свободные, для урока и мастерской.",
+  "photo": "фото",
+  "sol_btn": "Узнать о SOLAR DUO",
+  "sol_p": "Расчёт солнечной фотоэлектрической установки: панели, аккумуляторы, контроллеры, инверторы, защита и схема.",
+  "p_btn": "Узнать о PDF DUO",
+  "k_h": "Поддержать проект",
+  "k_btn": "Поддержать на ko-fi",
+  "k_mail": "Написать автору",
+  "k_git": "Код на GitHub",
+  "k_bug": "Сообщить о проблеме",
+  "d_notice": [
+   "Иллюстрированное руководство",
+   "HTML и PDF на двенадцати языках."
+  ],
+  "n_notice": "Руководство",
+  "b_notice": "Читать руководство",
+  "foot": "Jacques Branas, в сотрудничестве с Claude.ai — лицензия GNU GPL v3",
+  "more": "От того же автора",
+  "loc": "ru-RU",
+  "d1": "загрузка",
+  "dn": "загрузок",
+  "dlFor": "Скачать для ",
+  "pick": "Выберите свою систему в списке.",
+  "mob": "На телефоне или планшете используйте онлайн-версию.",
+  "ok": "Определена версия для вашего компьютера.",
+  "allv": "Все версии",
+  "soon": "скоро",
+  "cached": "Последний известный итог (офлайн)",
+  "counter_title": "Загрузки опубликованных версий GitHub",
+  "n_img": "Скриншоты",
+  "ver": "Версия 1.0.0",
+  "lead": "Рассчитайте освещение помещения, расставьте светильники и передайте мастерской план с размерами, готовый к монтажу, — в духе DIALux Light.",
+  "rot": [
+   "План с размерами для мастерской",
+   "Кривые изолюкс",
+   "PDF-отчёт для заказчика",
+   "Каталоги Philips и LEDVANCE",
+   "Проверка расстояний"
+  ],
+  "scroll": "Подробнее",
+  "st1": "языков",
+  "st2": "встроенных светильников",
+  "st3": "страниц отчёта",
+  "st4": "€ — бесплатно, без регистрации",
+  "new_h": "Первая публичная версия: 1.0.0",
+  "new_p": "Точечный расчёт и метод коэффициента использования, план с размерами, кривые изолюкс, встроенный каталог, PDF-отчёт и экспорт DXF на двенадцати языках.",
+  "f_h": "Всё для внутреннего освещения",
+  "f_sub": "Один HTML-файл: ничего не нужно устанавливать, работает даже без Интернета.",
+  "c1": [
+   "Число светильников",
+   "Точечный расчёт и метод коэффициента использования (K, J, d, F, N); автоматический поиск минимального числа."
+  ],
+  "c2": [
+   "План с размерами для мастерской",
+   "Цепные и накопительные размеры от начала координат, края светильников для вырезов, экспорт DXF."
+  ],
+  "c3": [
+   "Кривые изолюкс",
+   "Em, Emin, U0, условные цвета и значения в точках в сравнении с целями."
+  ],
+  "c4": [
+   "Каталоги производителей",
+   "Philips и LEDVANCE встроены без Интернета; импорт LDT, IES и GLDF любых производителей."
+  ],
+  "c5": [
+   "Максимальное расстояние",
+   "Проверяется автоматически: расстояния между светильниками и до стен (от m/3 до m/2)."
+  ],
+  "c6": [
+   "PDF-отчёт для заказчика",
+   "Титульный лист с логотипом, подробный расчёт, планы, спецификация с ценами, инструкция по монтажу и паспорт светильника."
+  ],
+  "c7": [
+   "Руководство по параметрам",
+   "Отражение по материалам, коэффициент эксплуатации, шкала освещённости AFE и минимумы Трудового кодекса Франции."
+  ],
+  "c8": [
+   "Двенадцать языков, семь тем",
+   "Переводчик заметок, подсказки при наведении, проверка орфографии, цвета на ваш вкус."
+  ],
+  "s_sub": "Скриншоты версии 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "Программа: распакуйте и откройте CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "Только файл — для USB-накопителя или школьной сети."
+  ],
+  "d_note": "Chrome, Edge или Firefox. Работа сохраняется в браузере; «Сохранить» создаёт файл .json для переноса на другой компьютер.",
+  "gr_p": "Рисование, моделирование и программирование GRAFCET: анимированные установки, ladder Zelio, Arduino, Python.",
+  "gr_btn": "Узнать о GRAFCET DUO",
+  "pdf_p": "Чтение, аннотирование и заполнение PDF, электрические схемы, GRAFCET и планы жилья.",
+  "k_sub": "CÂBLE DUO бесплатен и останется бесплатным. Чашка кофе на ko-fi помогает проекту жить.",
+  "lux_btn": "Узнать о LUX DUO"
+ },
+ "uk": {
+  "n_feat": "Можливості",
+  "n_dl": "Завантажити",
+  "kicker": "Вільна програма · GNU GPL v3",
+  "b_online": "Відкрити онлайн",
+  "dl": "Завантажити",
+  "s_h": "У зображеннях",
+  "d_h": "Завантажити",
+  "d_sub": "Безкоштовно, без облікового запису, без реклами.",
+  "g_win": "Windows",
+  "w_setup": "Інсталятор (.exe)",
+  "w_portable": "Портативна версія (.exe)",
+  "w_zip": "Портативна (.zip) — для шкільної мережі",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — усі дистрибутиви",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "Без встановлення",
+  "d_online": [
+   "Онлайн-версія",
+   "Нічого завантажувати не треба: відкривається в браузері."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 або Pi 5 з 64-бітною Raspberry Pi OS: недороге робоче місце для майстерні. Встановлення: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 біт",
+  "unsigned": "Версії без підпису: у Windows «Докладніше» → «Однаково запустити»; на Mac — правий клік → Відкрити.",
+  "o_h": "Інші програми DUO",
+  "o_sub": "Безкоштовні й вільні, для уроку та майстерні.",
+  "photo": "фото",
+  "sol_btn": "Дізнатися про SOLAR DUO",
+  "sol_p": "Розрахунок сонячної фотоелектричної установки: панелі, акумулятори, контролери, інвертори, захист і схема.",
+  "p_btn": "Дізнатися про PDF DUO",
+  "k_h": "Підтримати проєкт",
+  "k_btn": "Підтримати на ko-fi",
+  "k_mail": "Написати автору",
+  "k_git": "Код на GitHub",
+  "k_bug": "Повідомити про проблему",
+  "d_notice": [
+   "Ілюстрований посібник",
+   "HTML і PDF дванадцятьма мовами."
+  ],
+  "n_notice": "Посібник",
+  "b_notice": "Читати посібник",
+  "foot": "Jacques Branas, у співпраці з Claude.ai — ліцензія GNU GPL v3",
+  "more": "Від того ж автора",
+  "loc": "uk-UA",
+  "d1": "завантаження",
+  "dn": "завантажень",
+  "dlFor": "Завантажити для ",
+  "pick": "Виберіть свою систему у списку.",
+  "mob": "На телефоні чи планшеті використовуйте онлайн-версію.",
+  "ok": "Визначено версію для вашого комп'ютера.",
+  "allv": "Усі версії",
+  "soon": "незабаром",
+  "cached": "Останній відомий підсумок (офлайн)",
+  "counter_title": "Завантаження опублікованих версій GitHub",
+  "n_img": "Знімки",
+  "ver": "Версія 1.0.0",
+  "lead": "Розрахуйте освітлення приміщення, розставте світильники й передайте майстерні план із розмірами, готовий до монтажу, — у дусі DIALux Light.",
+  "rot": [
+   "План із розмірами для майстерні",
+   "Криві ізолюкс",
+   "PDF-звіт для замовника",
+   "Каталоги Philips і LEDVANCE",
+   "Перевірка відстаней"
+  ],
+  "scroll": "Докладніше",
+  "st1": "мов",
+  "st2": "вбудованих світильників",
+  "st3": "сторінок звіту",
+  "st4": "€ — безкоштовно, без реєстрації",
+  "new_h": "Перша публічна версія: 1.0.0",
+  "new_p": "Точковий розрахунок і метод коефіцієнта використання, план із розмірами, криві ізолюкс, вбудований каталог, PDF-звіт та експорт DXF дванадцятьма мовами.",
+  "f_h": "Усе для внутрішнього освітлення",
+  "f_sub": "Один HTML-файл: нічого не треба встановлювати, працює навіть без Інтернету.",
+  "c1": [
+   "Кількість світильників",
+   "Точковий розрахунок і метод коефіцієнта використання (K, J, d, F, N); автоматичний пошук мінімальної кількості."
+  ],
+  "c2": [
+   "План із розмірами для майстерні",
+   "Ланцюгові й накопичувальні розміри від початку координат, краї світильників для вирізів, експорт DXF."
+  ],
+  "c3": [
+   "Криві ізолюкс",
+   "Em, Emin, U0, умовні кольори та значення в точках у порівнянні з цілями."
+  ],
+  "c4": [
+   "Каталоги виробників",
+   "Philips і LEDVANCE вбудовані без Інтернету; імпорт LDT, IES і GLDF будь-яких виробників."
+  ],
+  "c5": [
+   "Максимальна відстань",
+   "Перевіряється автоматично: відстані між світильниками та до стін (від m/3 до m/2)."
+  ],
+  "c6": [
+   "PDF-звіт для замовника",
+   "Титульна сторінка з логотипом, докладний розрахунок, плани, специфікація з цінами, інструкція з монтажу та паспорт світильника."
+  ],
+  "c7": [
+   "Посібник з параметрів",
+   "Відбиття за матеріалами, коефіцієнт експлуатації, шкала освітленості AFE і мінімуми Трудового кодексу Франції."
+  ],
+  "c8": [
+   "Дванадцять мов, сім тем",
+   "Перекладач нотаток, підказки під час наведення, перевірка орфографії, кольори на ваш смак."
+  ],
+  "s_sub": "Знімки версії 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "Програма: розпакуйте й відкрийте CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "Лише файл — для USB-накопичувача або шкільної мережі."
+  ],
+  "d_note": "Chrome, Edge або Firefox. Роботу збережено в браузері; «Зберегти» створює файл .json для перенесення на інший комп'ютер.",
+  "gr_p": "Малювання, моделювання й програмування GRAFCET: анімовані установки, ladder Zelio, Arduino, Python.",
+  "gr_btn": "Дізнатися про GRAFCET DUO",
+  "pdf_p": "Читання, анотування й заповнення PDF, електричні схеми, GRAFCET і плани житла.",
+  "k_sub": "CÂBLE DUO безкоштовний і таким залишиться. Чашка кави на ko-fi допомагає проєкту жити.",
+  "lux_btn": "Дізнатися про LUX DUO"
+ },
+ "ar": {
+  "n_feat": "الوظائف",
+  "n_dl": "تنزيل",
+  "kicker": "برنامج حر · GNU GPL v3",
+  "b_online": "فتح عبر الإنترنت",
+  "dl": "تنزيل",
+  "s_h": "بالصور",
+  "d_h": "تنزيل",
+  "d_sub": "مجاني، دون حساب، دون إعلانات.",
+  "g_win": "Windows",
+  "w_setup": "برنامج التثبيت (.exe)",
+  "w_portable": "نسخة محمولة (.exe)",
+  "w_zip": "نسخة محمولة (.zip) — مستحسنة في المؤسسة",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1، M2، M3…)",
+  "m_arm_zip": "Apple Silicon (M1، M2، M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — كل التوزيعات",
+  "l_deb": ".deb — Ubuntu وDebian وMint",
+  "l_tgz": ".tar.gz",
+  "g_web": "دون تثبيت",
+  "d_online": [
+   "النسخة عبر الإنترنت",
+   "لا شيء للتنزيل: يُفتح في المتصفح."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 أو Pi 5 مع Raspberry Pi OS بنظام 64 بت: محطة ورشة منخفضة التكلفة. التثبيت: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 بت",
+  "unsigned": "نسخ غير موقّعة: في Windows «مزيد من المعلومات» ← «التشغيل على أي حال»؛ وفي Mac نقرة يمنى ← فتح.",
+  "o_h": "برامج DUO الأخرى",
+  "o_sub": "مجانية وحرة، للقسم والورشة.",
+  "photo": "صور",
+  "sol_btn": "اكتشف SOLAR DUO",
+  "sol_p": "تصميم منشأة طاقة شمسية كهروضوئية: الألواح والبطاريات ومنظمات الشحن والمحولات والحماية والمخطط.",
+  "p_btn": "اكتشف PDF DUO",
+  "k_h": "ادعم المشروع",
+  "k_btn": "الدعم على ko-fi",
+  "k_mail": "راسل المؤلف",
+  "k_git": "الشيفرة على GitHub",
+  "k_bug": "الإبلاغ عن مشكلة",
+  "d_notice": [
+   "دليل مصوّر",
+   "HTML وPDF باثنتي عشرة لغة."
+  ],
+  "n_notice": "الدليل",
+  "b_notice": "قراءة الدليل",
+  "foot": "Jacques Branas، بالتعاون مع Claude.ai — رخصة GNU GPL v3",
+  "more": "من المؤلف نفسه",
+  "loc": "ar",
+  "d1": "تنزيل",
+  "dn": "تنزيلات",
+  "dlFor": "تنزيل لـ ",
+  "pick": "اختر نظامك من القائمة.",
+  "mob": "على الهاتف أو اللوحي استخدم النسخة عبر الإنترنت.",
+  "ok": "تم التعرف على النسخة المناسبة لحاسوبك.",
+  "allv": "كل النسخ",
+  "soon": "قريبًا",
+  "cached": "آخر مجموع معروف (دون اتصال)",
+  "counter_title": "تنزيلات الإصدارات المنشورة على GitHub",
+  "n_img": "صور",
+  "ver": "الإصدار 1.0.0",
+  "lead": "احسب إنارة الغرفة، ووزّع وحدات الإنارة، وسلّم الورشة مخططًا بالأبعاد جاهزًا للتركيب — على نهج DIALux Light.",
+  "rot": [
+   "مخطط بالأبعاد للورشة",
+   "منحنيات تساوي الإضاءة",
+   "ملف PDF للعميل",
+   "كتالوجات Philips وLEDVANCE",
+   "تحقّق من المسافات"
+  ],
+  "scroll": "اكتشف",
+  "st1": "لغة",
+  "st2": "وحدة إنارة مدمجة",
+  "st3": "صفحات لملف العميل",
+  "st4": "€ — مجاني، دون حساب",
+  "new_h": "أول إصدار عام: 1.0.0",
+  "new_p": "حساب نقطة بنقطة وطريقة معامل الاستخدام، ومخطط بالأبعاد، ومنحنيات تساوي الإضاءة، وكتالوج مدمج، وملف PDF للعميل وتصدير DXF، باثنتي عشرة لغة.",
+  "f_h": "كل ما تحتاجه للإنارة الداخلية",
+  "f_sub": "ملف HTML واحد: لا شيء للتثبيت، ويعمل حتى دون إنترنت.",
+  "c1": [
+   "عدد وحدات الإنارة",
+   "حساب نقطة بنقطة وطريقة معامل الاستخدام (K وJ وd وF وN)؛ بحث تلقائي عن أقل عدد."
+  ],
+  "c2": [
+   "مخطط بالأبعاد للورشة",
+   "أبعاد متسلسلة وتراكمية من نقطة الأصل، وحواف الوحدات للفتحات، وتصدير DXF."
+  ],
+  "c3": [
+   "منحنيات تساوي الإضاءة",
+   "Em وEmin وU0 وألوان تمثيلية وقيم عند النقاط، مقارنة بالأهداف المختارة."
+  ],
+  "c4": [
+   "كتالوجات المصنّعين",
+   "Philips وLEDVANCE مدمجان دون إنترنت؛ واستيراد LDT وIES وGLDF من أي مصنّع."
+  ],
+  "c5": [
+   "المسافة القصوى",
+   "تُفحص تلقائيًا: المسافات بين الوحدات والبعد عن الجدران (من m/3 إلى m/2)."
+  ],
+  "c6": [
+   "ملف PDF للعميل",
+   "صفحة غلاف مع الشعار، وحساب مفصّل، ومخططات، وقائمة مواد بالأسعار، وتعليمات التركيب ونشرة الوحدة."
+  ],
+  "c7": [
+   "دليل الإعدادات",
+   "الانعكاس حسب المادة، ومعامل الصيانة، وسلّم الإضاءة AFE والحدود الدنيا لقانون العمل الفرنسي."
+  ],
+  "c8": [
+   "اثنتا عشرة لغة وسبع سمات",
+   "مترجم للملاحظات، ومساعدة عند التمرير، ومدقّق إملائي، وألوان حسب ذوقك."
+  ],
+  "s_sub": "لقطات من الإصدار 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "البرنامج: فكّ الضغط ثم افتح CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "الملف وحده، لنسخه على ذاكرة USB أو شبكة المدرسة."
+  ],
+  "d_note": "Chrome أو Edge أو Firefox. يُحفظ العمل في المتصفح؛ ويُنشئ «حفظ» ملف .json للانتقال إلى حاسوب آخر.",
+  "gr_p": "رسم GRAFCET ومحاكاته وبرمجته: أنظمة متحركة، وladder Zelio، وArduino، وPython.",
+  "gr_btn": "اكتشف GRAFCET DUO",
+  "pdf_p": "قراءة ملفات PDF والتعليق عليها وملؤها، ورسم المخططات الكهربائية وGRAFCET ومخططات المساكن.",
+  "k_sub": "CÂBLE DUO مجاني وسيبقى كذلك. فنجان قهوة على ko-fi يساعد على استمراره.",
+  "lux_btn": "اكتشف LUX DUO"
+ },
+ "sq": {
+  "n_feat": "Funksionet",
+  "n_dl": "Shkarko",
+  "kicker": "Softuer i lirë · GNU GPL v3",
+  "b_online": "Hape në internet",
+  "dl": "Shkarko",
+  "s_h": "Në pamje",
+  "d_h": "Shkarko",
+  "d_sub": "Falas, pa llogari, pa reklama.",
+  "g_win": "Windows",
+  "w_setup": "Instaluesi (.exe)",
+  "w_portable": "Portativ (.exe)",
+  "w_zip": "Portativ (.zip) — i rekomanduar në shkollë",
+  "g_mac": "Mac",
+  "m_arm": "Apple Silicon (M1, M2, M3…)",
+  "m_arm_zip": "Apple Silicon (M1, M2, M3…) (.zip)",
+  "m_intel": "Intel",
+  "m_intel_zip": "Intel (.zip)",
+  "g_lin": "Linux",
+  "l_app": "AppImage — të gjitha shpërndarjet",
+  "l_deb": ".deb — Ubuntu, Debian, Mint",
+  "l_tgz": ".tar.gz",
+  "g_web": "Pa instalim",
+  "d_online": [
+   "Versioni në internet",
+   "Asgjë për të shkarkuar: hapet në shfletues."
+  ],
+  "r_h": "Raspberry Pi",
+  "r_p": "Pi 4 ose Pi 5 me Raspberry Pi OS 64 bit: një post punëtorie me kosto të ulët. Instalimi: sudo apt install ./CABLE-DUO-Linux-arm64.deb",
+  "r_deb": ".deb — Raspberry Pi OS",
+  "r_app": "AppImage ARM 64 bit",
+  "unsigned": "Versione të panënshkruara: në Windows, «Më shumë informacion» → «Ekzekuto gjithsesi»; në Mac, klik i djathtë → Hap.",
+  "o_h": "Programet e tjera DUO",
+  "o_sub": "Falas dhe të lira, për klasën dhe punëtorinë.",
+  "photo": "foto",
+  "sol_btn": "Zbuloni SOLAR DUO",
+  "sol_p": "Dimensionimi i një instalimi fotovoltaik: panele, bateri, rregullatorë, invertorë, mbrojtje dhe skemë.",
+  "p_btn": "Zbuloni PDF DUO",
+  "k_h": "Mbështetni projektin",
+  "k_btn": "Mbështetni në ko-fi",
+  "k_mail": "Shkruajini autorit",
+  "k_git": "Kodi në GitHub",
+  "k_bug": "Raportoni një problem",
+  "d_notice": [
+   "Udhëzues me figura",
+   "HTML dhe PDF, në dymbëdhjetë gjuhë."
+  ],
+  "n_notice": "Udhëzuesi",
+  "b_notice": "Lexo udhëzuesin",
+  "foot": "Jacques Branas, në bashkëpunim me Claude.ai — licenca GNU GPL v3",
+  "more": "Nga i njëjti autor",
+  "loc": "sq-AL",
+  "d1": "shkarkim",
+  "dn": "shkarkime",
+  "dlFor": "Shkarko për ",
+  "pick": "Zgjidhni sistemin tuaj në listë.",
+  "mob": "Në telefon ose tablet, përdorni versionin në internet.",
+  "ok": "U gjet versioni për kompjuterin tuaj.",
+  "allv": "Të gjitha versionet",
+  "soon": "së shpejti",
+  "cached": "Totali i fundit i njohur (offline)",
+  "counter_title": "Shkarkime të versioneve të publikuara në GitHub",
+  "n_img": "Pamje",
+  "ver": "Versioni 1.0.0",
+  "lead": "Llogaritni ndriçimin e një ambienti, vendosni ndriçuesit dhe jepini punishtes një plan me kuota gati për montim — në frymën e DIALux Light.",
+  "rot": [
+   "Plan me kuota për punishten",
+   "Lakoret izoluks",
+   "Dosje PDF për klientin",
+   "Katalogët Philips dhe LEDVANCE",
+   "Distancat të kontrolluara"
+  ],
+  "scroll": "Zbuloni",
+  "st1": "gjuhë",
+  "st2": "ndriçues të integruar",
+  "st3": "faqe dosjeje",
+  "st4": "€ — falas, pa llogari",
+  "new_h": "Versioni i parë publik: 1.0.0",
+  "new_p": "Llogaritje pikë për pikë dhe metoda e faktorit të shfrytëzimit, plan me kuota, lakore izoluks, katalog i integruar, dosje PDF dhe eksport DXF, në dymbëdhjetë gjuhë.",
+  "f_h": "Gjithçka për ndriçimin e brendshëm",
+  "f_sub": "Një skedar i vetëm HTML: asgjë për të instaluar, dhe funksionon edhe pa internet.",
+  "c1": [
+   "Numri i ndriçuesve",
+   "Llogaritje pikë për pikë dhe metoda e faktorit të shfrytëzimit (K, J, d, F, N); kërkim automatik i numrit minimal."
+  ],
+  "c2": [
+   "Plan me kuota për punishten",
+   "Kuota në zinxhir dhe kumulative nga origjina, skajet e ndriçuesve për prerjet, eksport DXF."
+  ],
+  "c3": [
+   "Lakoret izoluks",
+   "Em, Emin, U0, ngjyra të rreme dhe vlera në pika, krahasuar me objektivat."
+  ],
+  "c4": [
+   "Katalogët e prodhuesve",
+   "Philips dhe LEDVANCE të integruar pa internet; import LDT, IES dhe GLDF nga çdo prodhues."
+  ],
+  "c5": [
+   "Distanca maksimale",
+   "Kontrollohet automatikisht: distancat midis ndriçuesve dhe largësia nga muret (nga m/3 deri në m/2)."
+  ],
+  "c6": [
+   "Dosje PDF për klientin",
+   "Kopertinë me logo, llogaritje e detajuar, plane, listë materialesh me çmime, udhëzime montimi dhe fleta e ndriçuesit."
+  ],
+  "c7": [
+   "Udhëzuesi i cilësimeve",
+   "Reflektimi sipas materialit, faktori i mirëmbajtjes, shkalla AFE e ndriçimeve dhe minimumet e Kodit të Punës francez."
+  ],
+  "c8": [
+   "Dymbëdhjetë gjuhë, shtatë tema",
+   "Përkthyes shënimesh, ndihmë kur kaloni miun, korrektor drejtshkrimor, ngjyra sipas dëshirës."
+  ],
+  "s_sub": "Pamje të versionit 1.0.0",
+  "d_zip": [
+   "CABLE-DUO.zip",
+   "Programi: shpaketoni dhe hapni CABLE-DUO.html."
+  ],
+  "d_html": [
+   "CABLE-DUO.html",
+   "Vetëm skedari, për ta kopjuar në USB ose në rrjetin e shkollës."
+  ],
+  "d_note": "Chrome, Edge ose Firefox. Puna ruhet në shfletues; «Ruaj» krijon një skedar .json për të ndërruar kompjuter.",
+  "gr_p": "Vizatoni, simuloni dhe programoni një GRAFCET: sisteme të animuara, ladder Zelio, Arduino, Python.",
+  "gr_btn": "Zbuloni GRAFCET DUO",
+  "pdf_p": "Lexoni, shënoni dhe plotësoni PDF, vizatoni skema elektrike, GRAFCET dhe plane banesash.",
+  "k_sub": "CÂBLE DUO është falas dhe do të mbetet. Një kafe në ko-fi ndihmon që të vazhdojë.",
+  "lux_btn": "Zbuloni LUX DUO"
+ }
+}

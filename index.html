@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://deltapassion.goatcounter.com; connect-src https://api.github.com https://deltapassion.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les logiciels DUO — logiciels libres de Jacques Branas : CÂBLE DUO, LUX DUO, GRAFCET DUO, PDF DUO, Solar Duo, Platine DUO, TIMELINE DJ MIX</title>
+<meta name="description" content="Sept logiciels libres et gratuits (GNU GPL v3) pour l'enseignement de l'électricité, de l'automatisme et de l'énergie solaire, et pour le mix DJ : CÂBLE DUO, LUX DUO, GRAFCET DUO, PDF DUO, Solar Duo, Platine DUO, TIMELINE DJ MIX. Windows, Mac, Linux, Raspberry Pi, 12 langues.">
+<meta property="og:title" content="Les logiciels DUO"><meta property="og:image" content="img/grafcet-1.jpg">
+<link rel="icon" href="favicon.png">
+<style>
+
+
+:root{--ink:#14202c;--muted:#566474;--paper:#f5f7fa;--card:#fff;--line:#e2e8f0;--sun:#ffd23f;--rose:#ff3d7f;--violet:#7b2ff7;--cyan:#12a8d8;--deep:#0d2a4f}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI","Noto Sans","Noto Sans CJK SC",sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;overflow-x:hidden}
+a{color:#1f6feb} img{max-width:100%;display:block}
+.oi{display:inline-flex;width:22px;height:22px;flex:none} .oi svg{width:100%;height:100%}
+/* barre de progression de lecture */
+#prog{position:fixed;left:0;top:0;height:3px;width:0;z-index:50;background:linear-gradient(90deg,var(--rose),var(--violet),var(--cyan),var(--sun))}
+/* ---------- en-tête : diaporama */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;color:#fff;isolation:isolate;overflow:hidden;background:#06121f}
+.slides{position:absolute;inset:0;z-index:-3}
+.slide{position:absolute;inset:-2%;background-size:cover;background-position:center 35%;opacity:0;transform:scale(1.02);transition:opacity 1.8s ease}
+.slide.on{opacity:1;animation:kb 11s ease-out forwards}@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(6,22,48,.62) 0%,rgba(6,22,48,.15) 38%,rgba(6,22,48,.3) 62%,rgba(4,14,30,.95) 100%)}
+#dust{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.beam{position:absolute;top:-30vh;left:50%;width:120vmax;height:120vmax;transform:translateX(-50%);z-index:-1;pointer-events:none;background:conic-gradient(from 180deg at 50% 0%,transparent 0deg,rgba(255,226,140,.0) 150deg,rgba(255,226,140,.16) 172deg,rgba(255,240,200,.24) 180deg,rgba(255,226,140,.16) 188deg,rgba(255,226,140,0) 210deg,transparent 360deg);animation:sweep 14s ease-in-out infinite alternate;mix-blend-mode:screen;filter:blur(6px)}@keyframes sweep{from{transform:translateX(-50%) rotate(-14deg)}to{transform:translateX(-50%) rotate(14deg)}}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:14px clamp(16px,5vw,64px);transition:background .3s,box-shadow .3s,padding .3s}
+nav.solid{position:fixed;left:0;right:0;background:rgba(8,22,44,.86);backdrop-filter:blur(10px);box-shadow:0 6px 30px rgba(0,0,0,.25);padding-top:8px;padding-bottom:8px}
+nav .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;text-decoration:none;margin-right:auto;white-space:nowrap;font-size:18px;letter-spacing:.02em}
+nav .brand img{width:38px;height:38px;border-radius:10px;box-shadow:0 0 0 2px rgba(255,255,255,.35);transition:transform .4s}
+nav .brand:hover img{transform:rotate(-8deg) scale(1.08)}
+nav a.l{position:relative;color:#e8f1fb;text-decoration:none;font-size:15px;white-space:nowrap}
+nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--sun);transform:scaleX(0);transition:transform .25s;transform-origin:left}
+nav a.l:hover::after{transform:scaleX(1)}
+nav select{font:inherit;font-size:14px;border-radius:8px;border:1px solid rgba(255,255,255,.5);background:rgba(10,30,60,.45);color:#fff;padding:6px 8px}
+nav select option{color:#000}
+.inner{margin-top:auto;padding:0 clamp(16px,5vw,64px) clamp(56px,9vh,96px);max-width:1180px}
+.kicker{display:inline-flex;gap:6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:5px 12px;border-radius:999px;backdrop-filter:blur(4px)}
+h1{font-weight:900;font-size:clamp(56px,11vw,140px);line-height:.92;margin:18px 0 10px;letter-spacing:-.02em;display:flex;gap:.22em;flex-wrap:wrap}
+h1 .w{display:inline-flex}
+h1 .ch{display:inline-block;opacity:0;transform:translateY(.5em) rotate(6deg);animation:up .8s cubic-bezier(.2,.8,.2,1.2) forwards}@keyframes up{to{opacity:1;transform:none}}
+h1 .lux{text-shadow:0 0 18px rgba(255,236,170,.55),0 0 50px rgba(255,210,63,.35);animation:up .8s cubic-bezier(.2,.8,.2,1.2) forwards,glow 3.2s ease-in-out 1.2s infinite}@keyframes glow{0%,100%{text-shadow:0 0 18px rgba(255,236,170,.5),0 0 50px rgba(255,210,63,.3)}50%{text-shadow:0 0 28px rgba(255,240,190,.9),0 0 90px rgba(255,210,63,.6)}}
+h1 .duo .ch{background:linear-gradient(100deg,var(--sun),#ff9f43 30%,var(--rose) 55%,var(--sun) 80%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up .8s cubic-bezier(.2,.8,.2,1.2) forwards,shine 6s linear 1.5s infinite}@keyframes shine{to{background-position:-300% 0}}
+.rot{font-size:clamp(20px,2.8vw,30px);font-weight:700;min-height:1.4em;margin:0 0 10px;color:#fff}
+.rot .cur{display:inline-block;width:3px;height:1em;background:var(--sun);margin-left:4px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.lead{font-size:clamp(16px,2vw,21px);max-width:780px;margin:0 0 26px;color:#eef5fb;opacity:0;animation:fade 1s .9s forwards}@keyframes fade{to{opacity:1}}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;opacity:0;animation:fade 1s 1.2s forwards}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px;transition:transform .15s,box-shadow .2s,background .15s;cursor:pointer}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover::after{left:130%}
+.btn:hover{transform:translateY(-3px)} .btn svg{width:20px;height:20px}
+.btn.primary{background:#fff;color:var(--deep);box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.btn.primary.pulse{animation:pls 2.4s ease-in-out 2.2s infinite}@keyframes pls{0%,100%{box-shadow:0 10px 30px rgba(0,0,0,.28),0 0 0 0 rgba(255,210,63,.6)}50%{box-shadow:0 10px 30px rgba(0,0,0,.28),0 0 0 12px rgba(255,210,63,0)}}
+.btn.big{font-size:18px;padding:16px 24px}
+.btn.ghost{color:#fff;border:1px solid rgba(255,255,255,.55);background:rgba(10,30,60,.3);backdrop-filter:blur(4px)}
+.note{margin:12px 0 0;font-size:14px;color:#d8e6f3} .note a{color:#fff}
+.counter{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 16px;font-size:15px;backdrop-filter:blur(4px)}
+.counter[hidden]{display:none!important}.counter b{font-size:19px;font-variant-numeric:tabular-nums}
+.counter .ar{display:inline-block;animation:drop 1.6s ease-in-out infinite}@keyframes drop{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+.credit{position:absolute;right:14px;bottom:10px;font-size:12px;color:rgba(255,255,255,.85);text-shadow:0 1px 3px rgba(0,0,0,.6);transition:opacity .6s}
+[dir=rtl] .credit{right:auto;left:14px}
+.dots{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:8px}
+.dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.45);cursor:pointer;transition:all .3s}
+.dots button.on{width:26px;border-radius:5px;background:var(--sun)}
+.cue{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);color:#fff;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:2px;opacity:.85}
+.cue svg{width:26px;height:26px;animation:bounce 1.8s infinite}@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+/* ---------- chiffres */
+.stats{background:linear-gradient(90deg,#0b1d36,#14254a 40%,#1d1650);color:#fff;padding:30px clamp(16px,5vw,64px)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.st{text-align:center} .st b{display:block;font-size:clamp(36px,5vw,56px);font-weight:900;line-height:1;background:linear-gradient(180deg,#fff,#ffe9a6);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.st span{color:#c9d6ea;font-size:15px}
+section{padding:clamp(56px,9vw,100px) clamp(16px,5vw,64px);position:relative}
+.wrap{max-width:1180px;margin:0 auto}
+h2{font-size:clamp(30px,4.5vw,46px);line-height:1.08;margin:0 0 12px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:18px;max-width:760px;margin:0 0 38px}
+/* apparition au défilement */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+/* ---------- nouveautés */
+.newb{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.badge{flex:none;width:96px;height:96px;border-radius:24px;background:url("icon.png") center/cover;box-shadow:0 14px 40px rgba(123,47,247,.35);animation:float 5s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+.newb .t{flex:1;min-width:260px}
+/* ---------- fonctions */
+.feat{color:#fff;isolation:isolate;background:#0b1f3a;overflow:hidden}
+.feat .bgpan{position:absolute;inset:-6%;z-index:-2;background:url("img/01-ecran-fr.jpg") center top/cover no-repeat;animation:pan 30s ease-in-out infinite alternate}@keyframes pan{from{transform:scale(1.05) translate(0,0)}to{transform:scale(1.15) translate(-3%,-4%)}}
+.feat::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,20,40,.86),rgba(10,16,50,.7) 45%,rgba(6,18,34,.9))}
+.feat .sub{color:#d5e5f2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;perspective:900px}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(4px);border-radius:16px;padding:22px;transition:transform .2s ease,background .2s,box-shadow .2s;transform-style:preserve-3d;will-change:transform}
+.card:hover{background:rgba(255,255,255,.15);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.card h3{margin:0 0 6px;font-size:18px} .card p{margin:0;color:#d5e5f2;font-size:15px}
+.ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:12px;transform:translateZ(30px);transition:transform .5s}
+.card:hover .ic{transform:translateZ(30px) rotate(-10deg) scale(1.1)} .ic svg{width:25px;height:25px}
+input[type=range]{width:100%;accent-color:var(--sun)}
+#lb{position:fixed;inset:0;z-index:60;background:rgba(3,6,15,.92);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+#lb.on{display:flex;animation:fade .25s forwards}
+#lb img{max-width:96vw;max-height:92vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+/* ---------- téléchargements */
+.dl{color:#fff;isolation:isolate;overflow:hidden}
+.dl .dbg{position:absolute;inset:-10%;z-index:-2;background:url("delta-blanc.jpg") center 30%/cover no-repeat;will-change:transform}
+.dl::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,20,40,.84),rgba(6,22,44,.58) 40%,rgba(6,18,34,.9))}
+.dl .sub{color:#d5e5f2}
+.dlhead{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:-14px 0 30px}
+.dlgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;align-items:start}
+.grp{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:16px;backdrop-filter:blur(3px)}
+.grp h3,.rpit h3{display:flex;align-items:center;gap:10px;margin:2px 4px 12px;font-size:19px}
+.dlc{position:relative;overflow:hidden;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;color:#fff;text-decoration:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);margin-top:8px;transition:background .15s,transform .15s}
+.dlc::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.25),transparent);transform:skewX(-20deg);transition:left .6s}
+.dlc:hover{background:rgba(255,255,255,.18);transform:translateX(4px)} .dlc:hover::after{left:130%}
+[dir=rtl] .dlc:hover{transform:translateX(-4px)}
+.dlc .t{display:flex;flex-direction:column;min-width:0} .dlc strong{font-size:15px}
+.dlc em{font-style:normal;color:#bcd2e6;font-size:12.5px;overflow-wrap:anywhere}
+.dlc.mine{background:#fff;color:var(--deep);border-color:#fff;animation:ring 2.2s ease-in-out infinite} .dlc.mine em{color:#46617d}@keyframes ring{0%,100%{box-shadow:0 0 0 3px rgba(255,210,63,.7)}50%{box-shadow:0 0 0 9px rgba(255,210,63,.05)}}
+.dlc.soon{opacity:.5}
+.rpi{display:grid;grid-template-columns:minmax(220px,1fr) 1.3fr;margin-top:18px;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06)}
+.rpimg{background:url("raspberry.jpg") center/cover no-repeat;min-height:260px;transition:transform .6s} .rpi:hover .rpimg{transform:scale(1.04)}
+.rpit{padding:18px 20px} .rpit p{color:#d5e5f2;font-size:15px;margin:0 4px 6px}
+.unsigned{color:#cfe0ee;font-size:14px;margin-top:20px}
+/* ---------- logiciels DUO */
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px}
+.duoc{position:relative;min-height:400px;border-radius:20px;overflow:hidden;color:#fff;display:flex;align-items:flex-end;text-decoration:none;isolation:isolate;transition:transform .3s,box-shadow .3s}
+.duoc:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(13,42,79,.35)}
+.duoc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,20,36,0) 30%,rgba(8,20,36,.9))}
+.duoc .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform .8s}
+.duoc:hover .bg{transform:scale(1.08)}
+.duoc .in{padding:22px} .duoc h3{margin:0 0 6px;font-size:28px} .duoc p{margin:0 0 14px;color:#e6eef6;font-size:15px}
+.duoc .go{display:inline-block;background:#fff;color:var(--deep);font-weight:700;padding:10px 16px;border-radius:10px;transition:transform .2s}
+.duoc:hover .go{transform:translateX(4px)}
+.duoc .credit{bottom:auto;top:10px}
+/* ---------- soutien */
+.support{min-height:82vh;display:flex;align-items:flex-end;color:#fff;isolation:isolate;padding-top:120px;overflow:hidden}
+.support .sbg{position:absolute;inset:-12%;z-index:-2;background:url("delta-first.jpg") center 40%/cover no-repeat;will-change:transform}
+.support::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(10,20,40,.55) 60%,rgba(10,20,40,.92))}
+.support .wrap{width:100%} .support .sub{color:#eef3f8}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px}
+.btn.kofi{background:#ff5e5b;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.btn.kofi svg{animation:beat 1.4s infinite}@keyframes beat{0%,60%,100%{transform:scale(1)}20%{transform:scale(1.25)}40%{transform:scale(.95)}}
+footer{padding:26px clamp(16px,5vw,64px);color:var(--muted);font-size:14px;border-top:1px solid var(--line);background:#fff}
+footer a{margin:0 4px}@media (max-width:900px){nav a.l{display:none} .dbox,.rpi,.duo{grid-template-columns:1fr} .stats .wrap{grid-template-columns:1fr 1fr} .rpimg{min-height:200px}}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}h1 .ch,.lead,.btns{opacity:1;transform:none}}
+/* ---------- titre couleur cuivre */
+h1 .lux .ch{color:#f0a35e;text-shadow:0 0 18px rgba(240,163,94,.55),0 0 46px rgba(200,117,51,.4)}
+/* ---------- carrousel 3D avec reflet */
+.car3d{position:relative;color:#fff;overflow:hidden;isolation:isolate;padding-bottom:46px;
+ background:radial-gradient(1100px 520px at 50% 22%,#2a3c66 0%,#101a33 52%,#05080f 100%)}
+.car3d::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:radial-gradient(600px 260px at 50% 0%,rgba(240,163,94,.18),transparent 70%),
+ repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 80px)}
+.car3d .sub{color:#c4cfe0}
+.c3{--cw:500px;--ch:340px;position:relative;height:calc(var(--ch)*1.5 + 40px);margin-top:6px;outline:none;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:grab}
+.c3.drag{cursor:grabbing}
+.c3,.c3-dots{direction:ltr}
+.c3-cap{unicode-bidi:plaintext}
+.c3:focus-visible{box-shadow:inset 0 0 0 2px rgba(240,163,94,.6)}
+.c3-scene{position:absolute;left:50%;top:30px;width:var(--cw);height:var(--ch);margin-left:calc(var(--cw) / -2);transform-style:preserve-3d}
+.c3-ring{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.c3-card{position:absolute;inset:0;margin:0;transform-style:preserve-3d}
+.c3-face,.c3-refl{position:absolute;left:0;right:0;height:100%;border-radius:12px;overflow:hidden;background:#eef0f3;display:flex;flex-direction:column;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.c3-face{top:0;box-shadow:0 22px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);transition:box-shadow .4s}
+.c3-card.front .c3-face{box-shadow:0 26px 60px rgba(0,0,0,.6),0 0 0 2px rgba(240,163,94,.75),0 0 40px rgba(240,163,94,.25)}
+.c3-refl{top:100%;margin-top:8px;transform:scaleY(-1);opacity:.38;pointer-events:none;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 52%,rgba(0,0,0,.95) 100%);mask-image:linear-gradient(to bottom,transparent 52%,rgba(0,0,0,.95) 100%)}
+.c3-bar{flex:none;height:24px;display:flex;align-items:center;gap:6px;padding:0 10px;background:linear-gradient(#24272e,#17191e);font:600 11px/1 system-ui,sans-serif;color:#c9ced8;letter-spacing:.04em}
+.c3-bar i{width:9px;height:9px;border-radius:50%;background:#ff5f57}.c3-bar i:nth-child(2){background:#febc2e}.c3-bar i:nth-child(3){background:#28c840}
+.c3-bar span{margin-inline-start:8px}
+.c3-shot{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;background:#fff}
+.c3-shot img{max-width:100%;max-height:100%;object-fit:contain;display:block;pointer-events:none}
+.c3-back{position:absolute;left:0;right:0;top:0;height:100%;border-radius:12px;transform:rotateY(180deg);backface-visibility:hidden;-webkit-backface-visibility:hidden;
+ background:linear-gradient(160deg,#22304f,#0b1020 70%);box-shadow:0 0 0 1px rgba(240,163,94,.35),0 20px 40px rgba(0,0,0,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+ color:#f0a35e;font:800 clamp(14px,2vw,22px)/1 system-ui,sans-serif;letter-spacing:.1em}
+.c3-back img{width:24%;border-radius:20%;opacity:.9}
+.c3-brefl{top:100%;margin-top:8px;transform:rotateY(180deg) scaleY(-1);opacity:.3;pointer-events:none;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 52%,rgba(0,0,0,.95) 100%);mask-image:linear-gradient(to bottom,transparent 52%,rgba(0,0,0,.95) 100%)}
+.c3-dim{position:absolute;inset:0;background:#05080f;opacity:0;pointer-events:none}
+.c3-floor{position:absolute;left:50%;top:calc(30px + var(--ch) + 4px);width:min(1400px,170%);height:calc(var(--ch) * .7);transform:translateX(-50%);pointer-events:none;
+ background:radial-gradient(50% 60% at 50% 0%,rgba(150,180,255,.16),transparent 70%);border-top:1px solid rgba(255,255,255,.07)}
+.c3-nav{position:absolute;top:calc(30px + var(--ch) / 2);transform:translateY(-50%);z-index:5;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);
+ background:rgba(10,16,32,.55);backdrop-filter:blur(6px);color:#fff;font-size:30px;line-height:1;cursor:pointer;transition:background .2s,transform .2s}
+.c3-nav:hover{background:rgba(200,117,51,.85);transform:translateY(-50%) scale(1.08)}
+.c3-nav.prev{left:clamp(8px,4vw,60px)}.c3-nav.next{right:clamp(8px,4vw,60px)}
+.c3-under{text-align:center;position:relative;margin-top:-6px}
+.c3-cap{min-height:1.6em;margin:0 0 12px;font-size:19px;font-weight:700;opacity:0;transform:translateY(6px)}
+.c3-cap.on{opacity:1;transform:none;transition:opacity .5s,transform .5s}
+.c3-dots{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.c3-dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.3);cursor:pointer;transition:width .3s,background .3s}
+.c3-dots button.on{width:28px;border-radius:6px;background:#f0a35e}
+.c3-hint{margin:14px 0 0;font-size:13px;color:#93a1b8}
+@media (max-width:640px){.c3-nav{width:42px;height:42px;font-size:24px}.c3-cap{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.c3-cap.on{transition:none}}
+
+
+/* ---------- portail DUO */
+.hero .icons{display:flex;gap:10px;justify-content:flex-start;flex-wrap:wrap;margin:6px 0 4px}
+.hero .icons a{width:46px;height:46px;border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.18);transition:transform .25s;opacity:0;animation:icin .6s forwards}
+.hero .icons a:hover{transform:translateY(-4px) scale(1.08)}
+.hero .icons img{width:100%;height:100%;display:block}
+@keyframes icin{from{opacity:0;transform:translateY(14px) scale(.8)}to{opacity:1;transform:none}}
+/* carte d'application dans l'anneau */
+.c3-card .c3-bar img{width:16px;height:16px;border-radius:4px;margin-inline-start:6px}
+.c3-badge{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:14px;background:rgba(8,12,24,.78);backdrop-filter:blur(6px);color:#fff;font:800 clamp(13px,1.6vw,18px)/1.1 system-ui,sans-serif;letter-spacing:.02em;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.c3-badge img{width:clamp(30px,4vw,44px);height:clamp(30px,4vw,44px);border-radius:10px}
+.c3-shot{position:relative}
+.c3-shot img.shot{width:100%;height:100%;object-fit:cover;object-position:top left;max-width:none;max-height:none}
+/* panneau d'information */
+.apanel{margin:18px auto 0;max-width:900px;padding:22px 24px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(8px);color:#fff;text-align:start;transition:opacity .35s,transform .35s}
+.apanel.fade{opacity:0;transform:translateY(8px)}
+.ap-head{display:flex;gap:16px;align-items:center}
+.ap-icon{width:72px;height:72px;border-radius:18px;box-shadow:0 8px 22px rgba(0,0,0,.45);flex:none}
+.ap-head h3{margin:2px 0;font-size:clamp(22px,3vw,30px);letter-spacing:.02em}
+.ap-fam{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#f0a35e}
+.ap-ver{font-size:13px;color:#aeb9cc}
+.ap-desc{margin:12px 0 14px;font-size:16.5px;line-height:1.55;color:#dfe6f2}
+.ap-btns{display:flex;flex-wrap:wrap;gap:10px}
+.ap-btns .btn{font-size:14.5px}
+.ap-count{margin:12px 0 0;font-size:13px;color:#93a1b8;min-height:1em}
+/* grille de téléchargements */
+.appgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;margin-top:14px}
+.atile{position:relative;display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:16px;background:var(--card,rgba(255,255,255,.92));color:#1d2733;box-shadow:0 10px 28px rgba(10,20,40,.16);border-top:5px solid var(--ac,#c87533)}
+.atile .th{display:flex;gap:12px;align-items:center}
+.atile .th img{width:54px;height:54px;border-radius:14px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.atile h3{margin:0;font-size:19px}
+.atile .meta{display:block;font-size:12.5px;color:#5b6778;line-height:1.35}
+.atile p{margin:0;font-size:14px;line-height:1.45;color:#3a4656}
+.atile .osb{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.atile .osb a{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:9px;background:#eef1f6;color:#1d2733;font-size:13px;font-weight:600;text-decoration:none;border:1px solid #d9dfe8;transition:background .2s,transform .2s}
+.atile .osb a:hover{background:#e3e8f0;transform:translateY(-1px)}
+.atile .osb a.mine{background:var(--ac,#c87533);color:#fff;border-color:transparent;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.atile .osb a svg{width:15px;height:15px}
+.atile .links{display:flex;gap:12px;font-size:13px}
+.atile .links a{color:#1f5fbf;text-decoration:none}.atile .links a:hover{text-decoration:underline}
+.atile .cnt{font-size:12px;color:#5b6778;order:9}
+/* auteur */
+.author{display:flex;gap:24px;align-items:center}
+.author .au-img{width:120px;height:120px;border-radius:28px;box-shadow:0 10px 28px rgba(0,0,0,.25);flex:none}
+.author h2{margin-top:0}
+.au-credit{font-size:12px;color:#7a8597;margin:6px 0 0}
+@media (max-width:640px){.author{flex-direction:column;text-align:center}.ap-head{flex-direction:row}.apanel{padding:16px}}
+@media (max-width:640px){.hero .icons{gap:7px}.hero .icons a{width:38px;height:38px;border-radius:10px}.hero .cue{display:none}}
+
+/* carrousel façon Compiz : cartes posées côte à côte, pas d'anneau */
+.c3-scene{transform-style:preserve-3d}
+.c3-ring{transform:none!important}
+.c3-card{transition:none;will-change:transform,opacity}
+.c3-card .c3-face,.c3-card .c3-refl{backface-visibility:visible;-webkit-backface-visibility:visible}
+.c3-card.photo .c3-shot img.shot{object-position:center}
+.c3-credit{position:absolute;right:10px;bottom:8px;font:600 10px/1 system-ui,sans-serif;color:rgba(255,255,255,.85);text-shadow:0 1px 3px rgba(0,0,0,.8)}
+
+/* bloc « suite complète » */
+.suite{display:flex;gap:20px;align-items:center;margin:16px 0 22px;padding:22px;border-radius:18px;color:#fff;
+ background:linear-gradient(120deg,#1b2747,#2b1f4a 55%,#4a2a1a);box-shadow:0 14px 36px rgba(10,20,40,.3);border:1px solid rgba(240,163,94,.45)}
+.suite[hidden]{display:none}
+.su-icon img{width:96px;height:96px;border-radius:24px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.su-body h3{margin:0 0 6px;font-size:24px}.su-ver{font-size:13px;font-weight:600;color:#f0a35e;margin-inline-start:6px}
+.su-body p{margin:0 0 12px;color:#e2e8f3;line-height:1.5}
+.suite .osb{display:flex;flex-wrap:wrap;gap:8px}
+.suite .osb a{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:10px;background:rgba(255,255,255,.12);color:#fff;font-weight:700;font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.25)}
+.suite .osb a:hover{background:rgba(255,255,255,.2)}
+.suite .osb a.mine{background:#f0a35e;color:#1b1206;border-color:transparent}
+.suite .osb a svg{width:16px;height:16px}
+.su-notes{font-size:12.5px!important;color:#b9c4d8!important;margin:12px 0 0!important}
+@media (max-width:640px){.suite{flex-direction:column;text-align:center}.suite .osb{justify-content:center}}
+
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header class="hero" id="top">
+ <div class="slides"><div class="slide" data-c="Pic du Midi de Bigorre" style="background-image:url('pic-du-midi.jpg')"></div><div class="slide" data-c="Pyrénées" style="background-image:url('pyrenees.jpg')"></div><div class="slide" data-c="Lac de Génos-Loudenvielle · Patrick LEVERGER" style="background-image:url('deltaplane.jpg')"></div><div class="slide" data-c="Payolle (Hautes-Pyrénées)" style="background-image:url('payolle.jpg')"></div></div>
+ <div class="beam"></div><canvas id="dust"></canvas>
+ <nav id="nav"><a class="brand" href="#top"><img src="icon.png" alt="">DUO</a>
+  <a class="l" href="#anneau"><span data-i="n_apps">Les logiciels</span></a><a class="l" href="#telecharger"><span data-i="n_dl">Télécharger</span></a><a class="l" href="#auteur"><span data-i="n_author">L'auteur</span></a>
+  <select id="lang" aria-label="Langue"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="el">Ελληνικά</option><option value="zh">中文</option><option value="ru">Русский</option><option value="uk">Українська</option><option value="ar">العربية</option><option value="sq">Shqip</option></select></nav>
+ <div class="inner"><span class="kicker"><span data-i="kicker">Logiciels libres · GNU GPL v3</span> · Jacques Branas</span>
+  <h1 dir="ltr"><span class="w lux">SUITE</span><span class="w duo">DUO</span></h1>
+  <div class="icons" id="heroIcons"></div>
+  <p class="rot"><span id="rotT"></span><span class="cur"></span></p>
+  <p class="lead"><span data-i="lead">x</span></p>
+  <div class="btns"><a class="btn primary big pulse" href="#telecharger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg><span data-i="b_all">Tout télécharger</span></a>
+   <a class="btn ghost" href="#anneau">◎ <span data-i="b_ring">Découvrir les logiciels</span></a>
+   <span class="counter" hidden><span class="ar">⬇</span> <b class="total">—</b> <span class="cntl">téléchargements</span></span></div></div>
+ <a class="cue" href="#anneau"><span data-i="scroll">Découvrir</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></a>
+ <div class="dots" id="dots"></div>
+ <span class="credit" id="credit">Pic du Midi de Bigorre</span>
+</header>
+
+<div class="stats"><div class="wrap"><div class="st rv"><b data-n="7">0</b><span data-i="st_apps">logiciels</span></div><div class="st rv"><b data-n="12">0</b><span data-i="st1">langues</span></div><div class="st rv"><b data-n="5">0</b><span data-i="st_os">systèmes</span></div><div class="st rv"><b data-n="0">0</b><span data-i="st4">€ — gratuit, sans compte</span></div></div></div>
+
+<section id="anneau" class="car3d"><div class="wrap"><h2 class="rv"><span data-i="a_h">Les logiciels DUO</span></h2><p class="sub rv"><span data-i="a_sub">x</span></p></div>
+ <div class="c3 rv" id="c3" tabindex="0" role="region" aria-label="DUO">
+  <div class="c3-scene"><div class="c3-ring" id="c3ring"></div></div>
+  <div class="c3-floor"></div>
+  <button class="c3-nav prev" id="c3prev" aria-label="‹">‹</button><button class="c3-nav next" id="c3next" aria-label="›">›</button>
+ </div>
+ <div class="wrap c3-under"><div class="c3-dots" id="c3dots"></div><p class="c3-hint"><span data-i="c_hint">x</span></p></div>
+ <div class="wrap"><article class="apanel" id="apanel" aria-live="polite">
+  <div class="ap-head"><img class="ap-icon" id="apIcon" alt=""><div><span class="ap-fam" id="apFam"></span><h3 id="apName"></h3><span class="ap-ver" id="apVer"></span></div></div>
+  <p class="ap-desc" id="apDesc"></p>
+  <div class="ap-btns"><a class="btn primary" id="apDl" href="#telecharger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg><span class="dltxt">Télécharger</span></a>
+   <a class="btn ghost" id="apOther" href="#telecharger"><span data-i="b_other">Autres systèmes</span></a>
+   <a class="btn ghost" id="apSite" href="#" target="_blank" rel="noopener">🌐 <span data-i="b_site">Le site</span></a>
+   <a class="btn ghost" id="apVideo" href="#" target="_blank" rel="noopener">▶ <span data-i="b_video">Vidéo</span></a>
+   <a class="btn ghost" id="apCode" href="#" target="_blank" rel="noopener">&lt;/&gt; <span data-i="b_code">Code source</span></a></div>
+  <p class="ap-count" id="apCount"></p>
+ </article></div>
+</section>
+<div id="lb"><img alt=""></div>
+
+<section id="telecharger" class="dl"><div class="dbg"></div><div class="wrap"><h2 class="rv"><span data-i="dl_h">Tout télécharger</span></h2><p class="sub rv"><span data-i="dl_sub">x</span></p>
+ <div class="dlhead rv"><span class="counter" hidden><span class="ar">⬇</span> <b class="total">—</b> <span class="cntl">téléchargements</span></span><span class="note" id="dlNote" style="margin:0"></span></div>
+ <div class="suite rv" id="suite" hidden><div class="su-icon"><img src="icon.png" alt=""></div><div class="su-body"><h3><span data-i="s_h">La suite complète</span> <span class="su-ver" id="suVer"></span></h3><p><span data-i="s_p">x</span></p><div class="osb" id="suBtns"></div><p class="su-notes"><span data-i="s_rpi">x</span> · <span data-i="s_lin">x</span> · <span data-i="s_mac">x</span></p></div></div>
+ <div class="appgrid" id="appgrid"></div>
+ <p class="unsigned">⚠ <span data-i="unsigned">x</span></p></div></section>
+
+<section id="auteur"><div class="wrap author rv"><img src="img/platine-icon.png" alt="" class="au-img"><div><h2><span data-i="au_h">L'auteur</span></h2><p class="sub"><span data-i="au_p">x</span></p><p class="au-credit"><span data-i="logo_credit">logo : photo Nader Couri</span> · Platine DUO</p></div></div></section>
+
+<section id="soutenir" class="support"><div class="sbg"></div><div class="wrap"><h2 class="rv"><span data-i="k_h">Soutenir le projet</span></h2><p class="sub rv"><span data-i="k_sub">x</span></p>
+ <div class="sbtns rv"><a class="btn kofi big" href="https://ko-fi.com/djlatinjazz" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4h2c.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21Z"/></svg><span data-i="k_btn">Soutenir sur ko-fi</span></a>
+  <a class="btn ghost" href="mailto:deltapassion@gmx.com">✉ <span data-i="k_mail">Écrire à l'auteur</span></a>
+  <a class="btn ghost" href="https://github.com/Deltapassion" target="_blank" rel="noopener">&lt;/&gt; GitHub</a></div></div></section>
+
+<footer>Les logiciels DUO — <span data-i="foot">Jacques Branas, en collaboration avec Claude.ai — licence GNU GPL v3</span> · <span id="footLinks"></span> · <a href="https://ko-fi.com/djlatinjazz">ko-fi.com/djlatinjazz</a></footer>
+<script>
+(function(){
+ var L=["fr","en","es","pt","de","it","el","zh","ru","uk","ar","sq"], lang="fr";
+ var D = {"fr":{"dl":"Télécharger","unsigned":"Versions non signées : sous Windows, « Informations complémentaires » → « Exécuter quand même » ; sur Mac, clic droit → Ouvrir.","k_h":"Soutenir le projet","k_btn":"Soutenir sur ko-fi","k_mail":"Écrire à l'auteur","foot":"Jacques Branas, en collaboration avec Claude.ai — licence GNU GPL v3","loc":"fr-FR","d1":"téléchargement","dn":"téléchargements","dlFor":"Télécharger pour ","pick":"Choisissez votre système dans la liste.","mob":"Sur téléphone ou tablette, utilisez la version en ligne.","ok":"Version détectée pour votre ordinateur.","allv":"Toutes les versions","cached":"Dernier cumul connu (hors ligne)","counter_title":"Téléchargements des versions publiées sur GitHub","scroll":"Découvrir","st1":"langues","st4":"€ — gratuit, sans compte","kicker":"Logiciels libres · GNU GPL v3","lead":"Sept logiciels libres et gratuits créés par un professeur de lycée professionnel : électricité, automatisme, énergie solaire, éclairage… et mix DJ. Pour Windows, Mac, Linux et Raspberry Pi.","b_all":"Tout télécharger","b_ring":"Découvrir les logiciels","n_apps":"Les logiciels","n_dl":"Télécharger","n_author":"L'auteur","st_apps":"logiciels","st_os":"systèmes : Windows, Mac, Linux, Raspberry Pi, navigateur","a_h":"Les logiciels DUO","a_sub":"Faites défiler les logiciels : chacun se présente, avec son lien de téléchargement.","c_hint":"Faites glisser · cliquez sur un logiciel pour l'amener au centre","fam_elec":"Électricité · automatisme · énergie","fam_dj":"Musique · mix DJ","b_site":"Le site","b_video":"Vidéo","b_code":"Code source","b_other":"Autres systèmes","v_l":"Version","dl_h":"Tout télécharger","dl_sub":"Le fichier adapté à votre ordinateur est mis en avant. Gratuit, sans compte, sans publicité.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Navigateur","au_h":"L'auteur","au_p":"Jacques Branas enseigne l'électrotechnique en lycée professionnel (bacs pro MELEC et CIEL). Il crée ces logiciels en pensant à ses élèves, en collaboration avec Claude.ai, et les publie sous licence GNU GPL v3 : ils restent libres, gratuits et sans publicité. Les logiciels de mix sont signés DJ LATIN JAZZ.","k_sub":"Tous les logiciels DUO sont gratuits et le resteront. Un café sur ko-fi aide à les faire vivre.","loading":"Recherche des dernières versions…","nodata":"Versions en ligne indisponibles pour le moment : les boutons ouvrent la page des téléchargements.","logo_credit":"logo : photo Nader Couri","d_cable":"Dimensionner les câbles selon la NF C 15-100 : schéma unifilaire, bilan de Boucherot, facteurs K1 K2 K3, chute de tension, mode élève et dossier client.","d_lux":"Calculer l'éclairage intérieur, implanter les luminaires et remettre à l'atelier un plan coté, dans l'esprit de DIALux Light.","d_grafcet":"Dessiner, simuler et programmer un GRAFCET : parties opératives animées, ladder Zelio, transfert vers Arduino, ESP32 et automates, Python.","d_pdf":"Lire, annoter et remplir des PDF, dessiner des schémas électriques, des GRAFCET, des plans de logement et des réseaux informatiques.","d_solar":"Dimensionner une installation solaire photovoltaïque : panneaux, batteries, régulateurs, onduleurs, protections et schéma.","d_platine":"Mixer en direct sur 2 ou 4 voies avec un contrôleur DJ, Auto DJ pour les soirées, et la partie timeline intégrée.","d_timeline":"Monter un mix DJ sur une timeline : enchaînements automatiques, transitions éditables, mix harmonique, contrôleurs MIDI et export.","s_h":"La suite complète","s_p":"Un seul installateur pour tous les logiciels DUO : cochez ceux que vous voulez, comme pour LibreOffice. Idéal pour équiper une salle informatique.","s_rpi":"Raspberry Pi : CÂBLE DUO, LUX DUO et GRAFCET DUO.","s_lin":"Linux : rendez le fichier exécutable (chmod +x), puis lancez-le.","s_mac":"Mac : clic droit sur le fichier .pkg, puis Ouvrir.","i_welcome":"Cet assistant installe les logiciels libres DUO de Jacques Branas. À l'étape suivante, cochez les logiciels à installer.\r\n\r\nChaque logiciel s'installe ensuite tout seul.","i_comp":"Cochez les logiciels à installer.","i_pick":"Cochez les logiciels à installer :","i_installing":"Installation de","i_done":"Installation terminée : les logiciels sont dans le menu des applications.","i_none":"Aucun logiciel choisi.","i_uninst":"Pour tout désinstaller :"},"en":{"dl":"Download","unsigned":"Unsigned versions: on Windows, “More info” → “Run anyway”; on Mac, right-click → Open.","k_h":"Support the project","k_btn":"Support on ko-fi","k_mail":"Write to the author","foot":"Jacques Branas, in collaboration with Claude.ai — GNU GPL v3 licence","loc":"en-GB","d1":"download","dn":"downloads","dlFor":"Download for ","pick":"Choose your system in the list.","mob":"On a phone or tablet, use the online version.","ok":"Version detected for your computer.","allv":"All versions","cached":"Last known total (offline)","counter_title":"Downloads of published GitHub releases","scroll":"Discover","st1":"languages","st4":"€ — free, no account","kicker":"Free software · GNU GPL v3","lead":"Seven free and open-source programs created by a vocational school teacher: electricity, automation, solar energy, lighting… and DJ mixing. For Windows, Mac, Linux and Raspberry Pi.","b_all":"Download everything","b_ring":"Discover the programs","n_apps":"Programs","n_dl":"Download","n_author":"Author","st_apps":"programs","st_os":"systems: Windows, Mac, Linux, Raspberry Pi, browser","a_h":"The DUO programs","a_sub":"Browse the programs: each one introduces itself, with its download link.","c_hint":"Drag · click a program to bring it to the centre","fam_elec":"Electricity · automation · energy","fam_dj":"Music · DJ mixing","b_site":"Website","b_video":"Video","b_code":"Source code","b_other":"Other systems","v_l":"Version","dl_h":"Download everything","dl_sub":"The file for your computer is highlighted. Free, no account, no ads.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Browser","au_h":"The author","au_p":"Jacques Branas teaches electrical engineering in a French vocational high school (MELEC and CIEL vocational diplomas). He creates these programs with his students in mind, in collaboration with Claude.ai, and releases them under the GNU GPL v3: they stay free, open and ad-free. The mixing programs are signed DJ LATIN JAZZ.","k_sub":"All DUO programs are free and will stay free. A coffee on ko-fi helps keep them alive.","loading":"Looking for the latest versions…","nodata":"Online versions unavailable for now: the buttons open the downloads page.","logo_credit":"logo: photo Nader Couri","d_cable":"Size cables following NF C 15-100: single-line diagram, Boucherot balance, K1 K2 K3 factors, voltage drop, student mode and client report.","d_lux":"Calculate indoor lighting, lay out the luminaires and hand the workshop a dimensioned plan, in the spirit of DIALux Light.","d_grafcet":"Draw, simulate and program a GRAFCET (SFC): animated machines, Zelio ladder, transfer to Arduino, ESP32 and PLCs, Python.","d_pdf":"Read, annotate and fill in PDFs, draw electrical diagrams, GRAFCETs, house plans and computer networks.","d_solar":"Size a photovoltaic installation: panels, batteries, charge controllers, inverters, protections and diagram.","d_platine":"Mix live on 2 or 4 decks with a DJ controller, Auto DJ for parties, and the built-in timeline.","d_timeline":"Build a DJ mix on a timeline: automatic sequencing, editable transitions, harmonic mixing, MIDI controllers and export.","s_h":"The complete suite","s_p":"One installer for all DUO programs: tick the ones you want, as with LibreOffice. Ideal for setting up a computer room.","s_rpi":"Raspberry Pi: CÂBLE DUO, LUX DUO and GRAFCET DUO.","s_lin":"Linux: make the file executable (chmod +x), then run it.","s_mac":"Mac: right-click the .pkg file, then Open.","i_welcome":"This wizard installs the DUO free software by Jacques Branas. In the next step, tick the programs to install.\r\n\r\nEach program then installs by itself.","i_comp":"Tick the programs to install.","i_pick":"Tick the programs to install:","i_installing":"Installing","i_done":"Installation finished: the programs are in the applications menu.","i_none":"No program selected.","i_uninst":"To uninstall everything:"},"es":{"dl":"Descargar","unsigned":"Versiones sin firma: en Windows, «Más información» → «Ejecutar de todas formas»; en Mac, clic derecho → Abrir.","k_h":"Apoyar el proyecto","k_btn":"Apoyar en ko-fi","k_mail":"Escribir al autor","foot":"Jacques Branas, en colaboración con Claude.ai — licencia GNU GPL v3","loc":"es-ES","d1":"descarga","dn":"descargas","dlFor":"Descargar para ","pick":"Elija su sistema en la lista.","mob":"En el teléfono o la tableta, use la versión en línea.","ok":"Versión detectada para su ordenador.","allv":"Todas las versiones","cached":"Último total conocido (sin conexión)","counter_title":"Descargas de versiones publicadas en GitHub","scroll":"Descubrir","st1":"idiomas","st4":"€ — gratis, sin cuenta","kicker":"Software libre · GNU GPL v3","lead":"Siete programas libres y gratuitos creados por un profesor de formación profesional: electricidad, automatismos, energía solar, alumbrado… y mezcla DJ. Para Windows, Mac, Linux y Raspberry Pi.","b_all":"Descargarlo todo","b_ring":"Descubrir los programas","n_apps":"Programas","n_dl":"Descargar","n_author":"El autor","st_apps":"programas","st_os":"sistemas: Windows, Mac, Linux, Raspberry Pi, navegador","a_h":"Los programas DUO","a_sub":"Desplace los programas: cada uno se presenta, con su enlace de descarga.","c_hint":"Arrastre · haga clic en un programa para traerlo al centro","fam_elec":"Electricidad · automatismos · energía","fam_dj":"Música · mezcla DJ","b_site":"El sitio","b_video":"Vídeo","b_code":"Código fuente","b_other":"Otros sistemas","v_l":"Versión","dl_h":"Descargarlo todo","dl_sub":"El archivo adecuado para su ordenador aparece destacado. Gratis, sin cuenta, sin publicidad.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Navegador","au_h":"El autor","au_p":"Jacques Branas enseña electrotecnia en un instituto de formación profesional francés (bachilleratos profesionales MELEC y CIEL). Crea estos programas pensando en sus alumnos, en colaboración con Claude.ai, y los publica con licencia GNU GPL v3: siguen siendo libres, gratuitos y sin publicidad. Los programas de mezcla los firma DJ LATIN JAZZ.","k_sub":"Todos los programas DUO son gratuitos y lo seguirán siendo. Un café en ko-fi ayuda a mantenerlos vivos.","loading":"Buscando las últimas versiones…","nodata":"Versiones en línea no disponibles por ahora: los botones abren la página de descargas.","logo_credit":"logotipo: foto Nader Couri","d_cable":"Dimensionar cables según la NF C 15-100: esquema unifilar, balance de Boucherot, factores K1 K2 K3, caída de tensión, modo alumno e informe cliente.","d_lux":"Calcular el alumbrado interior, colocar las luminarias y entregar al taller un plano acotado, en el espíritu de DIALux Light.","d_grafcet":"Dibujar, simular y programar un GRAFCET: máquinas animadas, ladder Zelio, transferencia a Arduino, ESP32 y autómatas, Python.","d_pdf":"Leer, anotar y rellenar PDF, dibujar esquemas eléctricos, GRAFCET, planos de vivienda y redes informáticas.","d_solar":"Dimensionar una instalación solar fotovoltaica: paneles, baterías, reguladores, inversores, protecciones y esquema.","d_platine":"Mezclar en directo a 2 o 4 canales con un controlador DJ, Auto DJ para fiestas y la timeline integrada.","d_timeline":"Montar una mezcla DJ en una timeline: encadenamientos automáticos, transiciones editables, mezcla armónica, controladores MIDI y exportación.","s_h":"La suite completa","s_p":"Un solo instalador para todos los programas DUO: marque los que quiera, como con LibreOffice. Ideal para equipar un aula de informática.","s_rpi":"Raspberry Pi: CÂBLE DUO, LUX DUO y GRAFCET DUO.","s_lin":"Linux: haga el archivo ejecutable (chmod +x) y después ejecútelo.","s_mac":"Mac: clic derecho en el archivo .pkg y luego Abrir.","i_welcome":"Este asistente instala los programas libres DUO de Jacques Branas. En el paso siguiente, marque los programas que desea instalar.\r\n\r\nCada programa se instala después por sí solo.","i_comp":"Marque los programas que desea instalar.","i_pick":"Marque los programas que desea instalar:","i_installing":"Instalando","i_done":"Instalación terminada: los programas están en el menú de aplicaciones.","i_none":"Ningún programa seleccionado.","i_uninst":"Para desinstalarlo todo:"},"pt":{"dl":"Transferir","unsigned":"Versões não assinadas: no Windows, «Mais informações» → «Executar mesmo assim»; no Mac, clique direito → Abrir.","k_h":"Apoiar o projeto","k_btn":"Apoiar no ko-fi","k_mail":"Escrever ao autor","foot":"Jacques Branas, em colaboração com o Claude.ai — licença GNU GPL v3","loc":"pt-PT","d1":"transferência","dn":"transferências","dlFor":"Transferir para ","pick":"Escolha o seu sistema na lista.","mob":"No telemóvel ou tablet, use a versão online.","ok":"Versão detetada para o seu computador.","allv":"Todas as versões","cached":"Último total conhecido (offline)","counter_title":"Transferências das versões publicadas no GitHub","scroll":"Descobrir","st1":"idiomas","st4":"€ — grátis, sem conta","kicker":"Software livre · GNU GPL v3","lead":"Sete programas livres e gratuitos criados por um professor do ensino profissional: eletricidade, automação, energia solar, iluminação… e mistura DJ. Para Windows, Mac, Linux e Raspberry Pi.","b_all":"Descarregar tudo","b_ring":"Descobrir os programas","n_apps":"Programas","n_dl":"Descarregar","n_author":"O autor","st_apps":"programas","st_os":"sistemas: Windows, Mac, Linux, Raspberry Pi, navegador","a_h":"Os programas DUO","a_sub":"Percorra os programas: cada um apresenta-se, com a sua ligação de descarga.","c_hint":"Arraste · clique num programa para o trazer para o centro","fam_elec":"Eletricidade · automação · energia","fam_dj":"Música · mistura DJ","b_site":"O site","b_video":"Vídeo","b_code":"Código-fonte","b_other":"Outros sistemas","v_l":"Versão","dl_h":"Descarregar tudo","dl_sub":"O ficheiro adequado ao seu computador fica destacado. Grátis, sem conta, sem publicidade.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Navegador","au_h":"O autor","au_p":"Jacques Branas ensina eletrotecnia numa escola profissional francesa (cursos profissionais MELEC e CIEL). Cria estes programas a pensar nos seus alunos, em colaboração com o Claude.ai, e publica-os com a licença GNU GPL v3: continuam livres, gratuitos e sem publicidade. Os programas de mistura são assinados DJ LATIN JAZZ.","k_sub":"Todos os programas DUO são gratuitos e continuarão a sê-lo. Um café no ko-fi ajuda a mantê-los vivos.","loading":"A procurar as últimas versões…","nodata":"Versões online indisponíveis de momento: os botões abrem a página de descargas.","logo_credit":"logótipo: foto Nader Couri","d_cable":"Dimensionar cabos segundo a NF C 15-100: esquema unifilar, balanço de Boucherot, fatores K1 K2 K3, queda de tensão, modo aluno e relatório cliente.","d_lux":"Calcular a iluminação interior, implantar as luminárias e entregar à oficina uma planta cotada, no espírito do DIALux Light.","d_grafcet":"Desenhar, simular e programar um GRAFCET: máquinas animadas, ladder Zelio, transferência para Arduino, ESP32 e autómatos, Python.","d_pdf":"Ler, anotar e preencher PDF, desenhar esquemas elétricos, GRAFCET, plantas de habitação e redes informáticas.","d_solar":"Dimensionar uma instalação solar fotovoltaica: painéis, baterias, reguladores, inversores, proteções e esquema.","d_platine":"Misturar ao vivo em 2 ou 4 canais com um controlador DJ, Auto DJ para festas e a timeline integrada.","d_timeline":"Montar uma mistura DJ numa timeline: encadeamentos automáticos, transições editáveis, mistura harmónica, controladores MIDI e exportação.","s_h":"A suite completa","s_p":"Um só instalador para todos os programas DUO: assinale os que quiser, como no LibreOffice. Ideal para equipar uma sala de informática.","s_rpi":"Raspberry Pi: CÂBLE DUO, LUX DUO e GRAFCET DUO.","s_lin":"Linux: torne o ficheiro executável (chmod +x) e depois execute-o.","s_mac":"Mac: clique com o botão direito no ficheiro .pkg e depois Abrir.","i_welcome":"Este assistente instala os programas livres DUO de Jacques Branas. No passo seguinte, assinale os programas a instalar.\r\n\r\nCada programa instala-se depois sozinho.","i_comp":"Assinale os programas a instalar.","i_pick":"Assinale os programas a instalar:","i_installing":"A instalar","i_done":"Instalação concluída: os programas estão no menu de aplicações.","i_none":"Nenhum programa escolhido.","i_uninst":"Para desinstalar tudo:"},"it":{"dl":"Scarica","unsigned":"Versioni non firmate: su Windows, «Ulteriori informazioni» → «Esegui comunque»; su Mac, clic destro → Apri.","k_h":"Sostieni il progetto","k_btn":"Sostieni su ko-fi","k_mail":"Scrivi all'autore","foot":"Jacques Branas, in collaborazione con Claude.ai — licenza GNU GPL v3","loc":"it-IT","d1":"download","dn":"download","dlFor":"Scarica per ","pick":"Scegliete il vostro sistema nell'elenco.","mob":"Su telefono o tablet, usate la versione online.","ok":"Versione rilevata per il vostro computer.","allv":"Tutte le versioni","cached":"Ultimo totale noto (offline)","counter_title":"Download delle versioni pubblicate su GitHub","scroll":"Scopri","st1":"lingue","st4":"€ — gratuito, senza account","kicker":"Software libero · GNU GPL v3","lead":"Sette programmi liberi e gratuiti creati da un insegnante di istituto professionale: elettricità, automazione, energia solare, illuminazione… e mix DJ. Per Windows, Mac, Linux e Raspberry Pi.","b_all":"Scarica tutto","b_ring":"Scopri i programmi","n_apps":"Programmi","n_dl":"Scarica","n_author":"L'autore","st_apps":"programmi","st_os":"sistemi: Windows, Mac, Linux, Raspberry Pi, browser","a_h":"I programmi DUO","a_sub":"Scorrete i programmi: ognuno si presenta, con il suo link per scaricarlo.","c_hint":"Trascinate · cliccate su un programma per portarlo al centro","fam_elec":"Elettricità · automazione · energia","fam_dj":"Musica · mix DJ","b_site":"Il sito","b_video":"Video","b_code":"Codice sorgente","b_other":"Altri sistemi","v_l":"Versione","dl_h":"Scarica tutto","dl_sub":"Il file adatto al vostro computer è messo in evidenza. Gratis, senza account, senza pubblicità.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Browser","au_h":"L'autore","au_p":"Jacques Branas insegna elettrotecnica in un istituto professionale francese (diplomi professionali MELEC e CIEL). Crea questi programmi pensando ai suoi studenti, in collaborazione con Claude.ai, e li pubblica con licenza GNU GPL v3: restano liberi, gratuiti e senza pubblicità. I programmi di mix sono firmati DJ LATIN JAZZ.","k_sub":"Tutti i programmi DUO sono gratuiti e lo resteranno. Un caffè su ko-fi aiuta a mantenerli vivi.","loading":"Ricerca delle ultime versioni…","nodata":"Versioni online non disponibili al momento: i pulsanti aprono la pagina dei download.","logo_credit":"logo: foto Nader Couri","d_cable":"Dimensionare i cavi secondo la NF C 15-100: schema unifilare, bilancio di Boucherot, fattori K1 K2 K3, caduta di tensione, modalità studente e relazione cliente.","d_lux":"Calcolare l'illuminazione interna, disporre gli apparecchi e consegnare all'officina una pianta quotata, nello spirito di DIALux Light.","d_grafcet":"Disegnare, simulare e programmare un GRAFCET: macchine animate, ladder Zelio, trasferimento su Arduino, ESP32 e PLC, Python.","d_pdf":"Leggere, annotare e compilare PDF, disegnare schemi elettrici, GRAFCET, piante di abitazioni e reti informatiche.","d_solar":"Dimensionare un impianto solare fotovoltaico: pannelli, batterie, regolatori, inverter, protezioni e schema.","d_platine":"Mixare dal vivo su 2 o 4 canali con un controller DJ, Auto DJ per le serate e la timeline integrata.","d_timeline":"Montare un mix DJ su una timeline: concatenamenti automatici, transizioni modificabili, mix armonico, controller MIDI ed esportazione.","s_h":"La suite completa","s_p":"Un solo programma di installazione per tutti i programmi DUO: spuntate quelli che volete, come per LibreOffice. Ideale per attrezzare un laboratorio di informatica.","s_rpi":"Raspberry Pi: CÂBLE DUO, LUX DUO e GRAFCET DUO.","s_lin":"Linux: rendete il file eseguibile (chmod +x), poi avviatelo.","s_mac":"Mac: clic destro sul file .pkg, poi Apri.","i_welcome":"Questa procedura installa i programmi liberi DUO di Jacques Branas. Nel passo successivo, spuntate i programmi da installare.\r\n\r\nOgni programma si installa poi da solo.","i_comp":"Spuntate i programmi da installare.","i_pick":"Spuntate i programmi da installare:","i_installing":"Installazione di","i_done":"Installazione completata: i programmi sono nel menu delle applicazioni.","i_none":"Nessun programma scelto.","i_uninst":"Per disinstallare tutto:"},"de":{"dl":"Herunterladen","unsigned":"Nicht signierte Versionen: unter Windows „Weitere Informationen“ → „Trotzdem ausführen“; auf dem Mac Rechtsklick → Öffnen.","k_h":"Das Projekt unterstützen","k_btn":"Auf ko-fi unterstützen","k_mail":"Dem Autor schreiben","foot":"Jacques Branas, in Zusammenarbeit mit Claude.ai — Lizenz GNU GPL v3","loc":"de-DE","d1":"Download","dn":"Downloads","dlFor":"Herunterladen für ","pick":"Wählen Sie Ihr System in der Liste.","mob":"Auf Handy oder Tablet die Online-Version verwenden.","ok":"Version für Ihren Computer erkannt.","allv":"Alle Versionen","cached":"Letzter bekannter Gesamtstand (offline)","counter_title":"Downloads veröffentlichter GitHub-Versionen","scroll":"Entdecken","st1":"Sprachen","st4":"€ — kostenlos, ohne Konto","kicker":"Freie Software · GNU GPL v3","lead":"Sieben freie und kostenlose Programme, entwickelt von einem Lehrer an einer französischen Berufsschule: Elektrotechnik, Automatisierung, Solarenergie, Beleuchtung… und DJ-Mix. Für Windows, Mac, Linux und Raspberry Pi.","b_all":"Alles herunterladen","b_ring":"Die Programme entdecken","n_apps":"Programme","n_dl":"Herunterladen","n_author":"Der Autor","st_apps":"Programme","st_os":"Systeme: Windows, Mac, Linux, Raspberry Pi, Browser","a_h":"Die DUO-Programme","a_sub":"Blättern Sie durch die Programme: jedes stellt sich mit seinem Download-Link vor.","c_hint":"Ziehen · auf ein Programm klicken, um es in die Mitte zu holen","fam_elec":"Elektrotechnik · Automatisierung · Energie","fam_dj":"Musik · DJ-Mix","b_site":"Website","b_video":"Video","b_code":"Quellcode","b_other":"Andere Systeme","v_l":"Version","dl_h":"Alles herunterladen","dl_sub":"Die passende Datei für Ihren Computer ist hervorgehoben. Kostenlos, ohne Konto, ohne Werbung.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Browser","au_h":"Der Autor","au_p":"Jacques Branas unterrichtet Elektrotechnik an einer französischen Berufsschule (Berufsabitur MELEC und CIEL). Er entwickelt diese Programme mit Blick auf seine Schüler, in Zusammenarbeit mit Claude.ai, und veröffentlicht sie unter der GNU GPL v3: sie bleiben frei, kostenlos und werbefrei. Die Mix-Programme sind mit DJ LATIN JAZZ signiert.","k_sub":"Alle DUO-Programme sind kostenlos und bleiben es. Ein Kaffee auf ko-fi hilft, sie lebendig zu halten.","loading":"Suche nach den neuesten Versionen…","nodata":"Online-Versionen derzeit nicht verfügbar: die Schaltflächen öffnen die Download-Seite.","logo_credit":"Logo: Foto Nader Couri","d_cable":"Kabel nach NF C 15-100 bemessen: Übersichtsschaltplan, Bilanz nach Boucherot, Faktoren K1 K2 K3, Spannungsfall, Schülermodus und Kundenbericht.","d_lux":"Innenbeleuchtung berechnen, Leuchten anordnen und der Werkstatt einen bemaßten Plan übergeben, im Sinne von DIALux Light.","d_grafcet":"Einen GRAFCET zeichnen, simulieren und programmieren: animierte Anlagen, Zelio-Ladder, Übertragung auf Arduino, ESP32 und SPS, Python.","d_pdf":"PDFs lesen, kommentieren und ausfüllen, Schaltpläne, GRAFCETs, Wohnungspläne und Computernetze zeichnen.","d_solar":"Eine Photovoltaikanlage bemessen: Module, Batterien, Laderegler, Wechselrichter, Schutzorgane und Schaltplan.","d_platine":"Live auf 2 oder 4 Decks mit einem DJ-Controller mixen, Auto DJ für Partys und die integrierte Timeline.","d_timeline":"Einen DJ-Mix auf einer Timeline aufbauen: automatische Übergänge, bearbeitbare Überblendungen, harmonisches Mixen, MIDI-Controller und Export.","s_h":"Die komplette Suite","s_p":"Ein einziges Installationsprogramm für alle DUO-Programme: wählen Sie die gewünschten aus, wie bei LibreOffice. Ideal, um einen Computerraum auszustatten.","s_rpi":"Raspberry Pi: CÂBLE DUO, LUX DUO und GRAFCET DUO.","s_lin":"Linux: Datei ausführbar machen (chmod +x) und starten.","s_mac":"Mac: Rechtsklick auf die .pkg-Datei, dann Öffnen.","i_welcome":"Dieser Assistent installiert die freien DUO-Programme von Jacques Branas. Im nächsten Schritt wählen Sie die zu installierenden Programme aus.\r\n\r\nJedes Programm installiert sich danach von selbst.","i_comp":"Wählen Sie die zu installierenden Programme aus.","i_pick":"Wählen Sie die zu installierenden Programme aus:","i_installing":"Installation von","i_done":"Installation abgeschlossen: die Programme sind im Anwendungsmenü.","i_none":"Kein Programm ausgewählt.","i_uninst":"Um alles zu deinstallieren:"},"el":{"dl":"Λήψη","unsigned":"Μη υπογεγραμμένες εκδόσεις: στα Windows, «Περισσότερες πληροφορίες» → «Εκτέλεση οπωσδήποτε»· στο Mac, δεξί κλικ → Άνοιγμα.","k_h":"Υποστηρίξτε το έργο","k_btn":"Υποστήριξη στο ko-fi","k_mail":"Γράψτε στον δημιουργό","foot":"Jacques Branas, σε συνεργασία με το Claude.ai — άδεια GNU GPL v3","loc":"el-GR","d1":"λήψη","dn":"λήψεις","dlFor":"Λήψη για ","pick":"Επιλέξτε το σύστημά σας από τη λίστα.","mob":"Σε κινητό ή tablet, χρησιμοποιήστε την έκδοση online.","ok":"Εντοπίστηκε η έκδοση για τον υπολογιστή σας.","allv":"Όλες οι εκδόσεις","cached":"Τελευταίο γνωστό σύνολο (εκτός σύνδεσης)","counter_title":"Λήψεις δημοσιευμένων εκδόσεων GitHub","scroll":"Ανακαλύψτε","st1":"γλώσσες","st4":"€ — δωρεάν, χωρίς λογαριασμό","kicker":"Ελεύθερο λογισμικό · GNU GPL v3","lead":"Επτά ελεύθερα και δωρεάν προγράμματα από έναν καθηγητή επαγγελματικού λυκείου: ηλεκτρολογία, αυτοματισμοί, ηλιακή ενέργεια, φωτισμός… και μίξη DJ. Για Windows, Mac, Linux και Raspberry Pi.","b_all":"Λήψη όλων","b_ring":"Ανακαλύψτε τα προγράμματα","n_apps":"Προγράμματα","n_dl":"Λήψη","n_author":"Ο δημιουργός","st_apps":"προγράμματα","st_os":"συστήματα: Windows, Mac, Linux, Raspberry Pi, φυλλομετρητής","a_h":"Τα προγράμματα DUO","a_sub":"Περιηγηθείτε στα προγράμματα: το καθένα παρουσιάζεται, με τον σύνδεσμο λήψης του.","c_hint":"Σύρετε · κάντε κλικ σε ένα πρόγραμμα για να έρθει στο κέντρο","fam_elec":"Ηλεκτρολογία · αυτοματισμοί · ενέργεια","fam_dj":"Μουσική · μίξη DJ","b_site":"Ιστότοπος","b_video":"Βίντεο","b_code":"Πηγαίος κώδικας","b_other":"Άλλα συστήματα","v_l":"Έκδοση","dl_h":"Λήψη όλων","dl_sub":"Το κατάλληλο αρχείο για τον υπολογιστή σας επισημαίνεται. Δωρεάν, χωρίς λογαριασμό, χωρίς διαφημίσεις.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Φυλλομετρητής","au_h":"Ο δημιουργός","au_p":"Ο Jacques Branas διδάσκει ηλεκτροτεχνία σε γαλλικό επαγγελματικό λύκειο (επαγγελματικά απολυτήρια MELEC και CIEL). Δημιουργεί αυτά τα προγράμματα σκεπτόμενος τους μαθητές του, σε συνεργασία με το Claude.ai, και τα δημοσιεύει με άδεια GNU GPL v3: παραμένουν ελεύθερα, δωρεάν και χωρίς διαφημίσεις. Τα προγράμματα μίξης υπογράφονται DJ LATIN JAZZ.","k_sub":"Όλα τα προγράμματα DUO είναι δωρεάν και θα παραμείνουν. Ένας καφές στο ko-fi βοηθά να συνεχίσουν.","loading":"Αναζήτηση των τελευταίων εκδόσεων…","nodata":"Οι διαδικτυακές εκδόσεις δεν είναι διαθέσιμες προς το παρόν: τα κουμπιά ανοίγουν τη σελίδα λήψεων.","logo_credit":"λογότυπο: φωτογραφία Nader Couri","d_cable":"Διαστασιολόγηση καλωδίων κατά NF C 15-100: μονογραμμικό σχέδιο, ισολογισμός Boucherot, συντελεστές K1 K2 K3, πτώση τάσης, λειτουργία μαθητή και φάκελος πελάτη.","d_lux":"Υπολογισμός εσωτερικού φωτισμού, τοποθέτηση φωτιστικών και διαστασιολογημένο σχέδιο για το συνεργείο, στο πνεύμα του DIALux Light.","d_grafcet":"Σχεδίαση, προσομοίωση και προγραμματισμός GRAFCET: κινούμενα μηχανήματα, ladder Zelio, μεταφορά σε Arduino, ESP32 και PLC, Python.","d_pdf":"Ανάγνωση, σχολιασμός και συμπλήρωση PDF, σχεδίαση ηλεκτρολογικών σχεδίων, GRAFCET, κατόψεων κατοικιών και δικτύων υπολογιστών.","d_solar":"Διαστασιολόγηση φωτοβολταϊκής εγκατάστασης: πάνελ, μπαταρίες, ρυθμιστές, μετατροπείς, προστασίες και σχέδιο.","d_platine":"Ζωντανή μίξη σε 2 ή 4 κανάλια με ελεγκτή DJ, Auto DJ για πάρτι και ενσωματωμένη timeline.","d_timeline":"Δημιουργία μίξης DJ σε timeline: αυτόματες αλληλουχίες, επεξεργάσιμες μεταβάσεις, αρμονική μίξη, ελεγκτές MIDI και εξαγωγή.","s_h":"Η πλήρης σουίτα","s_p":"Ένα μόνο πρόγραμμα εγκατάστασης για όλα τα προγράμματα DUO: επιλέξτε όσα θέλετε, όπως στο LibreOffice. Ιδανικό για να εξοπλίσετε ένα εργαστήριο υπολογιστών.","s_rpi":"Raspberry Pi: CÂBLE DUO, LUX DUO και GRAFCET DUO.","s_lin":"Linux: κάντε το αρχείο εκτελέσιμο (chmod +x) και εκτελέστε το.","s_mac":"Mac: δεξί κλικ στο αρχείο .pkg και μετά Άνοιγμα.","i_welcome":"Αυτός ο οδηγός εγκαθιστά τα ελεύθερα προγράμματα DUO του Jacques Branas. Στο επόμενο βήμα, επιλέξτε τα προγράμματα προς εγκατάσταση.\r\n\r\nΚάθε πρόγραμμα εγκαθίσταται στη συνέχεια μόνο του.","i_comp":"Επιλέξτε τα προγράμματα προς εγκατάσταση.","i_pick":"Επιλέξτε τα προγράμματα προς εγκατάσταση:","i_installing":"Εγκατάσταση του","i_done":"Η εγκατάσταση ολοκληρώθηκε: τα προγράμματα βρίσκονται στο μενού εφαρμογών.","i_none":"Δεν επιλέχθηκε κανένα πρόγραμμα.","i_uninst":"Για απεγκατάσταση όλων:"},"zh":{"dl":"下载","unsigned":"未签名版本：Windows 上点击“更多信息”→“仍要运行”；Mac 上右键 → 打开。","k_h":"支持本项目","k_btn":"在 ko-fi 上支持","k_mail":"联系作者","foot":"Jacques Branas，与 Claude.ai 合作 —— GNU GPL v3 许可","loc":"zh-CN","d1":"次下载","dn":"次下载","dlFor":"下载 ","pick":"请在列表中选择您的系统。","mob":"手机或平板请使用在线版本。","ok":"已识别适合您电脑的版本。","allv":"所有版本","cached":"最近已知总数（离线）","counter_title":"GitHub 已发布版本的下载次数","scroll":"了解更多","st1":"种语言","st4":"€ — 免费，无需账户","kicker":"自由软件 · GNU GPL v3","lead":"由一位职业高中教师开发的七款免费自由软件：电气、自动化、太阳能、照明……以及 DJ 混音。支持 Windows、Mac、Linux 和树莓派。","b_all":"全部下载","b_ring":"了解这些软件","n_apps":"软件","n_dl":"下载","n_author":"作者","st_apps":"款软件","st_os":"种系统：Windows、Mac、Linux、树莓派、浏览器","a_h":"DUO 系列软件","a_sub":"浏览这些软件：每款软件都会展示自己并附有下载链接。","c_hint":"拖动 · 点击软件将其移到中间","fam_elec":"电气 · 自动化 · 能源","fam_dj":"音乐 · DJ 混音","b_site":"网站","b_video":"视频","b_code":"源代码","b_other":"其他系统","v_l":"版本","dl_h":"全部下载","dl_sub":"适合您电脑的文件已突出显示。免费、无需账户、无广告。","o_win":"Windows","o_mac_arm":"Mac Apple 芯片","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"树莓派","o_web":"浏览器","au_h":"作者","au_p":"Jacques Branas 在法国一所职业高中教授电气技术（MELEC 和 CIEL 职业会考）。他以学生为中心，与 Claude.ai 合作开发这些软件，并以 GNU GPL v3 许可证发布：软件始终自由、免费、无广告。混音软件署名 DJ LATIN JAZZ。","k_sub":"所有 DUO 软件都是免费的，并将一直免费。在 ko-fi 上请杯咖啡，可以帮助它们持续发展。","loading":"正在查找最新版本…","nodata":"暂时无法获取在线版本信息：按钮将打开下载页面。","logo_credit":"标志：Nader Couri 摄","d_cable":"按 NF C 15-100 选择电缆截面：单线图、布舍罗功率平衡、系数 K1 K2 K3、电压降、学生模式和客户报告。","d_lux":"计算室内照明、布置灯具并为车间提供带尺寸的平面图，理念类似 DIALux Light。","d_grafcet":"绘制、仿真和编程 GRAFCET：动画设备、Zelio 梯形图、传输到 Arduino、ESP32 和 PLC、Python。","d_pdf":"阅读、批注和填写 PDF，绘制电气原理图、GRAFCET、住宅平面图和计算机网络。","d_solar":"设计光伏系统：组件、蓄电池、控制器、逆变器、保护电器和原理图。","d_platine":"用 DJ 控制器进行 2 或 4 通道现场混音，派对 Auto DJ，并内置时间线。","d_timeline":"在时间线上制作 DJ 混音：自动衔接、可编辑过渡、和声混音、MIDI 控制器和导出。","s_h":"完整套件","s_p":"一个安装程序安装所有 DUO 软件：像 LibreOffice 一样勾选需要的软件。非常适合为整个机房安装。","s_rpi":"树莓派：CÂBLE DUO、LUX DUO 和 GRAFCET DUO。","s_lin":"Linux：先将文件设为可执行（chmod +x），再运行。","s_mac":"Mac：右键点击 .pkg 文件，然后选择“打开”。","i_welcome":"本向导将安装 Jacques Branas 的 DUO 自由软件。下一步请勾选要安装的软件。\r\n\r\n之后每个软件都会自动安装。","i_comp":"勾选要安装的软件。","i_pick":"勾选要安装的软件：","i_installing":"正在安装","i_done":"安装完成：软件已出现在应用程序菜单中。","i_none":"未选择任何软件。","i_uninst":"全部卸载："},"ru":{"dl":"Скачать","unsigned":"Версии без подписи: в Windows «Подробнее» → «Выполнить в любом случае»; на Mac — правый щелчок → Открыть.","k_h":"Поддержать проект","k_btn":"Поддержать на ko-fi","k_mail":"Написать автору","foot":"Jacques Branas, в сотрудничестве с Claude.ai — лицензия GNU GPL v3","loc":"ru-RU","d1":"загрузка","dn":"загрузок","dlFor":"Скачать для ","pick":"Выберите свою систему в списке.","mob":"На телефоне или планшете используйте онлайн-версию.","ok":"Определена версия для вашего компьютера.","allv":"Все версии","cached":"Последний известный итог (офлайн)","counter_title":"Загрузки опубликованных версий GitHub","scroll":"Подробнее","st1":"языков","st4":"€ — бесплатно, без регистрации","kicker":"Свободные программы · GNU GPL v3","lead":"Семь свободных и бесплатных программ, созданных преподавателем профессионального лицея: электротехника, автоматика, солнечная энергия, освещение… и DJ-микс. Для Windows, Mac, Linux и Raspberry Pi.","b_all":"Скачать всё","b_ring":"Посмотреть программы","n_apps":"Программы","n_dl":"Скачать","n_author":"Автор","st_apps":"программ","st_os":"систем: Windows, Mac, Linux, Raspberry Pi, браузер","a_h":"Программы DUO","a_sub":"Листайте программы: каждая представляет себя и даёт ссылку для скачивания.","c_hint":"Перетащите · щёлкните по программе, чтобы вывести её в центр","fam_elec":"Электротехника · автоматика · энергия","fam_dj":"Музыка · DJ-микс","b_site":"Сайт","b_video":"Видео","b_code":"Исходный код","b_other":"Другие системы","v_l":"Версия","dl_h":"Скачать всё","dl_sub":"Файл для вашего компьютера выделен. Бесплатно, без регистрации, без рекламы.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Браузер","au_h":"Автор","au_p":"Жак Брана (Jacques Branas) преподаёт электротехнику во французском профессиональном лицее (профессиональные бакалавриаты MELEC и CIEL). Он создаёт эти программы, думая о своих учениках, вместе с Claude.ai и публикует их под лицензией GNU GPL v3: они остаются свободными, бесплатными и без рекламы. Программы для микса подписаны DJ LATIN JAZZ.","k_sub":"Все программы DUO бесплатны и останутся такими. Чашка кофе на ko-fi помогает их развивать.","loading":"Поиск последних версий…","nodata":"Сведения о версиях сейчас недоступны: кнопки открывают страницу загрузок.","logo_credit":"логотип: фото Nader Couri","d_cable":"Выбор сечения кабелей по NF C 15-100: однолинейная схема, баланс по Бушро, коэффициенты K1 K2 K3, падение напряжения, режим ученика и отчёт для клиента.","d_lux":"Расчёт внутреннего освещения, размещение светильников и план с размерами для мастерской, в духе DIALux Light.","d_grafcet":"Рисование, моделирование и программирование GRAFCET: анимированные установки, ladder Zelio, передача на Arduino, ESP32 и ПЛК, Python.","d_pdf":"Чтение, комментирование и заполнение PDF, рисование электрических схем, GRAFCET, планов жилья и компьютерных сетей.","d_solar":"Расчёт фотоэлектрической установки: панели, аккумуляторы, контроллеры, инверторы, защита и схема.","d_platine":"Живой микс на 2 или 4 деках с DJ-контроллером, Auto DJ для вечеринок и встроенная таймлайн.","d_timeline":"Сборка DJ-микса на таймлайне: автоматические сведения, редактируемые переходы, гармоничный микс, MIDI-контроллеры и экспорт.","s_h":"Полный пакет","s_p":"Один установщик для всех программ DUO: отметьте нужные, как в LibreOffice. Идеально для оснащения компьютерного класса.","s_rpi":"Raspberry Pi: CÂBLE DUO, LUX DUO и GRAFCET DUO.","s_lin":"Linux: сделайте файл исполняемым (chmod +x) и запустите его.","s_mac":"Mac: щёлкните правой кнопкой по файлу .pkg и выберите «Открыть».","i_welcome":"Этот мастер устанавливает свободные программы DUO Жака Брана (Jacques Branas). На следующем шаге отметьте программы для установки.\r\n\r\nЗатем каждая программа установится сама.","i_comp":"Отметьте программы для установки.","i_pick":"Отметьте программы для установки:","i_installing":"Установка","i_done":"Установка завершена: программы находятся в меню приложений.","i_none":"Ни одна программа не выбрана.","i_uninst":"Чтобы удалить всё:"},"uk":{"dl":"Завантажити","unsigned":"Версії без підпису: у Windows «Докладніше» → «Однаково запустити»; на Mac — правий клік → Відкрити.","k_h":"Підтримати проєкт","k_btn":"Підтримати на ko-fi","k_mail":"Написати автору","foot":"Jacques Branas, у співпраці з Claude.ai — ліцензія GNU GPL v3","loc":"uk-UA","d1":"завантаження","dn":"завантажень","dlFor":"Завантажити для ","pick":"Виберіть свою систему у списку.","mob":"На телефоні чи планшеті використовуйте онлайн-версію.","ok":"Визначено версію для вашого комп'ютера.","allv":"Усі версії","cached":"Останній відомий підсумок (офлайн)","counter_title":"Завантаження опублікованих версій GitHub","scroll":"Докладніше","st1":"мов","st4":"€ — безкоштовно, без реєстрації","kicker":"Вільні програми · GNU GPL v3","lead":"Сім вільних і безкоштовних програм, створених викладачем професійного ліцею: електротехніка, автоматика, сонячна енергія, освітлення… і DJ-мікс. Для Windows, Mac, Linux і Raspberry Pi.","b_all":"Завантажити все","b_ring":"Переглянути програми","n_apps":"Програми","n_dl":"Завантажити","n_author":"Автор","st_apps":"програм","st_os":"систем: Windows, Mac, Linux, Raspberry Pi, браузер","a_h":"Програми DUO","a_sub":"Гортайте програми: кожна представляє себе й дає посилання для завантаження.","c_hint":"Перетягніть · клацніть програму, щоб вивести її в центр","fam_elec":"Електротехніка · автоматика · енергія","fam_dj":"Музика · DJ-мікс","b_site":"Сайт","b_video":"Відео","b_code":"Вихідний код","b_other":"Інші системи","v_l":"Версія","dl_h":"Завантажити все","dl_sub":"Файл для вашого комп'ютера виділено. Безкоштовно, без реєстрації, без реклами.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Браузер","au_h":"Автор","au_p":"Жак Брана (Jacques Branas) викладає електротехніку у французькому професійному ліцеї (професійні бакалаврати MELEC і CIEL). Він створює ці програми, думаючи про своїх учнів, разом із Claude.ai та публікує їх за ліцензією GNU GPL v3: вони залишаються вільними, безкоштовними й без реклами. Програми для міксу підписано DJ LATIN JAZZ.","k_sub":"Усі програми DUO безкоштовні й такими залишаться. Чашка кави на ko-fi допомагає їх розвивати.","loading":"Пошук останніх версій…","nodata":"Відомості про версії зараз недоступні: кнопки відкривають сторінку завантажень.","logo_credit":"логотип: фото Nader Couri","d_cable":"Вибір перерізу кабелів за NF C 15-100: однолінійна схема, баланс за Бушро, коефіцієнти K1 K2 K3, спад напруги, режим учня та звіт для клієнта.","d_lux":"Розрахунок внутрішнього освітлення, розміщення світильників і план із розмірами для майстерні, у дусі DIALux Light.","d_grafcet":"Малювання, моделювання й програмування GRAFCET: анімовані установки, ladder Zelio, передавання на Arduino, ESP32 і ПЛК, Python.","d_pdf":"Читання, коментування й заповнення PDF, малювання електричних схем, GRAFCET, планів житла та комп'ютерних мереж.","d_solar":"Розрахунок фотоелектричної установки: панелі, акумулятори, контролери, інвертори, захист і схема.","d_platine":"Живий мікс на 2 або 4 деках із DJ-контролером, Auto DJ для вечірок і вбудована таймлайн.","d_timeline":"Створення DJ-міксу на таймлайні: автоматичні переходи, редаговані зведення, гармонійний мікс, MIDI-контролери й експорт.","s_h":"Повний пакет","s_p":"Один інсталятор для всіх програм DUO: позначте потрібні, як у LibreOffice. Ідеально для оснащення комп'ютерного класу.","s_rpi":"Raspberry Pi: CÂBLE DUO, LUX DUO і GRAFCET DUO.","s_lin":"Linux: зробіть файл виконуваним (chmod +x) і запустіть його.","s_mac":"Mac: клацніть правою кнопкою файл .pkg і виберіть «Відкрити».","i_welcome":"Цей майстер установлює вільні програми DUO Жака Брана (Jacques Branas). На наступному кроці позначте програми для встановлення.\r\n\r\nПотім кожна програма встановиться сама.","i_comp":"Позначте програми для встановлення.","i_pick":"Позначте програми для встановлення:","i_installing":"Встановлення","i_done":"Встановлення завершено: програми є в меню застосунків.","i_none":"Не вибрано жодної програми.","i_uninst":"Щоб видалити все:"},"ar":{"dl":"تنزيل","unsigned":"نسخ غير موقّعة: في Windows «مزيد من المعلومات» ← «التشغيل على أي حال»؛ وفي Mac نقرة يمنى ← فتح.","k_h":"ادعم المشروع","k_btn":"الدعم على ko-fi","k_mail":"راسل المؤلف","foot":"Jacques Branas، بالتعاون مع Claude.ai — رخصة GNU GPL v3","loc":"ar","d1":"تنزيل","dn":"تنزيلات","dlFor":"تنزيل لـ ","pick":"اختر نظامك من القائمة.","mob":"على الهاتف أو اللوحي استخدم النسخة عبر الإنترنت.","ok":"تم التعرف على النسخة المناسبة لحاسوبك.","allv":"كل النسخ","cached":"آخر مجموع معروف (دون اتصال)","counter_title":"تنزيلات الإصدارات المنشورة على GitHub","scroll":"اكتشف","st1":"لغة","st4":"€ — مجاني، دون حساب","kicker":"برامج حرة · GNU GPL v3","lead":"سبعة برامج حرة ومجانية أنشأها أستاذ في ثانوية مهنية: الكهرباء، الأتمتة، الطاقة الشمسية، الإنارة… ومزج DJ. لأنظمة Windows وMac وLinux وRaspberry Pi.","b_all":"تنزيل الكل","b_ring":"اكتشف البرامج","n_apps":"البرامج","n_dl":"تنزيل","n_author":"المؤلف","st_apps":"برامج","st_os":"أنظمة: Windows وMac وLinux وRaspberry Pi والمتصفح","a_h":"برامج DUO","a_sub":"تصفّح البرامج: يقدّم كل برنامج نفسه مع رابط تنزيله.","c_hint":"اسحب · انقر على برنامج لإحضاره إلى الوسط","fam_elec":"كهرباء · أتمتة · طاقة","fam_dj":"موسيقى · مزج DJ","b_site":"الموقع","b_video":"فيديو","b_code":"الشيفرة المصدرية","b_other":"أنظمة أخرى","v_l":"الإصدار","dl_h":"تنزيل الكل","dl_sub":"الملف المناسب لحاسوبك مُبرَز. مجاني، دون حساب، دون إعلانات.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"المتصفح","au_h":"المؤلف","au_p":"يدرّس Jacques Branas الكهروتقنية في ثانوية مهنية فرنسية (البكالوريا المهنية MELEC وCIEL). ينشئ هذه البرامج وهو يفكر في طلابه، بالتعاون مع Claude.ai، وينشرها برخصة GNU GPL v3: تبقى حرة ومجانية ودون إعلانات. برامج المزج موقّعة باسم DJ LATIN JAZZ.","k_sub":"كل برامج DUO مجانية وستبقى كذلك. فنجان قهوة على ko-fi يساعد على استمرارها.","loading":"جارٍ البحث عن أحدث الإصدارات…","nodata":"معلومات الإصدارات غير متاحة حاليًا: الأزرار تفتح صفحة التنزيلات.","logo_credit":"الشعار: صورة Nader Couri","d_cable":"تحديد مقاطع الكابلات وفق NF C 15-100: مخطط أحادي الخط، موازنة بوشرو، المعاملات K1 K2 K3، هبوط الجهد، وضع الطالب وتقرير العميل.","d_lux":"حساب الإنارة الداخلية وتوزيع وحدات الإنارة وتسليم الورشة مخططًا بالأبعاد، على نهج DIALux Light.","d_grafcet":"رسم GRAFCET ومحاكاته وبرمجته: آلات متحركة، مخطط سلّمي Zelio، نقل إلى Arduino وESP32 والمتحكمات، Python.","d_pdf":"قراءة ملفات PDF والتعليق عليها وتعبئتها، ورسم المخططات الكهربائية وGRAFCET ومخططات المساكن والشبكات المعلوماتية.","d_solar":"تصميم منشأة شمسية كهروضوئية: ألواح، بطاريات، منظمات، عواكس، حمايات ومخطط.","d_platine":"مزج مباشر على قناتين أو أربع مع وحدة تحكم DJ، وAuto DJ للحفلات، وخط زمني مدمج.","d_timeline":"تركيب مزج DJ على خط زمني: تسلسل تلقائي، انتقالات قابلة للتعديل، مزج متناغم، وحدات تحكم MIDI وتصدير.","s_h":"الحزمة الكاملة","s_p":"مثبّت واحد لكل برامج DUO: اختر ما تريده منها كما في LibreOffice. مثالي لتجهيز قاعة حواسيب.","s_rpi":"Raspberry Pi: CÂBLE DUO وLUX DUO وGRAFCET DUO.","s_lin":"Linux: اجعل الملف قابلًا للتنفيذ (chmod +x) ثم شغّله.","s_mac":"Mac: انقر بزر الفأرة الأيمن على ملف ‎.pkg ثم اختر فتح.","i_welcome":"يثبّت هذا المعالج برامج DUO الحرة من إعداد Jacques Branas. في الخطوة التالية اختر البرامج المراد تثبيتها.\r\n\r\nبعد ذلك يُثبَّت كل برنامج تلقائيًا.","i_comp":"اختر البرامج المراد تثبيتها.","i_pick":"اختر البرامج المراد تثبيتها:","i_installing":"جارٍ تثبيت","i_done":"اكتمل التثبيت: البرامج موجودة في قائمة التطبيقات.","i_none":"لم يُختر أي برنامج.","i_uninst":"لإزالة الكل:"},"sq":{"dl":"Shkarko","unsigned":"Versione të panënshkruara: në Windows, «Më shumë informacion» → «Ekzekuto gjithsesi»; në Mac, klik i djathtë → Hap.","k_h":"Mbështetni projektin","k_btn":"Mbështetni në ko-fi","k_mail":"Shkruajini autorit","foot":"Jacques Branas, në bashkëpunim me Claude.ai — licenca GNU GPL v3","loc":"sq-AL","d1":"shkarkim","dn":"shkarkime","dlFor":"Shkarko për ","pick":"Zgjidhni sistemin tuaj në listë.","mob":"Në telefon ose tablet, përdorni versionin në internet.","ok":"U gjet versioni për kompjuterin tuaj.","allv":"Të gjitha versionet","cached":"Totali i fundit i njohur (offline)","counter_title":"Shkarkime të versioneve të publikuara në GitHub","scroll":"Zbuloni","st1":"gjuhë","st4":"€ — falas, pa llogari","kicker":"Programe të lira · GNU GPL v3","lead":"Shtatë programe të lira dhe falas, të krijuara nga një mësues i shkollës profesionale: elektricitet, automatikë, energji diellore, ndriçim… dhe miksim DJ. Për Windows, Mac, Linux dhe Raspberry Pi.","b_all":"Shkarko gjithçka","b_ring":"Zbuloni programet","n_apps":"Programet","n_dl":"Shkarko","n_author":"Autori","st_apps":"programe","st_os":"sisteme: Windows, Mac, Linux, Raspberry Pi, shfletues","a_h":"Programet DUO","a_sub":"Shfletoni programet: secili prezantohet, me lidhjen e shkarkimit.","c_hint":"Tërhiqni · klikoni një program për ta sjellë në qendër","fam_elec":"Elektricitet · automatikë · energji","fam_dj":"Muzikë · miksim DJ","b_site":"Faqja","b_video":"Video","b_code":"Kodi burimor","b_other":"Sisteme të tjera","v_l":"Versioni","dl_h":"Shkarko gjithçka","dl_sub":"Skedari i përshtatshëm për kompjuterin tuaj theksohet. Falas, pa llogari, pa reklama.","o_win":"Windows","o_mac_arm":"Mac Apple Silicon","o_mac_intel":"Mac Intel","o_lin":"Linux","o_deb":"Linux .deb","o_rpi":"Raspberry Pi","o_web":"Shfletuesi","au_h":"Autori","au_p":"Jacques Branas jep mësim elektroteknikë në një shkollë të mesme profesionale franceze (diplomat profesionale MELEC dhe CIEL). Ai i krijon këto programe duke menduar për nxënësit e tij, në bashkëpunim me Claude.ai, dhe i publikon me licencën GNU GPL v3: mbeten të lira, falas dhe pa reklama. Programet e miksimit nënshkruhen DJ LATIN JAZZ.","k_sub":"Të gjitha programet DUO janë falas dhe do të mbeten të tilla. Një kafe në ko-fi ndihmon që të vazhdojnë.","loading":"Po kërkohen versionet më të fundit…","nodata":"Të dhënat e versioneve nuk janë të disponueshme tani: butonat hapin faqen e shkarkimeve.","logo_credit":"logoja: foto Nader Couri","d_cable":"Përzgjedhja e kabllove sipas NF C 15-100: skemë njëvijore, bilanci Boucherot, koeficientët K1 K2 K3, rënia e tensionit, modaliteti i nxënësit dhe raporti për klientin.","d_lux":"Llogaritja e ndriçimit të brendshëm, vendosja e ndriçuesve dhe një plan me përmasa për punishten, në frymën e DIALux Light.","d_grafcet":"Vizatimi, simulimi dhe programimi i një GRAFCET: makineri të animuara, ladder Zelio, transferim në Arduino, ESP32 dhe PLC, Python.","d_pdf":"Leximi, shënimi dhe plotësimi i PDF-ve, vizatimi i skemave elektrike, GRAFCET, planeve të banesave dhe rrjeteve kompjuterike.","d_solar":"Projektimi i një instalimi fotovoltaik: panele, bateri, rregullatorë, invertorë, mbrojtje dhe skemë.","d_platine":"Miksim i drejtpërdrejtë në 2 ose 4 kanale me një kontrollues DJ, Auto DJ për festa dhe timeline e integruar.","d_timeline":"Ndërtimi i një miksi DJ në timeline: lidhje automatike, tranzicione të redaktueshme, miksim harmonik, kontrollues MIDI dhe eksport.","s_h":"Paketa e plotë","s_p":"Një instalues i vetëm për të gjitha programet DUO: zgjidhni ato që dëshironi, si te LibreOffice. Ideal për të pajisur një laborator kompjuterash.","s_rpi":"Raspberry Pi: CÂBLE DUO, LUX DUO dhe GRAFCET DUO.","s_lin":"Linux: bëjeni skedarin të ekzekutueshëm (chmod +x), pastaj nisni atë.","s_mac":"Mac: klikim i djathtë mbi skedarin .pkg, pastaj Hap.","i_welcome":"Ky asistent instalon programet e lira DUO të Jacques Branas. Në hapin tjetër, zgjidhni programet për t'u instaluar.\r\n\r\nPastaj secili program instalohet vetë.","i_comp":"Zgjidhni programet për t'u instaluar.","i_pick":"Zgjidhni programet për t'u instaluar:","i_installing":"Po instalohet","i_done":"Instalimi përfundoi: programet janë në menunë e aplikacioneve.","i_none":"Nuk u zgjodh asnjë program.","i_uninst":"Për të çinstaluar gjithçka:"}};
+ var APPS = [{"id":"cable","name":"CÂBLE DUO","repo":"CABLE-DUO","fam":"elec","color":"#c87533","video":{},"site":"https://deltapassion.github.io/CABLE-DUO/"},{"id":"lux","name":"LUX DUO","repo":"LUX-DUO","fam":"elec","color":"#e0a100","video":{"fr":"qN-FYihgXnk","en":"qLAAUhhFQJk"},"site":"https://deltapassion.github.io/LUX-DUO/"},{"id":"grafcet","name":"GRAFCET DUO","repo":"GRAFCET-DUO","fam":"elec","color":"#1f6feb","video":{"fr":"1c9ry7XGq6Q","en":"XAFYucfxG_k"},"site":"https://deltapassion.github.io/GRAFCET-DUO/"},{"id":"pdf","name":"PDF DUO","repo":"PDF-DUO","fam":"elec","color":"#d62f2f","video":{"fr":"OatcJE2GpC4","en":"qOMJktpqROg","es":"vnHaMbehKwI","pt":"Qw_rL4B1X8k","de":"KwNSbKjitwA","it":"pnuw2y_WtdQ","el":"Y7o87z3NJSM","zh":"yVreVES9zY0","ru":"El2x1I2sRRw","uk":"jv1A-prtDYs","ar":"kJA8bMN6Uuc"},"site":"https://deltapassion.github.io/PDF-DUO/"},{"id":"solar","name":"Solar Duo","repo":"Solar-Duo","fam":"elec","color":"#f08c00","video":{"fr":"0DwFtQnNzbk","en":"aGeFV34_Xz8"},"site":"https://deltapassion.github.io/Solar-Duo/"},{"id":"platine","name":"Platine DUO","repo":"Platine-Duo","fam":"dj","color":"#7b2ff7","photo":true,"credit":"Nader Couri","video":{"fr":"NulOcvt2Mao","en":"uiIkxAIuKmc"},"site":"https://deltapassion.github.io/Platine-Duo/"},{"id":"timeline","name":"TIMELINE DJ MIX","repo":"Timeline-DJ-Mix","fam":"dj","color":"#e5397f","video":{"fr":"T9sFCirk3xE","en":"opb0kQBPYgY"},"site":"https://deltapassion.github.io/Timeline-DJ-Mix/"}];
+ var REDUCE = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+ function t(k){ var v = D[lang][k]; return v == null ? D.fr[k] : v; }
+ var $=function(id){return document.getElementById(id);};
+ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+ var N=APPS.length;
+ var OS_ORDER=["win","mac-arm","mac-intel","appimage","deb","rpi","web"];
+ var OS_KEY={"win":"o_win","mac-arm":"o_mac_arm","mac-intel":"o_mac_intel","appimage":"o_lin","deb":"o_deb","rpi":"o_rpi","web":"o_web"};
+ var SVG={
+  win:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zM11 4.3 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>',
+  mac:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8C7 7.3 5.6 8.2 4.8 9.6c-1.6 2.8-.4 6.9 1.2 9.1.8 1.1 1.7 2.3 2.8 2.3 1.1 0 1.6-.7 2.9-.7s1.7.7 2.9.7c1.2 0 2-1.1 2.7-2.2.9-1.2 1.2-2.4 1.2-2.5 0 0-2.4-.9-2.4-3.7zM14.3 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2-.5 2.7-1.3z"/></svg>',
+  lin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-2 0-3 2-3 4.5 0 2-1.5 3-2.5 5S4 17 5.5 18.5 9 20 12 20s5 0 6.5-1.5S19 14.5 17.5 12.5 15 9.5 15 7.5C15 5 14 3 12 3z"/><circle cx="10.5" cy="7.5" r=".8" fill="currentColor"/><circle cx="13.5" cy="7.5" r=".8" fill="currentColor"/></svg>',
+  rpi:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 6V4M12 6V4M16 6V4M8 20v-2M12 20v-2M16 20v-2"/><circle cx="12" cy="12" r="2.5"/></svg>',
+  web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>'};
+ var OS_SVG={"win":SVG.win,"mac-arm":SVG.mac,"mac-intel":SVG.mac,"appimage":SVG.lin,"deb":SVG.lin,"rpi":SVG.rpi,"web":SVG.web};
+
+ /* ---------- titre lettre par lettre */
+ document.querySelectorAll("h1 .w").forEach(function(w,wi){var s=w.textContent;w.textContent="";s.split("").forEach(function(c,i){var e=document.createElement("span");e.className="ch";e.textContent=c;e.style.animationDelay=(0.15+wi*0.35+i*0.09)+"s"+(w.classList.contains("duo")?", "+(1.5+i*0.1)+"s":"");w.appendChild(e);});});
+
+ /* ---------- icônes des logiciels sous le titre */
+ APPS.forEach(function(a,i){var e=document.createElement("a");e.href="#anneau";e.title=a.name;e.style.animationDelay=(1.2+i*.08)+"s";e.innerHTML='<img src="img/'+a.id+'-icon.png" alt="'+esc(a.name)+'">';e.onclick=function(){go(i);};$("heroIcons").appendChild(e);});
+
+ /* ---------- diaporama de l'en-tête */
+ var slides=[].slice.call(document.querySelectorAll(".slide")), si=0, dots=$("dots"), sTimer;
+ slides.forEach(function(s,i){var b=document.createElement("button");b.setAttribute("aria-label",String(i+1));b.onclick=function(){show(i);};dots.appendChild(b);});
+ function show(i){si=(i+slides.length)%slides.length;slides.forEach(function(s,k){s.classList.toggle("on",k===si);});[].forEach.call(dots.children,function(b,k){b.classList.toggle("on",k===si);});
+  var c=$("credit");c.style.opacity=0;setTimeout(function(){c.textContent=slides[si].dataset.c;c.style.opacity=1;},400);
+  clearTimeout(sTimer);if(!REDUCE)sTimer=setTimeout(function(){show(si+1);},7000);}
+ show(0);
+
+ /* ---------- poussière de lumière */
+ (function(){var c=$("dust"),x=c.getContext("2d"),P=[],W,H,dpr=Math.min(2,window.devicePixelRatio||1);
+  function rs(){W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);}
+  rs();addEventListener("resize",rs);
+  for(var i=0;i<70;i++)P.push({x:Math.random(),y:Math.random(),r:.6+Math.random()*2.2,v:.00015+Math.random()*.0005,a:Math.random()*6.28,h:Math.random()<.5?48:Math.random()<.5?330:195});
+  var mx=.5,my=.3;addEventListener("mousemove",function(e){mx=e.clientX/innerWidth;my=e.clientY/innerHeight;});
+  function fr(){if(document.hidden||c.getBoundingClientRect().bottom<0){requestAnimationFrame(fr);return;}
+   x.clearRect(0,0,W,H);x.globalCompositeOperation="lighter";
+   P.forEach(function(p){p.y-=p.v;p.a+=.01;if(p.y<-.05){p.y=1.05;p.x=Math.random();}
+    var px=(p.x+Math.sin(p.a)*.01+(mx-.5)*.02*p.r)*W,py=(p.y+(my-.5)*.015*p.r)*H,g=x.createRadialGradient(px,py,0,px,py,p.r*6);
+    g.addColorStop(0,"hsla("+p.h+",100%,80%,.9)");g.addColorStop(1,"hsla("+p.h+",100%,70%,0)");x.fillStyle=g;x.beginPath();x.arc(px,py,p.r*6,0,6.3);x.fill();});
+   requestAnimationFrame(fr);}
+  if(!REDUCE)requestAnimationFrame(fr);})();
+
+ /* ---------- texte tournant : les noms des logiciels */
+ var rotI=0,rotTimer;
+ function typeRot(){clearTimeout(rotTimer);var words=APPS.map(function(a){return a.name;}),w=words[rotI%words.length],el=$("rotT"),i=0,del=false;
+  if(REDUCE){el.textContent=w;rotTimer=setTimeout(function(){rotI++;typeRot();},3000);return;}
+  (function step(){if(!del){i++;el.textContent=w.slice(0,i);if(i>=w.length){del=true;rotTimer=setTimeout(step,1600);return;}rotTimer=setTimeout(step,55);}
+   else{i--;el.textContent=w.slice(0,i);if(i<=0){rotI++;typeRot();return;}rotTimer=setTimeout(step,25);}})();}
+
+ /* ---------- défilement : barre, menu, parallaxe, apparitions */
+ var nav=$("nav"),prog=$("prog"),par=[[".dl .dbg",.15],[".support .sbg",.2]].map(function(a){return [document.querySelector(a[0]),a[1]];});
+ function onScroll(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?y/h*100:0)+"%";
+  nav.classList.toggle("solid",y>innerHeight*.6);
+  if(!REDUCE)par.forEach(function(p){if(!p[0])return;var r=p[0].parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;p[0].style.transform="translate3d(0,"+((r.top+r.height/2-innerHeight/2)*-p[1]).toFixed(1)+"px,0)";});}
+ addEventListener("scroll",onScroll,{passive:true});onScroll();
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target,sib=[].slice.call(el.parentElement.children).filter(function(n){return n.classList.contains("rv");}),k=Math.max(0,sib.indexOf(el));el.style.transitionDelay=(k%8*0.07)+"s";el.classList.add("in");io.unobserve(el);
+   el.querySelectorAll&&count(el);}});},{threshold:.15});
+ function observe(){document.querySelectorAll(".rv:not(.in)").forEach(function(e){io.observe(e);});}
+ function fmt(n){ try { return n.toLocaleString(t("loc")); } catch(e) { return String(n); } }
+ function anim(el,to,ms){if(REDUCE||!to){el.textContent=fmt(to);return;}var t0=null;function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/ms),e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
+ function count(el){el.querySelectorAll("[data-n]").forEach(function(b){anim(b,+b.dataset.n,1400);});}
+
+ /* ---------- système de l'ordinateur */
+ function isAppleSilicon(){
+  try { var c = document.createElement("canvas").getContext("webgl"), x = c && c.getExtension("WEBGL_debug_renderer_info");
+   var r = x ? c.getParameter(x.UNMASKED_RENDERER_WEBGL) : ""; if (/apple m\d|apple gpu/i.test(r)) return true; if (/intel|amd|radeon|nvidia/i.test(r)) return false; } catch(e) {}
+  return true;
+ }
+ function detect(){
+  var ua = navigator.userAgent || "", p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+  if (/android|iphone|ipad|ipod/i.test(ua) || (/mac/i.test(p) && navigator.maxTouchPoints > 1)) return "mobile";
+  if (/win/i.test(p) || /windows/i.test(ua)) return "win";
+  if (/mac/i.test(p) || /mac os x/i.test(ua)) return isAppleSilicon() ? "mac-arm" : "mac-intel";
+  if (/aarch64|arm/i.test(p + ua) && /linux/i.test(p + ua)) return "rpi";
+  if (/linux|x11|cros/i.test(p + ua)) return /ubuntu|debian|mint/i.test(ua) ? "deb" : "appimage";
+  return null;
+ }
+ var mine=detect();
+ var NAMES={"win":"Windows","mac-arm":"Mac Apple Silicon","mac-intel":"Mac Intel","appimage":"Linux","deb":"Linux","rpi":"Raspberry Pi"};
+
+ /* ---------- dernières versions (API GitHub, mises en cache 30 min) */
+ var CACHE="duo.portail.releases.v1", REL={}, cachedOnly=false;
+ function pick(assets){
+  var best={},score={};
+  function put(os,a,s){if(score[os]==null||s>score[os]){best[os]=a;score[os]=s;}}
+  assets.forEach(function(a){var n=a.name.toLowerCase();
+   if(/sha256|\.blockmap$|\.yml$|\.txt$|\.sig$/.test(n))return;
+   var mac=/mac|osx|darwin|\.dmg$/.test(n), arm=/arm64|aarch64|applesilicon|apple-silicon/.test(n), x64=/x64|x86_64|amd64|intel/.test(n);
+   if(/\.exe$/.test(n)&&!mac){put("win",a,/setup|install/.test(n)?3:2);return;}
+   if(mac&&/\.(dmg|zip)$/.test(n)){var s=/\.dmg$/.test(n)?2:1;if(arm||!x64)put("mac-arm",a,s);if(x64||!arm)put("mac-intel",a,s);return;}
+   if(/\.appimage$/.test(n)){if(arm)put("rpi",a,2);else put("appimage",a,2);return;}
+   if(/\.deb$/.test(n)){if(arm)put("rpi",a,1);else put("deb",a,2);return;}
+   if(/windows.*\.zip$/.test(n)){put("win",a,1);return;}
+   if(/\.html$/.test(n)){put("web",a,2);return;}
+  });
+  return best;
+ }
+ function digest(list){
+  var rels=(list||[]).filter(function(r){return !r.draft;}), latest=rels.filter(function(r){return !r.prerelease;})[0]||rels[0];
+  var total=0; rels.forEach(function(r){(r.assets||[]).forEach(function(a){if(!/^SHA256SUMS/i.test(a.name)&&Number.isFinite(a.download_count))total+=a.download_count;});});
+  if(!latest)return {ver:"",os:{},total:total};
+  var os=pick(latest.assets||[]),out={};
+  Object.keys(os).forEach(function(k){out[k]={name:os[k].name,url:os[k].browser_download_url};});
+  var ver=String(latest.tag_name||latest.name||"").replace(/^(version[_ -]?|v)/i,"").replace(/_/g,".");
+  return {ver:ver,os:out,total:total};
+ }
+ async function fetchAll(){
+  var res={};
+  await Promise.all(APPS.map(async function(a){
+   var r=await fetch("https://api.github.com/repos/Deltapassion/"+a.repo+"/releases?per_page=100",{headers:{Accept:"application/vnd.github+json"}});
+   if(!r.ok)throw Error("GitHub HTTP "+r.status);
+   res[a.repo]=digest(await r.json());
+  }));
+  try{var r=await fetch("https://api.github.com/repos/Deltapassion/deltapassion.github.io/releases?per_page=100",{headers:{Accept:"application/vnd.github+json"}});
+   if(r.ok){var list=await r.json(),tot=0,lat=null;list.forEach(function(x){if(x.draft)return;if(!lat&&!x.prerelease&&/^suite-/.test(x.tag_name))lat=x;(x.assets||[]).forEach(function(as){if(/^Suite-DUO-/.test(as.name))tot+=as.download_count||0;});});
+    if(lat)res.__suite={ver:lat.tag_name.replace(/^suite-/,""),total:tot,names:(lat.assets||[]).map(function(as){return as.name;})};}}catch(e){}
+  return res;
+ }
+
+ /* ---------- carrousel façon Compiz (Cover Switch) avec reflet :
+    l'image du centre est de face, les autres sont de côté, tournées vers le centre et enfoncées vers le fond */
+ var c3=$("c3"),ring=$("c3ring"),cards=[],pos=0,tgt=0,CW=500,drag=null,hover=false,inView=false,front=-1,aTimer=null,raf=0;
+ var G={gap:0,step:0,depth:0,ang:62};
+ var dotsC=$("c3dots");
+ APPS.forEach(function(a,i){var f=document.createElement("figure");f.className="c3-card"+(a.photo?" photo":"");f.dataset.i=i;
+  var face='<div class="c3-bar"><i></i><i></i><i></i><img src="img/'+a.id+'-icon.png" alt=""><span>'+esc(a.name)+'</span></div><div class="c3-shot"><img class="shot" src="img/'+a.id+'-1.jpg" alt="" draggable="false"><span class="c3-badge"><img src="img/'+a.id+'-icon.png" alt="">'+esc(a.name)+'</span>'+(a.credit?'<span class="c3-credit">📷 '+esc(a.credit)+'</span>':'')+'</div><div class="c3-dim"></div>';
+  f.innerHTML='<div class="c3-face">'+face+'</div><div class="c3-refl" aria-hidden="true">'+face+'</div>';
+  ring.appendChild(f);cards.push(f);
+  var b=document.createElement("button");b.setAttribute("aria-label",a.name);b.onclick=function(){go(i);};dotsC.appendChild(b);});
+ function layout(){var w=c3.clientWidth,small=w<700;CW=Math.round(Math.max(220,Math.min(560,w*(small?.6:.4))));var CH=Math.round(CW*.62);
+  c3.style.setProperty("--cw",CW+"px");c3.style.setProperty("--ch",CH+"px");
+  G.gap=CW*(small?.62:.72);G.step=CW*(small?.16:.2);G.depth=CW*.55;G.ang=small?58:62;
+  c3.style.perspective=Math.round(CW*(small?2.6:2.4))+"px";paint();}
+ function rel(i){var o=i-pos;o=((o%N)+N)%N;if(o>N/2)o-=N;return o;}
+ function paint(){
+  cards.forEach(function(f,i){var o=rel(i),ao=Math.abs(o),s=Math.max(-1,Math.min(1,o)),as=Math.abs(s);
+   var x=s*G.gap+(o-s)*G.step, z=-as*G.depth-(ao-as)*CW*.06, r=-s*G.ang;
+   f.style.transform="translateX("+x.toFixed(1)+"px) translateZ("+z.toFixed(1)+"px) rotateY("+r.toFixed(2)+"deg)";
+   f.style.zIndex=String(100-Math.round(ao*10));
+   f.style.opacity=ao>3.4?"0":ao>2.6?String(((3.4-ao)/0.8).toFixed(2)):"1";
+   f.style.pointerEvents=ao>3?"none":"";
+   var dim=Math.min(.55,as*.3+(ao-as)*.08);f.querySelectorAll(".c3-dim").forEach(function(e){e.style.opacity=dim.toFixed(3);});});
+  var fi=((Math.round(pos)%N)+N)%N;if(fi!==front){front=fi;panel();}}
+ function loop(){raf=0;if(!drag){var d=tgt-pos;pos+=d*(REDUCE?1:.12);if(Math.abs(d)<.001)pos=tgt;}paint();if(drag||pos!==tgt)raf=requestAnimationFrame(loop);}
+ function kick(){if(!raf)raf=requestAnimationFrame(loop);}
+ function go(i){var cur=Math.round(tgt),d=((i-cur)%N+N)%N;if(d>N/2)d-=N;tgt=cur+d;kick();auto();}
+ function step(n){tgt=Math.round(tgt)+n;kick();auto();}
+ function auto(){clearTimeout(aTimer);if(REDUCE||hover||drag||!inView||document.hidden)return;aTimer=setTimeout(function(){step(1);},5200);}
+ $("c3prev").onclick=function(e){e.stopPropagation();step(-1);};$("c3next").onclick=function(e){e.stopPropagation();step(1);};
+ c3.addEventListener("keydown",function(e){if(e.key==="ArrowRight"){step(1);e.preventDefault();}else if(e.key==="ArrowLeft"){step(-1);e.preventDefault();}else if(e.key==="Enter"){zoom(front);}});
+ c3.addEventListener("pointerdown",function(e){if(e.button!==0||e.target.closest("button"))return;drag={x:e.clientX,p:pos,v:0,lx:e.clientX,lt:performance.now(),moved:false,id:e.pointerId};clearTimeout(aTimer);});
+ c3.addEventListener("pointermove",function(e){if(!drag||e.pointerId!==drag.id)return;var dx=e.clientX-drag.x;if(!drag.moved&&Math.abs(dx)>6){drag.moved=true;c3.classList.add("drag");try{c3.setPointerCapture(e.pointerId);}catch(_){}}
+  if(!drag.moved)return;var now=performance.now(),k=1/(G.gap*.9);pos=drag.p-dx*k;var dt=Math.max(1,now-drag.lt);drag.v=-(e.clientX-drag.lx)*k/dt;drag.lx=e.clientX;drag.lt=now;kick();});
+ function end(e){if(!drag)return;var d=drag;drag=null;c3.classList.remove("drag");
+  if(!d.moved){var f=e.target.closest&&e.target.closest(".c3-card");if(f){var i=+f.dataset.i;if(i===front)zoom(i);else go(i);}auto();return;}
+  var proj=pos+Math.max(-2,Math.min(2,d.v*260));tgt=Math.round(proj);kick();auto();}
+ c3.addEventListener("pointerup",end);c3.addEventListener("pointercancel",end);
+ c3.addEventListener("mouseenter",function(){hover=true;clearTimeout(aTimer);});c3.addEventListener("mouseleave",function(){hover=false;auto();});
+ document.addEventListener("visibilitychange",auto);
+ new IntersectionObserver(function(es){inView=es[0].isIntersecting;auto();},{threshold:.35}).observe(c3);
+ addEventListener("resize",layout);
+ function zoom(i){var lb=$("lb");lb.firstChild.src="img/"+APPS[i].id+"-1.jpg";lb.firstChild.alt=APPS[i].name;lb.classList.add("on");}
+ $("lb").onclick=function(){this.classList.remove("on");};addEventListener("keydown",function(e){if(e.key==="Escape")$("lb").classList.remove("on");});
+
+ /* ---------- panneau du logiciel de face */
+ function video(a){var v=a.video||{};return v[lang]||v.en||v.fr||null;}
+ function cnt(n){return fmt(n)+" "+(n===1?t("d1"):t("dn"));}
+ function panel(){
+  var a=APPS[front],r=REL[a.repo],p=$("apanel");
+  [].forEach.call(dotsC.children,function(b,k){b.classList.toggle("on",k===front);});cards.forEach(function(f,k){f.classList.toggle("front",k===front);});
+  p.classList.add("fade");
+  setTimeout(function(){
+   p.style.setProperty("--ac",a.color);
+   $("apIcon").src="img/"+a.id+"-icon.png";$("apName").textContent=a.name;$("apFam").textContent=t(a.fam==="dj"?"fam_dj":"fam_elec");
+   $("apVer").textContent=r&&r.ver?t("v_l")+" "+r.ver:"";$("apDesc").textContent=t("d_"+a.id);
+   var dl=$("apDl"),as=r&&mine&&r.os[mine];
+   if(as){dl.href=as.url;dl.dataset.asset=a.repo+"/"+as.name;dl.querySelector(".dltxt").textContent=t("dlFor")+NAMES[mine];}
+   else{dl.href="#dl-"+a.id;delete dl.dataset.asset;dl.querySelector(".dltxt").textContent=t("dl");}
+   $("apOther").href="#dl-"+a.id;$("apSite").href=a.site;$("apCode").href="https://github.com/Deltapassion/"+a.repo;
+   var v=video(a);$("apVideo").hidden=!v;if(v)$("apVideo").href="https://youtu.be/"+v;
+   $("apCount").textContent=r?cnt(r.total):"";
+   p.classList.remove("fade");
+  },REDUCE?0:180);
+ }
+
+ /* ---------- grille de téléchargements */
+ function grid(){
+  var g=$("appgrid"),h="";
+  APPS.forEach(function(a){var r=REL[a.repo],rel="https://github.com/Deltapassion/"+a.repo+"/releases/latest";
+   h+='<div class="atile rv" id="dl-'+a.id+'" style="--ac:'+a.color+'"><span class="cnt">'+(r?esc(cnt(r.total)):"")+'</span><div class="th"><img src="img/'+a.id+'-icon.png" alt=""><div><h3>'+esc(a.name)+'</h3><span class="meta">'+esc(t(a.fam==="dj"?"fam_dj":"fam_elec"))+(r&&r.ver?" · "+esc(t("v_l"))+" "+esc(r.ver):"")+'</span></div></div><p>'+esc(t("d_"+a.id))+'</p><div class="osb">';
+   var any=false;
+   if(r)OS_ORDER.forEach(function(o){var x=r.os[o];if(!x)return;any=true;h+='<a href="'+esc(x.url)+'" data-asset="'+esc(a.repo+"/"+x.name)+'" class="'+(o===mine?"mine":"")+'" title="'+esc(x.name)+'">'+OS_SVG[o]+esc(t(OS_KEY[o]))+'</a>';});
+   if(!any)h+='<a href="'+rel+'">'+SVG.web+esc(t("allv"))+'</a>';
+   h+='</div><div class="links"><a href="'+esc(a.site)+'" target="_blank" rel="noopener">🌐 '+esc(t("b_site"))+'</a>';
+   var v=video(a);if(v)h+='<a href="https://youtu.be/'+v+'" target="_blank" rel="noopener">▶ '+esc(t("b_video"))+'</a>';
+   h+='<a href="'+rel+'" target="_blank" rel="noopener">'+esc(t("allv"))+'</a></div></div>';});
+  g.innerHTML=h;observe();
+  g.querySelectorAll("a[data-asset]").forEach(track);
+  suite();
+  var tot=0,ok=false;APPS.forEach(function(a){var r=REL[a.repo];if(r){tot+=r.total;ok=true;}});if(REL.__suite)tot+=REL.__suite.total;
+  document.querySelectorAll(".counter").forEach(function(c){c.hidden=!ok;if(!ok)return;anim(c.querySelector(".total"),tot,1600);c.querySelector(".cntl").textContent=(tot===1?t("d1"):t("dn"))+(cachedOnly?" · "+t("cached"):"");c.title=t("counter_title");});
+  $("dlNote").textContent=mine==="mobile"?t("mob"):(Object.keys(REL).length?(mine?t("ok"):t("pick")):t(loaded?"nodata":"loading"));
+ }
+ var SUITE_FILES=[["win","Suite-DUO-Windows-Setup.exe"],["mac-arm","Suite-DUO-macOS-AppleSilicon.pkg"],["mac-intel","Suite-DUO-macOS-Intel.pkg"],["appimage","Suite-DUO-Linux-x64.run"],["rpi","Suite-DUO-Linux-arm64.run"]];
+ function suite(){
+  var su=REL.__suite,box=$("suite");box.hidden=!su;if(!su)return;
+  $("suVer").textContent=su.ver;
+  var m=mine==="deb"?"appimage":mine,h="";
+  SUITE_FILES.forEach(function(f){if(su.names.indexOf(f[1])<0)return;h+='<a href="https://github.com/Deltapassion/deltapassion.github.io/releases/latest/download/'+f[1]+'" data-asset="suite/'+f[1]+'" class="'+(f[0]===m?"mine":"")+'" title="'+f[1]+'">'+OS_SVG[f[0]]+esc(t(OS_KEY[f[0]]))+'</a>';});
+  $("suBtns").innerHTML=h;$("suBtns").querySelectorAll("a").forEach(track);observe();
+ }
+ function track(el){el.addEventListener("click",function(){if(window.goatcounter&&goatcounter.count&&el.dataset.asset)goatcounter.count({path:"duo-portail-telechargement-"+el.dataset.asset,title:el.dataset.asset,event:true});});}
+ track($("apDl"));
+
+ /* ---------- langue */
+ function set(l){
+  if (L.indexOf(l) < 0) l = "fr"; lang = l; var d = D[l];
+  document.querySelectorAll('[data-i]').forEach(function(e){
+   var k = e.dataset.i.split('.'), v = d[k[0]]; if (v == null) v = D.fr[k[0]]; if (k.length > 1) v = v[+k[1]]; if (v != null) e.textContent = v;
+  });
+  document.documentElement.lang = l; document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+  $('lang').value = l;
+  try { localStorage.setItem('duo.site.lang', l); } catch(e) {}
+  front=-1; paint(); grid(); rotI=0; typeRot();
+ }
+ function first(){
+  var q = new URLSearchParams(location.search).get('lang'); if (L.indexOf(q) >= 0) return q;
+  try { var s = localStorage.getItem('duo.site.lang'); if (L.indexOf(s) >= 0) return s; } catch(e) {}
+  var n = navigator.languages || [navigator.language || 'fr'];
+  for (var i = 0; i < n.length; i++) { var c = String(n[i]).slice(0, 2).toLowerCase(); if (L.indexOf(c) >= 0) return c; }
+  return 'fr';
+ }
+ $('footLinks').innerHTML=APPS.map(function(a){return '<a href="'+esc(a.site)+'">'+esc(a.name)+'</a>';}).join('·');
+ $('lang').addEventListener('change', function(){ set(this.value); });
+ var loaded=false;
+ layout(); set(first()); observe();
+ // Les compteurs viennent uniquement des fichiers des Releases GitHub, jamais des clics ni des visites.
+ var old=null; try { old=JSON.parse(localStorage.getItem(CACHE)||"null"); } catch(e) {}
+ if(old&&old.data){REL=old.data;cachedOnly=true;front=-1;paint();grid();}
+ if(old&&old.data&&Date.now()-old.ts<30*60*1000){loaded=true;cachedOnly=false;grid();}
+ else fetchAll().then(function(res){REL=res;loaded=true;cachedOnly=false;try{localStorage.setItem(CACHE,JSON.stringify({ts:Date.now(),data:res}));}catch(e){}front=-1;paint();grid();})
+  .catch(function(){loaded=true;grid();});
+
+})();
+</script>
+<script data-goatcounter="https://deltapassion.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
