@@ -79,8 +79,8 @@
  var mine=detect();
  var NAMES={"win":"Windows","mac-arm":"Mac Apple Silicon","mac-intel":"Mac Intel","appimage":"Linux","deb":"Linux","rpi":"Raspberry Pi"};
 
- /* ---------- dernières versions (API GitHub, mises en cache 30 min) */
- var CACHE="duo.portail.releases.v1", REL={}, cachedOnly=false;
+ /* ---------- dernières versions (API GitHub, mises en cache 15 min) */
+ var CACHE="duo.portail.releases.v2", REL={}, cachedOnly=false;
  function pick(assets){
   var best={},score={};
   function put(os,a,s){if(score[os]==null||s>score[os]){best[os]=a;score[os]=s;}}
@@ -97,7 +97,9 @@
   return best;
  }
  function digest(list){
-  var rels=(list||[]).filter(function(r){return !r.draft;}), latest=rels.filter(function(r){return !r.prerelease;})[0]||rels[0];
+  var rels=(list||[]).filter(function(r){return !r.draft;}).sort(function(x,y){return String(y.published_at||"").localeCompare(String(x.published_at||""));});
+  // la plus récente dont les fichiers sont prêts (une release en cours de compilation n'a pas encore ses fichiers)
+  var st=rels.filter(function(r){return !r.prerelease;}), latest=st.filter(function(r){return pick(r.assets||[]).win;})[0]||st[0]||rels[0];
   var total=0; rels.forEach(function(r){(r.assets||[]).forEach(function(a){if(!/^SHA256SUMS/i.test(a.name)&&Number.isFinite(a.download_count))total+=a.download_count;});});
   if(!latest)return {ver:"",os:{},total:total};
   var os=pick(latest.assets||[]),out={};
@@ -238,6 +240,6 @@
  // Les compteurs viennent uniquement des fichiers des Releases GitHub, jamais des clics ni des visites.
  var old=null; try { old=JSON.parse(localStorage.getItem(CACHE)||"null"); } catch(e) {}
  if(old&&old.data){REL=old.data;cachedOnly=true;front=-1;paint();grid();}
- if(old&&old.data&&Date.now()-old.ts<30*60*1000){loaded=true;cachedOnly=false;grid();}
+ if(old&&old.data&&Date.now()-old.ts<15*60*1000){loaded=true;cachedOnly=false;grid();}
  else fetchAll().then(function(res){REL=res;loaded=true;cachedOnly=false;try{localStorage.setItem(CACHE,JSON.stringify({ts:Date.now(),data:res}));}catch(e){}front=-1;paint();grid();})
   .catch(function(){loaded=true;grid();});

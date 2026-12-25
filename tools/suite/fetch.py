@@ -43,8 +43,11 @@ def http(url, accept='application/vnd.github+json', tries=4):
 def latest_release(repo):
     data = http(f'https://api.github.com/repos/{OWNER}/{repo}/releases?per_page=30')
     rels = [r for r in json.loads(data or b'[]') if not r.get('draft')]
-    stable = [r for r in rels if not r.get('prerelease')]
-    return (stable or rels or [None])[0]
+    rels.sort(key=lambda r: r.get('published_at') or '', reverse=True)
+    rels = [r for r in rels if not r.get('prerelease')] or rels
+    # la plus récente dont tous les fichiers sont prêts : une release en cours de compilation est laissée pour le prochain passage
+    ready = [r for r in rels if {'win', 'mac-arm', 'mac-x64', 'linux-x64'} <= set(pick(r.get('assets') or []))]
+    return (ready or rels or [None])[0]
 
 
 def version_of(rel):
@@ -138,7 +141,8 @@ def check():
         if asset:
             prev = json.loads(http(asset['browser_download_url'], accept='application/octet-stream') or b'{}')
         old = rel.get('tag_name')
-    changed = {k: v['tag'] for k, v in cur.items()} != {k: v.get('tag') for k, v in prev.items()}
+    key = lambda d: {k: (v.get('tag'), v.get('targets')) for k, v in d.items()}
+    changed = key(cur) != key(prev)
     force = os.environ.get('FORCE', '').lower() in ('1', 'true', 'yes')
     day = datetime.datetime.utcnow().strftime('%Y.%m.%d')
     tag, n = f'suite-{day}', 2

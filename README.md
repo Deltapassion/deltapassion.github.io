@@ -18,7 +18,7 @@ Page d'accueil commune des logiciels libres de **Jacques Branas** (en collaborat
 - le compteur de téléchargements de tous les logiciels ;
 - 12 langues : français, anglais, espagnol, portugais, italien, allemand, grec, chinois, russe, ukrainien, arabe, albanais.
 
-Les versions et les fichiers sont lus en direct sur les Releases GitHub de chaque dépôt (mis en cache 30 minutes chez le visiteur) : **une nouvelle release apparaît toute seule sur la page**, rien à modifier ici.
+Les versions et les fichiers sont lus en direct sur les Releases GitHub de chaque dépôt (mis en cache 15 minutes chez le visiteur) : **une nouvelle release apparaît toute seule sur la page**, rien à modifier ici.
 
 ## Suite DUO : un installateur à cases à cocher
 La compilation `.github/workflows/suite-duo.yml` fabrique, dans les Releases de ce dépôt :
