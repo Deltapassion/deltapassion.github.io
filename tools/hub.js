@@ -166,6 +166,8 @@
  $("lb").onclick=function(){this.classList.remove("on");};addEventListener("keydown",function(e){if(e.key==="Escape")$("lb").classList.remove("on");});
 
  /* ---------- panneau du logiciel de face */
+ // identifiant YouTube, ou adresse complète (page du logiciel)
+ function vurl(v){return /^https?:/.test(v)?v:"https://youtu.be/"+v;}
  function video(a){var v=a.video||{};return v[lang]||v.en||v.fr||null;}
  function cnt(n){return fmt(n)+" "+(n===1?t("d1"):t("dn"));}
  function panel(){
@@ -180,7 +182,7 @@
    if(as){dl.href=as.url;dl.dataset.asset=a.repo+"/"+as.name;dl.querySelector(".dltxt").textContent=t("dlFor")+NAMES[mine];}
    else{dl.href="#dl-"+a.id;delete dl.dataset.asset;dl.querySelector(".dltxt").textContent=t("dl");}
    $("apOther").href="#dl-"+a.id;$("apSite").href=a.site;$("apCode").href="https://github.com/Deltapassion/"+a.repo;
-   var v=video(a);$("apVideo").hidden=!v;if(v)$("apVideo").href="https://youtu.be/"+v;
+   var v=video(a);$("apVideo").hidden=!v;if(v)$("apVideo").href=vurl(v);
    $("apCount").textContent=r?cnt(r.total):"";
    p.classList.remove("fade");
   },REDUCE?0:180);
@@ -195,7 +197,7 @@
    if(r)OS_ORDER.forEach(function(o){var x=r.os[o];if(!x)return;any=true;h+='<a href="'+esc(x.url)+'" data-asset="'+esc(a.repo+"/"+x.name)+'" class="'+(o===mine?"mine":"")+'" title="'+esc(x.name)+'">'+OS_SVG[o]+esc(t(OS_KEY[o]))+'</a>';});
    if(!any)h+='<a href="'+rel+'">'+SVG.web+esc(t("allv"))+'</a>';
    h+='</div><div class="links"><a href="'+esc(a.site)+'" target="_blank" rel="noopener">🌐 '+esc(t("b_site"))+'</a>';
-   var v=video(a);if(v)h+='<a href="https://youtu.be/'+v+'" target="_blank" rel="noopener">▶ '+esc(t("b_video"))+'</a>';
+   var v=video(a);if(v)h+='<a href="'+vurl(v)+'" target="_blank" rel="noopener">▶ '+esc(t("b_video"))+'</a>';
    h+='<a href="'+rel+'" target="_blank" rel="noopener">'+esc(t("allv"))+'</a></div></div>';});
   g.innerHTML=h;observe();
   g.querySelectorAll("a[data-asset]").forEach(track);

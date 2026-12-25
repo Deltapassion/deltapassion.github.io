@@ -14,7 +14,7 @@ APPS = [
  {'id': 'grafcet', 'name': 'GRAFCET DUO', 'repo': 'GRAFCET-DUO', 'fam': 'elec', 'color': '#1f6feb', 'video': {'fr': '1c9ry7XGq6Q', 'en': 'XAFYucfxG_k'}},
  {'id': 'pdf', 'name': 'PDF DUO', 'repo': 'PDF-DUO', 'fam': 'elec', 'color': '#d62f2f', 'video': {'fr': 'OatcJE2GpC4', 'en': 'qOMJktpqROg', 'es': 'vnHaMbehKwI', 'pt': 'Qw_rL4B1X8k', 'de': 'KwNSbKjitwA', 'it': 'pnuw2y_WtdQ', 'el': 'Y7o87z3NJSM', 'zh': 'yVreVES9zY0', 'ru': 'El2x1I2sRRw', 'uk': 'jv1A-prtDYs', 'ar': 'kJA8bMN6Uuc'}},
  {'id': 'solar', 'name': 'Solar Duo', 'repo': 'Solar-Duo', 'fam': 'elec', 'color': '#f08c00', 'video': {'fr': '0DwFtQnNzbk', 'en': 'aGeFV34_Xz8'}},
- {'id': 'platine', 'name': 'Platine DUO', 'repo': 'Platine-Duo', 'fam': 'dj', 'color': '#7b2ff7', 'photo': True, 'credit': 'Nader Couri', 'video': {'fr': 'NulOcvt2Mao', 'en': 'uiIkxAIuKmc'}},
+ {'id': 'platine', 'name': 'Platine DUO', 'repo': 'Platine-Duo', 'fam': 'dj', 'color': '#7b2ff7', 'photo': True, 'credit': 'Nader Couri', 'video': {'fr': 'https://deltapassion.github.io/Platine-Duo/#video'}},
  {'id': 'timeline', 'name': 'TIMELINE DJ MIX', 'repo': 'Timeline-DJ-Mix', 'fam': 'dj', 'color': '#e5397f', 'video': {'fr': 'T9sFCirk3xE', 'en': 'opb0kQBPYgY'}},
 ]
 for a in APPS:
