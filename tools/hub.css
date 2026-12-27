@@ -57,6 +57,8 @@
 /* bloc « suite complète » */
 .suite{display:flex;gap:20px;align-items:center;margin:16px 0 22px;padding:22px;border-radius:18px;color:#fff;
  background:linear-gradient(120deg,#1b2747,#2b1f4a 55%,#4a2a1a);box-shadow:0 14px 36px rgba(10,20,40,.3);border:1px solid rgba(240,163,94,.45)}
+[hidden]{display:none!important}
+[dir=rtl] nav .brand{margin-right:0;margin-left:auto}
 .suite[hidden]{display:none}
 .su-icon img{width:96px;height:96px;border-radius:24px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 .su-body h3{margin:0 0 6px;font-size:24px}.su-ver{font-size:13px;font-weight:600;color:#f0a35e;margin-inline-start:6px}
