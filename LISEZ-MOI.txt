@@ -1,0 +1,6 @@
+METTRE À JOUR LA PAGE DE LA SUITE DUO (après IA DUO)
+
+Dans le dépôt deltapassion.github.io : Add file > Upload files, faites glisser le CONTENU du dossier a-deposer, puis Commit changes.
+Les fichiers remplacent les anciens, le reste ne bouge pas. IA DUO apparaît en premier dans le carrousel et dans « Tout télécharger ».
+L'installateur de la suite ajoutera la case IA DUO après la publication de la version 1.0.0 : la nuit suivante, ou tout de suite avec Actions > Suite DUO - installateurs > Run workflow.
+Si le dossier .github n'est pas passé, ce n'est pas grave : seul un commentaire y a changé.
