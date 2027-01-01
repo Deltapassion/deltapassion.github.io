@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 spec = importlib.util.spec_from_file_location('strings', os.path.join(ROOT, 'tools', 'strings.py'))
 m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 H = m.H
-CAT = {'elec': 'Education;Engineering;Science;', 'dj': 'AudioVideo;Audio;'}
+CAT = {'ia': 'Education;Utility;', 'elec': 'Education;Engineering;Science;', 'dj': 'AudioVideo;Audio;'}
 
 
 def sh(s):

@@ -4,6 +4,7 @@ Page d'accueil commune des logiciels libres de **Jacques Branas** (en collaborat
 
 | Logiciel | Domaine | Site |
 |---|---|---|
+| IA DUO | IA installée et réglée toute seule sur l'ordinateur | https://deltapassion.github.io/IA-DUO/ |
 | CÂBLE DUO | Dimensionnement des câbles, chute de tension | https://deltapassion.github.io/CABLE-DUO/ |
 | LUX DUO | Éclairage intérieur | https://deltapassion.github.io/LUX-DUO/ |
 | GRAFCET DUO | GRAFCET, simulation, automates | https://deltapassion.github.io/GRAFCET-DUO/ |

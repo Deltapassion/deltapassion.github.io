@@ -9,6 +9,7 @@
 import json, os, re, sys, time, datetime, urllib.request, urllib.error
 
 APPS = [  # ordre d'installation et d'affichage
+    {'id': 'ia', 'name': 'IA DUO', 'repo': 'IA-DUO', 'fam': 'ia'},
     {'id': 'cable', 'name': 'CÂBLE DUO', 'repo': 'CABLE-DUO', 'fam': 'elec'},
     {'id': 'lux', 'name': 'LUX DUO', 'repo': 'LUX-DUO', 'fam': 'elec'},
     {'id': 'grafcet', 'name': 'GRAFCET DUO', 'repo': 'GRAFCET-DUO', 'fam': 'elec'},

@@ -176,7 +176,7 @@
   p.classList.add("fade");
   setTimeout(function(){
    p.style.setProperty("--ac",a.color);
-   $("apIcon").src="img/"+a.id+"-icon.png";$("apName").textContent=a.name;$("apFam").textContent=t(a.fam==="dj"?"fam_dj":"fam_elec");
+   $("apIcon").src="img/"+a.id+"-icon.png";$("apName").textContent=a.name;$("apFam").textContent=t(a.fam==="dj"?"fam_dj":a.fam==="ia"?"fam_ia":"fam_elec");
    $("apVer").textContent=r&&r.ver?t("v_l")+" "+r.ver:"";$("apDesc").textContent=t("d_"+a.id);
    var dl=$("apDl"),as=r&&mine&&r.os[mine];
    if(as){dl.href=as.url;dl.dataset.asset=a.repo+"/"+as.name;dl.querySelector(".dltxt").textContent=t("dlFor")+NAMES[mine];}
@@ -192,7 +192,7 @@
  function grid(){
   var g=$("appgrid"),h="";
   APPS.forEach(function(a){var r=REL[a.repo],rel="https://github.com/Deltapassion/"+a.repo+"/releases/latest";
-   h+='<div class="atile rv" id="dl-'+a.id+'" style="--ac:'+a.color+'"><span class="cnt">'+(r?esc(cnt(r.total)):"")+'</span><div class="th"><img src="img/'+a.id+'-icon.png" alt=""><div><h3>'+esc(a.name)+'</h3><span class="meta">'+esc(t(a.fam==="dj"?"fam_dj":"fam_elec"))+(r&&r.ver?" · "+esc(t("v_l"))+" "+esc(r.ver):"")+'</span></div></div><p>'+esc(t("d_"+a.id))+'</p><div class="osb">';
+   h+='<div class="atile rv" id="dl-'+a.id+'" style="--ac:'+a.color+'"><span class="cnt">'+(r?esc(cnt(r.total)):"")+'</span><div class="th"><img src="img/'+a.id+'-icon.png" alt=""><div><h3>'+esc(a.name)+'</h3><span class="meta">'+esc(t(a.fam==="dj"?"fam_dj":a.fam==="ia"?"fam_ia":"fam_elec"))+(r&&r.ver?" · "+esc(t("v_l"))+" "+esc(r.ver):"")+'</span></div></div><p>'+esc(t("d_"+a.id))+'</p><div class="osb">';
    var any=false;
    if(r)OS_ORDER.forEach(function(o){var x=r.os[o];if(!x)return;any=true;h+='<a href="'+esc(x.url)+'" data-asset="'+esc(a.repo+"/"+x.name)+'" class="'+(o===mine?"mine":"")+'" title="'+esc(x.name)+'">'+OS_SVG[o]+esc(t(OS_KEY[o]))+'</a>';});
    if(!any)h+='<a href="'+rel+'">'+SVG.web+esc(t("allv"))+'</a>';

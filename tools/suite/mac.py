@@ -39,7 +39,7 @@ def main(d, arch):
         conc = (f'<!doctype html><html{rtl}><head><meta charset="utf-8"></head><body style="font:13px -apple-system,Helvetica,sans-serif">'
                 f'<h2>Suite DUO</h2><p>{html.escape(h["i_done"])}</p><p>https://deltapassion.github.io/</p></body></html>')
         open(os.path.join(ld, 'conclusion.html'), 'w', encoding='utf-8').write(conc)
-        tbl = {'SUITE_TITLE': 'Suite DUO', 'FAM_ELEC': h['fam_elec'], 'FAM_DJ': h['fam_dj']}
+        tbl = {'SUITE_TITLE': 'Suite DUO', 'FAM_ELEC': h['fam_elec'], 'FAM_DJ': h['fam_dj'], 'FAM_IA': h['fam_ia']}
         for a in man:
             tbl['T_' + a['id']] = f'{a["name"]} {a["ver"]}'
             tbl['D_' + a['id']] = h['d_' + a['id']]
@@ -54,7 +54,7 @@ def main(d, arch):
          f'  <options customize="always" require-scripts="false" hostArchitectures="{arch}" rootVolumeOnly="true"/>',
          '  <domains enable_localSystem="true"/>',
          '  <choices-outline>']
-    for fam, key in [('elec', 'FAM_ELEC'), ('dj', 'FAM_DJ')]:
+    for fam, key in [('ia', 'FAM_IA'), ('elec', 'FAM_ELEC'), ('dj', 'FAM_DJ')]:
         apps = [a for a in man if a['fam'] == fam]
         if not apps:
             continue
@@ -62,7 +62,7 @@ def main(d, arch):
         x += [f'      <line choice="{a["id"]}"/>' for a in apps]
         x.append('    </line>')
     x.append('  </choices-outline>')
-    for fam, key in [('elec', 'FAM_ELEC'), ('dj', 'FAM_DJ')]:
+    for fam, key in [('ia', 'FAM_IA'), ('elec', 'FAM_ELEC'), ('dj', 'FAM_DJ')]:
         if any(a['fam'] == fam for a in man):
             x.append(f'  <choice id="fam_{fam}" title="{key}"/>')
     for a in man:

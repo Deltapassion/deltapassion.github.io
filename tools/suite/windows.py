@@ -77,13 +77,13 @@ def main(d):
     for code, n in NSIS_LANG:
         h = H[code]
         for key, val in [('I_WELCOME', h['i_welcome']), ('I_COMP', h['i_comp']), ('I_DONE', h['i_done']), ('I_INSTALLING', h['i_installing']),
-                         ('FAM_ELEC', h['fam_elec']), ('FAM_DJ', h['fam_dj'])] + [('DESC_' + a['id'], h['d_' + a['id']]) for a in man]:
+                         ('FAM_ELEC', h['fam_elec']), ('FAM_DJ', h['fam_dj']), ('FAM_IA', h['fam_ia'])] + [('DESC_' + a['id'], h['d_' + a['id']]) for a in man]:
             w(f'LangString {key} ${{LANG_{n.upper()}}} {q(val)}')
     w('Function .onInit')
     w('  InitPluginsDir')
     w('  !insertmacro MUI_LANGDLL_DISPLAY')
     w('FunctionEnd')
-    for fam, key in [('elec', 'FAM_ELEC'), ('dj', 'FAM_DJ')]:
+    for fam, key in [('ia', 'FAM_IA'), ('elec', 'FAM_ELEC'), ('dj', 'FAM_DJ')]:
         apps = [a for a in man if a['fam'] == fam]
         if not apps:
             continue

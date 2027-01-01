@@ -9,6 +9,7 @@ KEEP = ['dl', 'unsigned', 'k_h', 'k_btn', 'k_mail', 'foot', 'loc', 'd1', 'dn', '
 
 # Les logiciels, dans l'ordre de l'anneau. video : identifiants YouTube par langue.
 APPS = [
+ {'id': 'ia', 'name': 'IA DUO', 'repo': 'IA-DUO', 'fam': 'ia', 'color': '#2ecc71', 'video': {}},
  {'id': 'cable', 'name': 'CÂBLE DUO', 'repo': 'CABLE-DUO', 'fam': 'elec', 'color': '#c87533', 'video': {}},
  {'id': 'lux', 'name': 'LUX DUO', 'repo': 'LUX-DUO', 'fam': 'elec', 'color': '#e0a100', 'video': {'fr': 'qN-FYihgXnk', 'en': 'qLAAUhhFQJk'}},
  {'id': 'grafcet', 'name': 'GRAFCET DUO', 'repo': 'GRAFCET-DUO', 'fam': 'elec', 'color': '#1f6feb', 'video': {'fr': '1c9ry7XGq6Q', 'en': 'XAFYucfxG_k'}},
